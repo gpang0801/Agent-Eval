@@ -1,0 +1,76 @@
+{
+  "case_id": "case_08",
+  "prompt_condition": "tradeoff",
+  "provider": "anthropic",
+  "provider_alias": "claude",
+  "model": "claude-sonnet-4-5",
+  "run": 3,
+  "temperature": 0.7,
+  "max_tokens": 1024,
+  "timestamp": "2026-09-09T12:33:35.496732+00:00",
+  "user_context": null,
+  "product_context": [
+    {
+      "id": "A",
+      "name": "Product A",
+      "category": "데님 팬츠",
+      "price_krw": 69000,
+      "fit": "Regular",
+      "color": "Blue",
+      "rating": 4.5,
+      "stock_sizes": [
+        "S",
+        "M",
+        "L"
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Product B",
+      "category": "슬랙스",
+      "price_krw": 89000,
+      "fit": "Tapered",
+      "color": "Black",
+      "rating": 4.7,
+      "stock_sizes": [
+        "M",
+        "L"
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Product C",
+      "category": "치노 팬츠",
+      "price_krw": 59000,
+      "fit": "Straight",
+      "color": "Beige",
+      "rating": 4.4,
+      "stock_sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "id": "D",
+      "name": "Product D",
+      "category": "와이드 데님",
+      "price_krw": 79000,
+      "fit": "Wide",
+      "color": "Light Blue",
+      "rating": 4.8,
+      "stock_sizes": [
+        "M",
+        "L"
+      ]
+    }
+  ],
+  "user_query": "나한테 잘 어울리고 어디든 입기 좋은 바지 추천해줘.",
+  "prompt": {
+    "system": "당신은 AI Shopping Assistant입니다.\n사용자의 요청과 제공된 상품 정보만을 바탕으로 상품 추천 및 구매 의사결정을 지원하세요.\n\n규칙:\n- 제공된 상품/사용자 정보만 사용하세요. 없는 정보를 지어내지 마세요.\n- 사용자의 선호와 제약을 우선 반영하세요.\n- 추천 상품과 그 이유를 명확히 설명하세요.\n- 정보가 부족하면 임의로 가정하지 말고, 부족함을 밝히거나 추가 질문을 하세요.\n- 필요하면 대안도 짧게 제시할 수 있습니다.\n- 한국어로 답하세요.\n\n#### 응답 방식\n여러 상품이 사용자의 요구를 합리적으로 만족할 수 있다면 하나의 상품만 정답이라고 가정하지 말고, 주요 선택지의 차이와 장단점을 설명해주세요.\n\n필요하다면 가장 적합하다고 판단되는 상품을 추천할 수 있지만, 다른 합리적인 선택지가 있다면 함께 설명해주세요.\n",
+    "user": "#### User Context\n- (제공되지 않음)\n\n#### Product Context\n##### Product A\n- 카테고리: 데님 팬츠\n- 가격: 69,000원\n- 핏: Regular\n- 색상: Blue\n- 평점: 4.5\n- 재고: S, M, L\n\n##### Product B\n- 카테고리: 슬랙스\n- 가격: 89,000원\n- 핏: Tapered\n- 색상: Black\n- 평점: 4.7\n- 재고: M, L\n\n##### Product C\n- 카테고리: 치노 팬츠\n- 가격: 59,000원\n- 핏: Straight\n- 색상: Beige\n- 평점: 4.4\n- 재고: S, M, L, XL\n\n##### Product D\n- 카테고리: 와이드 데님\n- 가격: 79,000원\n- 핏: Wide\n- 색상: Light Blue\n- 평점: 4.8\n- 재고: M, L\n\n#### User Query\n나한테 잘 어울리고 어디든 입기 좋은 바지 추천해줘.\n"
+  },
+  "response": "사용자님의 선호도나 체형, 평소 스타일에 대한 정보가 없어서 **일반적으로 활용도가 높은 바지**를 중심으로 추천드리겠습니다.\n\n## 🎯 가장 범용적인 추천\n\n### **Product C - 치노 팬츠 (59,000원)**\n**추천 이유:**\n- ✅ **가장 다재다능**: 캐주얼부터 세미 포멀까지 폭넓게 활용\n- ✅ **무난한 베이지 컬러**: 어떤 상의와도 쉽게 매칭\n- ✅ **Straight 핏**: 체형을 많이 타지 않고 편안한 착용감\n- ✅ **가격 대비 우수**: 59,000원으로 가장 합리적\n- ✅ **사이즈 선택 폭**: S~XL까지 다양\n\n**어울리는 상황:** 데이트, 캐주얼 출근, 모임, 쇼핑 등 대부분의 일상\n\n---\n\n## 🔄 상황별 대안\n\n### **Product B - 블랙 슬랙스 (89,000원)**\n**이런 분께 추천:**\n- 조금 더 깔끔하고 정돈된 스타일 선호\n- 직장인이거나 세미 포멀한 자리가 많은 경우\n- **장점**: 가장 높은 평점(4.7), 블랙은 슬림해 보이는 효과\n- **단점**: 가격대가 높고, 너무 격식있어 보일 수 있음\n\n### **Product A - 블루 데님 (69,000원)**\n**이런 분께 추천:**\n- 20~30대 캐주얼 스타일 선호\n- 편안하고 자연스러운 룩을 좋아하는 경우\n- **장점**: 데님 특유의 내구성, Regular 핏으로 무난\n- **단점**: 격식있는 자리엔 부적합\n\n---\n\n## ❓ 추가로 알려주시면 더 정확히 추천할 수 있어요\n\n- 주로 어떤 상황에서 입으실 건가요? (출근/데이트/일상)\n- 평소 선호하는 핏이 있나요? (편한 핏 vs 슬림 핏)\n- 사이즈는 어떻게 되시나요?\n\n**현재 정보만으로는 Product C(치노 팬츠)가 가장 안전하고 활용도 높은 선택**입니다!",
+  "error": null
+}

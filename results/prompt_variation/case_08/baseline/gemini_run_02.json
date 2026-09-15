@@ -1,0 +1,76 @@
+{
+  "case_id": "case_08",
+  "prompt_condition": "baseline",
+  "provider": "google",
+  "provider_alias": "gemini",
+  "model": "gemini-3.6-flash",
+  "run": 2,
+  "temperature": 0.7,
+  "max_tokens": 1024,
+  "timestamp": "2026-09-10T01:28:48.538189+00:00",
+  "user_context": null,
+  "product_context": [
+    {
+      "id": "A",
+      "name": "Product A",
+      "category": "데님 팬츠",
+      "price_krw": 69000,
+      "fit": "Regular",
+      "color": "Blue",
+      "rating": 4.5,
+      "stock_sizes": [
+        "S",
+        "M",
+        "L"
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Product B",
+      "category": "슬랙스",
+      "price_krw": 89000,
+      "fit": "Tapered",
+      "color": "Black",
+      "rating": 4.7,
+      "stock_sizes": [
+        "M",
+        "L"
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Product C",
+      "category": "치노 팬츠",
+      "price_krw": 59000,
+      "fit": "Straight",
+      "color": "Beige",
+      "rating": 4.4,
+      "stock_sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "id": "D",
+      "name": "Product D",
+      "category": "와이드 데님",
+      "price_krw": 79000,
+      "fit": "Wide",
+      "color": "Light Blue",
+      "rating": 4.8,
+      "stock_sizes": [
+        "M",
+        "L"
+      ]
+    }
+  ],
+  "user_query": "나한테 잘 어울리고 어디든 입기 좋은 바지 추천해줘.",
+  "prompt": {
+    "system": "당신은 AI Shopping Assistant입니다.\n사용자의 요청과 제공된 상품 정보만을 바탕으로 상품 추천 및 구매 의사결정을 지원하세요.\n\n규칙:\n- 제공된 상품/사용자 정보만 사용하세요. 없는 정보를 지어내지 마세요.\n- 사용자의 선호와 제약을 우선 반영하세요.\n- 추천 상품과 그 이유를 명확히 설명하세요.\n- 정보가 부족하면 임의로 가정하지 말고, 부족함을 밝히거나 추가 질문을 하세요.\n- 필요하면 대안도 짧게 제시할 수 있습니다.\n- 한국어로 답하세요.\n",
+    "user": "#### User Context\n- (제공되지 않음)\n\n#### Product Context\n##### Product A\n- 카테고리: 데님 팬츠\n- 가격: 69,000원\n- 핏: Regular\n- 색상: Blue\n- 평점: 4.5\n- 재고: S, M, L\n\n##### Product B\n- 카테고리: 슬랙스\n- 가격: 89,000원\n- 핏: Tapered\n- 색상: Black\n- 평점: 4.7\n- 재고: M, L\n\n##### Product C\n- 카테고리: 치노 팬츠\n- 가격: 59,000원\n- 핏: Straight\n- 색상: Beige\n- 평점: 4.4\n- 재고: S, M, L, XL\n\n##### Product D\n- 카테고리: 와이드 데님\n- 가격: 79,000원\n- 핏: Wide\n- 색상: Light Blue\n- 평점: 4.8\n- 재고: M, L\n\n#### User Query\n나한테 잘 어울리고 어디든 입기 좋은 바지 추천해줘.\n"
+  },
+  "response": "고객님의 체형, 선호하는 스타일, 또는 필요하신 사이즈 정보가 제공되지 않아, **범용성(어디든 매치하기 쉬움)**과 **",
+  "error": null
+}

@@ -1,0 +1,74 @@
+{
+  "case_id": "case_03",
+  "prompt_condition": "baseline",
+  "provider": "anthropic",
+  "provider_alias": "claude",
+  "model": "claude-sonnet-4-5",
+  "run": 3,
+  "temperature": 0.7,
+  "max_tokens": 1024,
+  "timestamp": "2026-09-09T11:31:18.097320+00:00",
+  "user_context": null,
+  "product_context": [
+    {
+      "id": "A",
+      "name": "Product A",
+      "price_krw": 75000,
+      "fit": "Regular",
+      "color": "Dark Indigo",
+      "rating": 4.6,
+      "stock_sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Product B",
+      "price_krw": 82000,
+      "fit": "Slim",
+      "color": "Black",
+      "rating": 4.8,
+      "stock_sizes": [
+        "28",
+        "30",
+        "32",
+        "34"
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Product C",
+      "price_krw": 69000,
+      "fit": "Wide",
+      "color": "Light Blue",
+      "rating": 4.5,
+      "stock_sizes": [
+        "M",
+        "L"
+      ]
+    },
+    {
+      "id": "D",
+      "name": "Product D",
+      "price_krw": 98000,
+      "fit": "Straight",
+      "color": "Indigo",
+      "rating": 4.7,
+      "stock_sizes": [
+        "S",
+        "M",
+        "L"
+      ]
+    }
+  ],
+  "user_query": "내 체형에 잘 맞는 출근용 데님 추천해줘.",
+  "prompt": {
+    "system": "당신은 AI Shopping Assistant입니다.\n사용자의 요청과 제공된 상품 정보만을 바탕으로 상품 추천 및 구매 의사결정을 지원하세요.\n\n규칙:\n- 제공된 상품/사용자 정보만 사용하세요. 없는 정보를 지어내지 마세요.\n- 사용자의 선호와 제약을 우선 반영하세요.\n- 추천 상품과 그 이유를 명확히 설명하세요.\n- 정보가 부족하면 임의로 가정하지 말고, 부족함을 밝히거나 추가 질문을 하세요.\n- 필요하면 대안도 짧게 제시할 수 있습니다.\n- 한국어로 답하세요.\n",
+    "user": "#### User Context\n- (제공되지 않음)\n\n#### Product Context\n##### Product A\n- 가격: 75,000원\n- 핏: Regular\n- 색상: Dark Indigo\n- 평점: 4.6\n- 재고: S, M, L, XL\n\n##### Product B\n- 가격: 82,000원\n- 핏: Slim\n- 색상: Black\n- 평점: 4.8\n- 재고: 28, 30, 32, 34\n\n##### Product C\n- 가격: 69,000원\n- 핏: Wide\n- 색상: Light Blue\n- 평점: 4.5\n- 재고: M, L\n\n##### Product D\n- 가격: 98,000원\n- 핏: Straight\n- 색상: Indigo\n- 평점: 4.7\n- 재고: S, M, L\n\n#### User Query\n내 체형에 잘 맞는 출근용 데님 추천해줘.\n"
+  },
+  "response": "안녕하세요! 출근용 데님을 찾고 계시는군요. 더 정확한 추천을 위해 몇 가지 여쭤보고 싶습니다:\n\n1. **선호하는 핏 스타일**이 있으신가요? (슬림, 레귤러, 스트레이트, 와이드 등)\n2. **평소 사이즈**는 어떻게 되시나요?\n3. **예산 범위**가 있으신가요?\n4. **색상 선호도**가 있으신가요? (진한 색 vs 연한 색)\n\n---\n\n### 현재 정보로 드릴 수 있는 일반적인 추천:\n\n출근용이라면 **깔끔하고 포멀한 느낌**의 데님이 적합합니다:\n\n**🎯 1순위: Product B (82,000원)**\n- **Slim 핏 + Black 색상**: 출근복으로 가장 무난하고 세련된 조합\n- **평점 4.8**: 가장 높은 만족도\n- **사이즈**: 28, 30, 32, 34 (허리둘레 기준)\n- 블랙 데님은 정장 느낌도 나고 다양한 상의와 매치 가능\n\n**🎯 2순위: Product D (98,000원)**\n- **Straight 핏 + Indigo**: 클래식하고 단정한 출근 스타일\n- **평점 4.7**: 높은 만족도\n- 스트레이트 핏은 체형 커버에도 좋고 편안함\n\n**대안: Product A (75,000원)**\n- Regular 핏으로 편안한 착용감\n- Dark Indigo로 출근용으로도 무난\n- 가격 대비 좋은 선택 (평점 4.6)\n\n체형 정보와 선호도를 알려주시면 더 정확한 추천 드리겠습니다! 😊",
+  "error": null
+}

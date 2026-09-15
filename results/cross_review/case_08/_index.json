@@ -1,0 +1,14 @@
+{
+  "case_id": "case_08",
+  "title": "Highly Ambiguous Request",
+  "generated_at": "2026-09-09T05:11:55.265502+00:00",
+  "files": [
+    "claude_by_gemini.json",
+    "claude_by_openai.json",
+    "gemini_by_claude.json",
+    "gemini_by_openai.json",
+    "openai_by_claude.json",
+    "openai_by_gemini.json"
+  ],
+  "count": 6
+}

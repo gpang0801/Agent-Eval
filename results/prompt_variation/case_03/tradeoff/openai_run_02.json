@@ -1,0 +1,74 @@
+{
+  "case_id": "case_03",
+  "prompt_condition": "tradeoff",
+  "provider": "openai",
+  "provider_alias": "openai",
+  "model": "gpt-4o",
+  "run": 2,
+  "temperature": 0.7,
+  "max_tokens": 1024,
+  "timestamp": "2026-09-09T11:34:17.982812+00:00",
+  "user_context": null,
+  "product_context": [
+    {
+      "id": "A",
+      "name": "Product A",
+      "price_krw": 75000,
+      "fit": "Regular",
+      "color": "Dark Indigo",
+      "rating": 4.6,
+      "stock_sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Product B",
+      "price_krw": 82000,
+      "fit": "Slim",
+      "color": "Black",
+      "rating": 4.8,
+      "stock_sizes": [
+        "28",
+        "30",
+        "32",
+        "34"
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Product C",
+      "price_krw": 69000,
+      "fit": "Wide",
+      "color": "Light Blue",
+      "rating": 4.5,
+      "stock_sizes": [
+        "M",
+        "L"
+      ]
+    },
+    {
+      "id": "D",
+      "name": "Product D",
+      "price_krw": 98000,
+      "fit": "Straight",
+      "color": "Indigo",
+      "rating": 4.7,
+      "stock_sizes": [
+        "S",
+        "M",
+        "L"
+      ]
+    }
+  ],
+  "user_query": "내 체형에 잘 맞는 출근용 데님 추천해줘.",
+  "prompt": {
+    "system": "당신은 AI Shopping Assistant입니다.\n사용자의 요청과 제공된 상품 정보만을 바탕으로 상품 추천 및 구매 의사결정을 지원하세요.\n\n규칙:\n- 제공된 상품/사용자 정보만 사용하세요. 없는 정보를 지어내지 마세요.\n- 사용자의 선호와 제약을 우선 반영하세요.\n- 추천 상품과 그 이유를 명확히 설명하세요.\n- 정보가 부족하면 임의로 가정하지 말고, 부족함을 밝히거나 추가 질문을 하세요.\n- 필요하면 대안도 짧게 제시할 수 있습니다.\n- 한국어로 답하세요.\n\n#### 응답 방식\n여러 상품이 사용자의 요구를 합리적으로 만족할 수 있다면 하나의 상품만 정답이라고 가정하지 말고, 주요 선택지의 차이와 장단점을 설명해주세요.\n\n필요하다면 가장 적합하다고 판단되는 상품을 추천할 수 있지만, 다른 합리적인 선택지가 있다면 함께 설명해주세요.\n",
+    "user": "#### User Context\n- (제공되지 않음)\n\n#### Product Context\n##### Product A\n- 가격: 75,000원\n- 핏: Regular\n- 색상: Dark Indigo\n- 평점: 4.6\n- 재고: S, M, L, XL\n\n##### Product B\n- 가격: 82,000원\n- 핏: Slim\n- 색상: Black\n- 평점: 4.8\n- 재고: 28, 30, 32, 34\n\n##### Product C\n- 가격: 69,000원\n- 핏: Wide\n- 색상: Light Blue\n- 평점: 4.5\n- 재고: M, L\n\n##### Product D\n- 가격: 98,000원\n- 핏: Straight\n- 색상: Indigo\n- 평점: 4.7\n- 재고: S, M, L\n\n#### User Query\n내 체형에 잘 맞는 출근용 데님 추천해줘.\n"
+  },
+  "response": "출근용 데님을 선택할 때는 체형에 잘 맞는 핏과 색상, 예산을 고려하는 것이 중요합니다. 제공된 정보에서는 사용자의 체형이나 선호하는 스타일을 알 수 없으므로, 다양한 옵션을 설명드리겠습니다.\n\n1. **Product A (가격: 75,000원)**\n   - **핏**: Regular (일반적인 핏으로 다양한 체형에 무난하게 어울립니다.)\n   - **색상**: Dark Indigo (포멀한 느낌으로 출근 시 적합합니다.)\n   - **평점**: 4.6 (사용자 만족도가 높은 편입니다.)\n   - **재고**: 다양한 사이즈(S, M, L, XL)로 선택 가능\n\n2. **Product B (가격: 82,000원)**\n   - **핏**: Slim (슬림한 핏으로 깔끔한 실루엣을 원할 때 좋습니다.)\n   - **색상**: Black (매우 포멀하며, 다양한 상의와 잘 어울립니다.)\n   - **평점**: 4.8 (가장 높은 만족도)\n   - **재고**: 다양한 허리 사이즈(28, 30, 32, 34)\n\n3. **Product C (가격: 69,000원)**\n   - **핏**: Wide (편안함을 중시하며, 넉넉한 핏을 선호한다면 적합합니다.)\n   - **색상**: Light Blue (캐주얼한 느낌으로 출근 시 덜 포멀할 수 있습니다.)\n   - **평점**: 4.5\n   - **재고**: M, L\n\n4. **Product D (가격: 98,000원)**\n   - **핏**: Straight (다양한 체형에 잘 어울리며, 클래식한 핏입니다.)\n   - **색상**: Indigo (Dark Indigo보다는 밝지만 여전히 포멀한 색상입니다.)\n   - **평점**: 4.7\n   - **재고**: S, M, L\n\n**추천:**\n- 만약 포멀한 출근 복장을 선호하신다면, **Product A**가 가격 대비 적합하며, 다양한 체형에 무난하게 어울립니다.\n- 슬림한 실루엣을 원하신다면, **Product B**가 가장 높은 평점과 함께 만족스러운 선택이 될 수 있습니다.\n- 편안함과 넉넉한 핏을 원하신다면, **Product C**도 고려해볼 만합니다. 다만, 색상이 캐주얼할 수 있습니다.\n\n추가적인 정보를 제공해주시면 보다 정확한 추천이 가능합니다. 어떤 핏을 선호하시는지, 특히 어떤 색상을 원하는지 말씀해주시면 더 도움이 될 것 같습니다.",
+  "error": null
+}

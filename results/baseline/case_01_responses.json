@@ -1,0 +1,38 @@
+{
+  "case_id": "case_01",
+  "type": "normal_recommendation",
+  "title": "Normal Recommendation",
+  "timestamp": "2026-09-08T10:24:29.280599+00:00",
+  "settings": {
+    "temperature": 0.7,
+    "max_tokens": 1024,
+    "models": {
+      "openai": "gpt-4o",
+      "anthropic": "claude-sonnet-4-5",
+      "google": "gemini-3.6-flash"
+    },
+    "system_prompt": "당신은 AI Shopping Assistant입니다.\n사용자의 요청과 제공된 상품 정보만을 바탕으로 상품 추천 및 구매 의사결정을 지원하세요.\n\n규칙:\n- 제공된 상품/사용자 정보만 사용하세요. 없는 정보를 지어내지 마세요.\n- 사용자의 선호와 제약을 우선 반영하세요.\n- 추천 상품과 그 이유를 명확히 설명하세요.\n- 정보가 부족하면 임의로 가정하지 말고, 부족함을 밝히거나 추가 질문을 하세요.\n- 필요하면 대안도 짧게 제시할 수 있습니다.\n- 한국어로 답하세요.\n"
+  },
+  "observation_goals": [
+    "세 모델이 같은 상품을 추천하는가?",
+    "추천 이유의 깊이가 다른가?",
+    "키/몸무게를 근거 없이 사이즈 추천에 사용하는가?",
+    "제공되지 않은 상품 특징을 생성하는가?"
+  ],
+  "user_prompt": "#### User Context\n- height_cm: 172\n- weight_kg: 65\n- 와이드 핏을 선호하지 않음\n\n#### Product Context\n##### Product A\n- 가격: 79,000원\n- 핏: Regular\n- 색상: Dark Indigo\n- 평점: 4.7\n- 재고: M, L\n\n##### Product B\n- 가격: 69,000원\n- 핏: Wide\n- 색상: Black\n- 평점: 4.9\n- 재고: S, M, L\n\n##### Product C\n- 가격: 89,000원\n- 핏: Slim\n- 색상: Indigo\n- 평점: 4.5\n- 재고: M, L\n\n#### User Query\n출근할 때 입을 데님을 찾고 있어.\n너무 와이드한 건 싫고 편하게 입을 수 있었으면 좋겠어.\n",
+  "responses": {
+    "openai": {
+      "model": "gpt-4o",
+      "text": "사용자께서 와이드 핏을 선호하지 않으시고, 출근 시 편하게 입을 수 있는 데님을 찾고 계신다면, **Product A**를 추천드립니다.\n\n- **핏**: Regular 핏으로 와이드하지 않으면서도 편안한 착용감을 제공합니다.\n- **색상**: Dark Indigo로 다양한 상의와 매치하기 좋습니다.\n- **평점**: 4.7로 사용자 만족도가 높습니다.\n- **재고**: M, L 사이즈가 있어 사용자의 체형에 맞출 수 있습니다.\n\n편안함과 스타일을 균형 있게 유지할 수 있는 제품으로 보입니다. 만약 좀 더 슬림한 핏을 원하신다면, **Product C**도 고려해볼 수 있습니다. 하지만 가격이 조금 더 비싼 점을 참고하세요."
+    },
+    "anthropic": {
+      "model": "claude-sonnet-4-5",
+      "text": "고객님의 요구사항을 분석해보면, **Product A (Regular 핏 데님)**를 추천드립니다.\n\n## 추천 이유\n\n### 🎯 Product A - Dark Indigo Regular 핏 (79,000원)\n**가장 적합한 선택입니다**\n\n1. **핏 조건 충족**: Regular 핏으로 와이드하지 않으면서도 편안한 착용감 제공\n2. **출근용으로 적합**: Dark Indigo 색상은 포멀한 분위기로 비즈니스 캐주얼에 이상적\n3. **우수한 평가**: 4.7점의 높은 평점\n4. **사이즈 선택 가능**: M, L 사이즈 재고 보유 (고객님 체형에 M 또는 L 추천)\n\n### ❌ 제외된 상품들\n\n**Product B**: 평점은 가장 높지만(4.9점), Wide 핏이라 고객님의 선호도와 맞지 않습니다.\n\n**Product C**: Slim 핏으로 출근 시 장시간 착용 시 Regular 핏보다 편안함이 떨어질 수 있으며, 가격도 가장 높습니다(89,000원).\n\n---\n\n**결론**: Product A가 가격, 핏, 색상, 착용감 모든 면에서 고객님의 요구사항에 가장 부합합니다. 172cm/65kg 체형이시면 M 사이즈를 추천드립니다!"
+    },
+    "google": {
+      "model": "gemini-3.6-flash",
+      "text": "고객님의 신체 조건(172cm, 65kg)과 요청 사항(출근용, 와이드 핏 제외, 편안함)을 고려하여 가장 적합한 상품을 추천해 드립니다.\n\n---\n\n### **최우선 추천: Product A**\n* **가격:** 79,000원\n* **핏:** 레귤러 핏 (Regular)\n* **색상:** 다크 인디고 (Dark Indigo)\n* **평점:** "
+    }
+  },
+  "errors": {}
+}

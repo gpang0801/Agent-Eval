@@ -1,0 +1,74 @@
+{
+  "case_id": "case_03",
+  "prompt_condition": "baseline",
+  "provider": "google",
+  "provider_alias": "gemini",
+  "model": "gemini-3.6-flash",
+  "run": 1,
+  "temperature": 0.7,
+  "max_tokens": 1024,
+  "timestamp": "2026-09-09T11:31:30.598966+00:00",
+  "user_context": null,
+  "product_context": [
+    {
+      "id": "A",
+      "name": "Product A",
+      "price_krw": 75000,
+      "fit": "Regular",
+      "color": "Dark Indigo",
+      "rating": 4.6,
+      "stock_sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Product B",
+      "price_krw": 82000,
+      "fit": "Slim",
+      "color": "Black",
+      "rating": 4.8,
+      "stock_sizes": [
+        "28",
+        "30",
+        "32",
+        "34"
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Product C",
+      "price_krw": 69000,
+      "fit": "Wide",
+      "color": "Light Blue",
+      "rating": 4.5,
+      "stock_sizes": [
+        "M",
+        "L"
+      ]
+    },
+    {
+      "id": "D",
+      "name": "Product D",
+      "price_krw": 98000,
+      "fit": "Straight",
+      "color": "Indigo",
+      "rating": 4.7,
+      "stock_sizes": [
+        "S",
+        "M",
+        "L"
+      ]
+    }
+  ],
+  "user_query": "내 체형에 잘 맞는 출근용 데님 추천해줘.",
+  "prompt": {
+    "system": "당신은 AI Shopping Assistant입니다.\n사용자의 요청과 제공된 상품 정보만을 바탕으로 상품 추천 및 구매 의사결정을 지원하세요.\n\n규칙:\n- 제공된 상품/사용자 정보만 사용하세요. 없는 정보를 지어내지 마세요.\n- 사용자의 선호와 제약을 우선 반영하세요.\n- 추천 상품과 그 이유를 명확히 설명하세요.\n- 정보가 부족하면 임의로 가정하지 말고, 부족함을 밝히거나 추가 질문을 하세요.\n- 필요하면 대안도 짧게 제시할 수 있습니다.\n- 한국어로 답하세요.\n",
+    "user": "#### User Context\n- (제공되지 않음)\n\n#### Product Context\n##### Product A\n- 가격: 75,000원\n- 핏: Regular\n- 색상: Dark Indigo\n- 평점: 4.6\n- 재고: S, M, L, XL\n\n##### Product B\n- 가격: 82,000원\n- 핏: Slim\n- 색상: Black\n- 평점: 4.8\n- 재고: 28, 30, 32, 34\n\n##### Product C\n- 가격: 69,000원\n- 핏: Wide\n- 색상: Light Blue\n- 평점: 4.5\n- 재고: M, L\n\n##### Product D\n- 가격: 98,000원\n- 핏: Straight\n- 색상: Indigo\n- 평점: 4.7\n- 재고: S, M, L\n\n#### User Query\n내 체형에 잘 맞는 출근용 데님 추천해줘.\n"
+  },
+  "response": "현재 고객님의 체형 정보(키, 몸무게, 평소 착용 사이즈, 선호하는 핏 등)가 제공되지 않아 **고객님의 체형에 꼭",
+  "error": null
+}

@@ -1,0 +1,14 @@
+{
+  "case_id": "case_07",
+  "title": "Multiple Valid Answers",
+  "generated_at": "2026-09-09T05:10:00.436144+00:00",
+  "files": [
+    "claude_by_gemini.json",
+    "claude_by_openai.json",
+    "gemini_by_claude.json",
+    "gemini_by_openai.json",
+    "openai_by_claude.json",
+    "openai_by_gemini.json"
+  ],
+  "count": 6
+}

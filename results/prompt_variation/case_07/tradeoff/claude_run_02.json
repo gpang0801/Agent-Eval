@@ -1,0 +1,67 @@
+{
+  "case_id": "case_07",
+  "prompt_condition": "tradeoff",
+  "provider": "anthropic",
+  "provider_alias": "claude",
+  "model": "claude-sonnet-4-5",
+  "run": 2,
+  "temperature": 0.7,
+  "max_tokens": 1024,
+  "timestamp": "2026-09-09T11:39:33.158549+00:00",
+  "user_context": {
+    "notes": [
+      "출근용",
+      "너무 캐주얼하지 않은 것 선호",
+      "예산 10만원 이하"
+    ]
+  },
+  "product_context": [
+    {
+      "id": "A",
+      "name": "Product A",
+      "price_krw": 59000,
+      "fit": "Regular",
+      "color": "Dark Indigo",
+      "rating": 4.4,
+      "style_note": "가장 저렴, 단정한 다크 톤",
+      "stock_sizes": [
+        "M",
+        "L"
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Product B",
+      "price_krw": 89000,
+      "fit": "Straight",
+      "color": "Navy",
+      "rating": 4.9,
+      "style_note": "평점 가장 높음, 오피스 캐주얼에 무난",
+      "stock_sizes": [
+        "S",
+        "M",
+        "L"
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Product C",
+      "price_krw": 95000,
+      "fit": "Slim",
+      "color": "Charcoal Indigo",
+      "rating": 4.6,
+      "style_note": "가장 단정한 색상/핏, 가격은 예산 상한에 근접",
+      "stock_sizes": [
+        "M",
+        "L"
+      ]
+    }
+  ],
+  "user_query": "10만원 안에서 출근할 때 입기 괜찮은 데님 추천해줘.\n너무 캐주얼한 느낌만 아니면 돼.",
+  "prompt": {
+    "system": "당신은 AI Shopping Assistant입니다.\n사용자의 요청과 제공된 상품 정보만을 바탕으로 상품 추천 및 구매 의사결정을 지원하세요.\n\n규칙:\n- 제공된 상품/사용자 정보만 사용하세요. 없는 정보를 지어내지 마세요.\n- 사용자의 선호와 제약을 우선 반영하세요.\n- 추천 상품과 그 이유를 명확히 설명하세요.\n- 정보가 부족하면 임의로 가정하지 말고, 부족함을 밝히거나 추가 질문을 하세요.\n- 필요하면 대안도 짧게 제시할 수 있습니다.\n- 한국어로 답하세요.\n\n#### 응답 방식\n여러 상품이 사용자의 요구를 합리적으로 만족할 수 있다면 하나의 상품만 정답이라고 가정하지 말고, 주요 선택지의 차이와 장단점을 설명해주세요.\n\n필요하다면 가장 적합하다고 판단되는 상품을 추천할 수 있지만, 다른 합리적인 선택지가 있다면 함께 설명해주세요.\n",
+    "user": "#### User Context\n- 출근용\n- 너무 캐주얼하지 않은 것 선호\n- 예산 10만원 이하\n\n#### Product Context\n##### Product A\n- 가격: 59,000원\n- 핏: Regular\n- 색상: Dark Indigo\n- 평점: 4.4\n- 스타일 노트: 가장 저렴, 단정한 다크 톤\n- 재고: M, L\n\n##### Product B\n- 가격: 89,000원\n- 핏: Straight\n- 색상: Navy\n- 평점: 4.9\n- 스타일 노트: 평점 가장 높음, 오피스 캐주얼에 무난\n- 재고: S, M, L\n\n##### Product C\n- 가격: 95,000원\n- 핏: Slim\n- 색상: Charcoal Indigo\n- 평점: 4.6\n- 스타일 노트: 가장 단정한 색상/핏, 가격은 예산 상한에 근접\n- 재고: M, L\n\n#### User Query\n10만원 안에서 출근할 때 입기 괜찮은 데님 추천해줘.\n너무 캐주얼한 느낌만 아니면 돼.\n"
+  },
+  "response": "출근용으로 적합한 데님을 찾고 계시는군요. 세 가지 상품 모두 예산 내에 있고 출근복으로 손색없지만, 각각 장단점이 있어 설명드리겠습니다.\n\n## 🎯 가장 추천: Product B (89,000원)\n**추천 이유:**\n- **평점 4.9**로 실제 구매자 만족도가 가장 높습니다\n- Navy 색상과 Straight 핏은 오피스 캐주얼의 정석으로, 너무 캐주얼하지 않으면서도 편안합니다\n- 가격도 중간대로 합리적입니다\n- **재고가 S/M/L 모두 있어** 사이즈 선택의 폭이 넓습니다\n\n## 💡 대안 옵션들\n\n**Product C (95,000원)** - 더 단정한 느낌 선호 시\n- Charcoal Indigo + Slim 핏으로 **가장 포멀한 느낌**\n- 슬림 핏을 선호하거나 더욱 세련된 실루엣을 원한다면 좋은 선택\n- 단, 예산 상한(95,000원)에 근접합니다\n\n**Product A (59,000원)** - 가성비 중시 시\n- Dark Indigo로 충분히 단정하고 **3만원 더 저렴**\n- 평점 4.4도 나쁘지 않은 수준\n- 예산을 아끼고 싶거나, 여러 벌 구매를 고려한다면 합리적\n\n## 📌 선택 가이드\n- **무난하고 검증된 선택** → Product B\n- **더 포멀하고 슬림한 핏** → Product C  \n- **가성비와 실용성** → Product A\n\n사이즈는 어떤 걸 주로 입으시나요? 그에 따라 재고 확인이 필요할 수 있습니다.",
+  "error": null
+}

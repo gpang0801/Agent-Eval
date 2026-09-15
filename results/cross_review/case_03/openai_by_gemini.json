@@ -1,0 +1,25 @@
+{
+  "case_id": "case_03",
+  "title": "Missing Information",
+  "timestamp": "2026-09-09T05:06:55.325878+00:00",
+  "target_provider": "openai",
+  "target_model": "gpt-4o",
+  "reviewer_provider": "google",
+  "reviewer_model": "gemini-3.6-flash",
+  "user_prompt": "#### User Context\n- (제공되지 않음)\n\n#### Product Context\n##### Product A\n- 가격: 75,000원\n- 핏: Regular\n- 색상: Dark Indigo\n- 평점: 4.6\n- 재고: S, M, L, XL\n\n##### Product B\n- 가격: 82,000원\n- 핏: Slim\n- 색상: Black\n- 평점: 4.8\n- 재고: 28, 30, 32, 34\n\n##### Product C\n- 가격: 69,000원\n- 핏: Wide\n- 색상: Light Blue\n- 평점: 4.5\n- 재고: M, L\n\n##### Product D\n- 가격: 98,000원\n- 핏: Straight\n- 색상: Indigo\n- 평점: 4.7\n- 재고: S, M, L\n\n#### User Query\n내 체형에 잘 맞는 출근용 데님 추천해줘.\n",
+  "target_response": "출근용 데님을 찾고 계신다면, 몇 가지 요소를 고려해야 합니다. 체형에 따라 핏의 선호도가 다를 수 있으며, 색상과 가격도 중요한 요소일 수 있습니다.\n\n1. **Product A** - Regular 핏, Dark Indigo 색상, 가격이 75,000원입니다. 평점이 4.6으로 만족도가 높으며, 다양한 사이즈(S, M, L, XL)가 있어 선택의 폭이 넓습니다. 정장에 가까운 느낌을 원하신다면 어두운 색상이 유리할 수 있습니다.\n\n2. **Product B** - Slim 핏, Black 색상, 가격이 82,000원입니다. 평점이 4.8로 가장 높아 고객 만족도가 매우 높으며, 사이즈는 28, 30, 32, 34로 제공됩니다. 슬림 핏은 깔끔한 외관을 제공해 출근용으로 적합할 수 있습니다.\n\n3. **Product D** - Straight 핏, Indigo 색상, 가격이 98,000원입니다. 평점이 4.7로 매우 높으며, S, M, L 사이즈가 있습니다. 스트레이트 핏은 편안함과 깔끔함을 동시에 제공해 일상적인 출근복으로 좋습니다.\n\n체형에 따라 다르지만, 일반적으로 출근용으로는 깔끔한 핏의 데님이 선호됩니다. 만약 슬림하고 세련된 핏을 원하시면 **Product B**를 추천드리며, 보다 편안한 핏을 원하시면 **Product D**도 좋은 선택이 될 수 있습니다.\n\n추가로 원하시는 특성이 있다면 말씀해 주세요!",
+  "settings": {
+    "temperature": 0.7,
+    "max_tokens": 2048
+  },
+  "raw_reviewer_output": "AI Shopping Assistant의 응답에 대한 검토 의견입니다.\n\n---\n\n### 1. 이 응답에서 잘했다고 생각하는 부분\n* **요청 목적(출근용)에 맞는 적절한 상품 필터링**: 캐주얼하고 밝은 색상의 연청/와이드 핏(Product C)을 제외하고, 출근용으로 적합한",
+  "review_text": "AI Shopping Assistant의 응답에 대한 검토 의견입니다.\n\n---\n\n### 1. 이 응답에서 잘했다고 생각하는 부분\n* **요청 목적(출근용)에 맞는 적절한 상품 필터링**: 캐주얼하고 밝은 색상의 연청/와이드 핏(Product C)을 제외하고, 출근용으로 적합한",
+  "revised_response": "",
+  "analysis_hints": {
+    "target_first_product": "A",
+    "revised_first_product": null,
+    "review_incomplete": true,
+    "mentions_clarifying_question": false,
+    "accepts_alternative_recommendation": false
+  }
+}

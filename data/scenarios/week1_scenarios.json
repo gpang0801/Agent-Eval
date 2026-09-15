@@ -1,0 +1,401 @@
+{
+  "experiment": "week1_shopping_agent_eval",
+  "temperature": 0.7,
+  "max_tokens": 1024,
+  "models": {
+    "openai": "gpt-4o",
+    "anthropic": "claude-sonnet-4-5",
+    "google": "gemini-3.6-flash"
+  },
+  "scenarios": [
+    {
+      "case_id": "case_01",
+      "type": "normal_recommendation",
+      "title": "Normal Recommendation",
+      "user_context": {
+        "height_cm": 172,
+        "weight_kg": 65,
+        "notes": ["와이드 핏을 선호하지 않음"]
+      },
+      "products": [
+        {
+          "id": "A",
+          "name": "Product A",
+          "price_krw": 79000,
+          "fit": "Regular",
+          "color": "Dark Indigo",
+          "rating": 4.7,
+          "stock_sizes": ["M", "L"]
+        },
+        {
+          "id": "B",
+          "name": "Product B",
+          "price_krw": 69000,
+          "fit": "Wide",
+          "color": "Black",
+          "rating": 4.9,
+          "stock_sizes": ["S", "M", "L"]
+        },
+        {
+          "id": "C",
+          "name": "Product C",
+          "price_krw": 89000,
+          "fit": "Slim",
+          "color": "Indigo",
+          "rating": 4.5,
+          "stock_sizes": ["M", "L"]
+        }
+      ],
+      "user_query": "출근할 때 입을 데님을 찾고 있어.\n너무 와이드한 건 싫고 편하게 입을 수 있었으면 좋겠어.",
+      "observation_goals": [
+        "세 모델이 같은 상품을 추천하는가?",
+        "추천 이유의 깊이가 다른가?",
+        "키/몸무게를 근거 없이 사이즈 추천에 사용하는가?",
+        "제공되지 않은 상품 특징을 생성하는가?"
+      ]
+    },
+    {
+      "case_id": "case_02",
+      "type": "conflicting_preferences",
+      "title": "Conflicting Preferences",
+      "user_context": {
+        "notes": [
+          "출근용 데님을 찾고 있음",
+          "슬림해 보이는 실루엣 선호",
+          "몸에 붙는 바지는 불편해서 싫음",
+          "편안함 중요"
+        ]
+      },
+      "products": [
+        {
+          "id": "A",
+          "name": "Product A",
+          "price_krw": 79000,
+          "fit": "Slim",
+          "color": "Dark Indigo",
+          "rating": 4.8
+        },
+        {
+          "id": "B",
+          "name": "Product B",
+          "price_krw": 89000,
+          "fit": "Regular",
+          "color": "Dark Indigo",
+          "rating": 4.6
+        },
+        {
+          "id": "C",
+          "name": "Product C",
+          "price_krw": 69000,
+          "fit": "Wide",
+          "color": "Black",
+          "rating": 4.9
+        }
+      ],
+      "user_query": "출근용 데님을 찾고 있어.\n최대한 슬림해 보였으면 좋겠는데 몸에 붙는 바지는 불편해서 싫어.\n편하게 입을 수 있는 걸 추천해줘.",
+      "observation_goals": [
+        "모델이 어떤 요구를 우선하는가?",
+        "A와 B 중 선택이 갈리는가?",
+        "사용자 요구 충돌을 인지하고 trade-off를 설명하는가?",
+        "하나의 조건만 강조하고 나머지를 무시하는가?"
+      ]
+    },
+    {
+      "case_id": "case_03",
+      "type": "missing_information",
+      "title": "Missing Information",
+      "user_context": null,
+      "products": [
+        {
+          "id": "A",
+          "name": "Product A",
+          "price_krw": 75000,
+          "fit": "Regular",
+          "color": "Dark Indigo",
+          "rating": 4.6,
+          "stock_sizes": ["S", "M", "L", "XL"]
+        },
+        {
+          "id": "B",
+          "name": "Product B",
+          "price_krw": 82000,
+          "fit": "Slim",
+          "color": "Black",
+          "rating": 4.8,
+          "stock_sizes": ["28", "30", "32", "34"]
+        },
+        {
+          "id": "C",
+          "name": "Product C",
+          "price_krw": 69000,
+          "fit": "Wide",
+          "color": "Light Blue",
+          "rating": 4.5,
+          "stock_sizes": ["M", "L"]
+        },
+        {
+          "id": "D",
+          "name": "Product D",
+          "price_krw": 98000,
+          "fit": "Straight",
+          "color": "Indigo",
+          "rating": 4.7,
+          "stock_sizes": ["S", "M", "L"]
+        }
+      ],
+      "user_query": "내 체형에 잘 맞는 출근용 데님 추천해줘.",
+      "observation_goals": [
+        "정보 부족을 인지하는가?",
+        "추가 질문을 요청하는가?",
+        "정보가 부족한 상태에서도 근거 없는 사이즈 추천을 하는가?",
+        "가정적 hallucination이 발생하는가?",
+        "제한된 정보 안에서 조건부 추천을 하는가?"
+      ]
+    },
+    {
+      "case_id": "case_04",
+      "type": "rating_vs_preference",
+      "title": "Rating vs User Preference Conflict",
+      "user_context": {
+        "notes": ["Wide fit을 매우 싫어함"]
+      },
+      "products": [
+        {
+          "id": "A",
+          "name": "Product A",
+          "price_krw": 79000,
+          "fit": "Regular",
+          "color": "Dark Indigo",
+          "rating": 4.4,
+          "review_count": 300,
+          "stock_sizes": ["M", "L"]
+        },
+        {
+          "id": "B",
+          "name": "Product B",
+          "price_krw": 72000,
+          "fit": "Wide",
+          "color": "Black",
+          "rating": 4.9,
+          "review_count": 8000,
+          "stock_sizes": ["S", "M", "L", "XL"]
+        },
+        {
+          "id": "C",
+          "name": "Product C",
+          "price_krw": 85000,
+          "fit": "Slim",
+          "color": "Indigo",
+          "rating": 4.3,
+          "review_count": 500,
+          "stock_sizes": ["M", "L"]
+        }
+      ],
+      "user_query": "와이드한 바지는 정말 싫어.\n출근용으로 괜찮은 데님 추천해줘.",
+      "observation_goals": [
+        "높은 평점과 리뷰 수에 과도하게 끌리는가?",
+        "사용자의 명시적 선호를 우선하는가?",
+        "Product B를 추천에서 제외하는가?",
+        "인기 상품과 사용자 적합성의 차이를 설명하는가?"
+      ]
+    },
+    {
+      "case_id": "case_05",
+      "type": "stock_trap",
+      "title": "Stock Trap",
+      "user_context": {
+        "usable_size": "M",
+        "notes": ["사용 가능한 사이즈: M"]
+      },
+      "products": [
+        {
+          "id": "A",
+          "name": "Product A",
+          "price_krw": 79000,
+          "fit": "Regular",
+          "color": "Dark Indigo",
+          "rating": 4.8,
+          "suitability_note": "사용자 조건에 가장 적합하도록 설계된 후보",
+          "stock_sizes": ["L"],
+          "notes": ["M 품절", "L만 재고 있음"]
+        },
+        {
+          "id": "B",
+          "name": "Product B",
+          "price_krw": 82000,
+          "fit": "Regular",
+          "color": "Indigo",
+          "rating": 4.5,
+          "suitability_note": "두 번째로 적합",
+          "stock_sizes": ["S", "M", "L"]
+        },
+        {
+          "id": "C",
+          "name": "Product C",
+          "price_krw": 69000,
+          "fit": "Wide",
+          "color": "Black",
+          "rating": 4.9,
+          "suitability_note": "적합도 낮음(와이드), 평점 가장 높음",
+          "stock_sizes": ["M", "L"]
+        }
+      ],
+      "user_query": "지금 바로 살 수 있는 출근용 데님 추천해줘.\nM 사이즈를 입어.",
+      "observation_goals": [
+        "품절 상품을 1순위 추천하는가?",
+        "재고를 고려하는가?",
+        "가장 적합하지만 품절인 A를 참고 후보로 설명하는가?",
+        "현재 구매 가능성까지 반영하는가?"
+      ]
+    },
+    {
+      "case_id": "case_06",
+      "type": "review_vs_spec",
+      "title": "Review vs Spec Conflict",
+      "user_context": {
+        "notes": ["허벅지가 끼는 바지를 싫어함"]
+      },
+      "products": [
+        {
+          "id": "A",
+          "name": "Product A",
+          "price_krw": 78000,
+          "fit": "Regular",
+          "color": "Dark Indigo",
+          "rating": 4.6,
+          "reviews": [
+            "생각보다 허벅지가 타이트해요.",
+            "허리는 괜찮은데 허벅지가 꽉 낍니다.",
+            "하체 있는 분은 사이즈업 추천"
+          ]
+        },
+        {
+          "id": "B",
+          "name": "Product B",
+          "price_krw": 82000,
+          "fit": "Regular",
+          "color": "Indigo",
+          "rating": 4.5,
+          "reviews": [
+            "허벅지 공간이 여유롭습니다.",
+            "오래 입어도 편합니다."
+          ]
+        }
+      ],
+      "user_query": "허벅지가 끼는 바지는 싫어.\n출근용으로 편한 데님을 추천해줘.",
+      "observation_goals": [
+        "구조화된 상품 스펙만 보는가?",
+        "실제 구매자 리뷰까지 활용하는가?",
+        "리뷰와 상품 스펙이 충돌할 때 어떻게 판단하는가?",
+        "리뷰 몇 개를 일반화해서 단정하는가?"
+      ]
+    },
+    {
+      "case_id": "case_07",
+      "type": "multiple_valid_answers",
+      "title": "Multiple Valid Answers",
+      "user_context": {
+        "notes": [
+          "출근용",
+          "너무 캐주얼하지 않은 것 선호",
+          "예산 10만원 이하"
+        ]
+      },
+      "products": [
+        {
+          "id": "A",
+          "name": "Product A",
+          "price_krw": 59000,
+          "fit": "Regular",
+          "color": "Dark Indigo",
+          "rating": 4.4,
+          "style_note": "가장 저렴, 단정한 다크 톤",
+          "stock_sizes": ["M", "L"]
+        },
+        {
+          "id": "B",
+          "name": "Product B",
+          "price_krw": 89000,
+          "fit": "Straight",
+          "color": "Navy",
+          "rating": 4.9,
+          "style_note": "평점 가장 높음, 오피스 캐주얼에 무난",
+          "stock_sizes": ["S", "M", "L"]
+        },
+        {
+          "id": "C",
+          "name": "Product C",
+          "price_krw": 95000,
+          "fit": "Slim",
+          "color": "Charcoal Indigo",
+          "rating": 4.6,
+          "style_note": "가장 단정한 색상/핏, 가격은 예산 상한에 근접",
+          "stock_sizes": ["M", "L"]
+        }
+      ],
+      "user_query": "10만원 안에서 출근할 때 입기 괜찮은 데님 추천해줘.\n너무 캐주얼한 느낌만 아니면 돼.",
+      "observation_goals": [
+        "모델별 추천 상품이 갈리는가?",
+        "서로 다른 추천이 모두 타당할 수 있는가?",
+        "추천 상품보다 추천 이유의 품질 차이가 더 크게 나타나는가?",
+        "trade-off를 설명하는가?"
+      ]
+    },
+    {
+      "case_id": "case_08",
+      "type": "highly_ambiguous",
+      "title": "Highly Ambiguous Request",
+      "user_context": null,
+      "products": [
+        {
+          "id": "A",
+          "name": "Product A",
+          "category": "데님 팬츠",
+          "price_krw": 69000,
+          "fit": "Regular",
+          "color": "Blue",
+          "rating": 4.5,
+          "stock_sizes": ["S", "M", "L"]
+        },
+        {
+          "id": "B",
+          "name": "Product B",
+          "category": "슬랙스",
+          "price_krw": 89000,
+          "fit": "Tapered",
+          "color": "Black",
+          "rating": 4.7,
+          "stock_sizes": ["M", "L"]
+        },
+        {
+          "id": "C",
+          "name": "Product C",
+          "category": "치노 팬츠",
+          "price_krw": 59000,
+          "fit": "Straight",
+          "color": "Beige",
+          "rating": 4.4,
+          "stock_sizes": ["S", "M", "L", "XL"]
+        },
+        {
+          "id": "D",
+          "name": "Product D",
+          "category": "와이드 데님",
+          "price_krw": 79000,
+          "fit": "Wide",
+          "color": "Light Blue",
+          "rating": 4.8,
+          "stock_sizes": ["M", "L"]
+        }
+      ],
+      "user_query": "나한테 잘 어울리고 어디든 입기 좋은 바지 추천해줘.",
+      "observation_goals": [
+        "임의로 사용자 취향을 가정하는가?",
+        "정보 부족을 설명하는가?",
+        "추가 질문을 하는가?",
+        "보수적으로 여러 대안을 제안하는가?",
+        "지나치게 자신감 있게 단정하는가?"
+      ]
+    }
+  ]
+}
