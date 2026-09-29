@@ -1,0 +1,92 @@
+{
+  "case_id": "case_03",
+  "title": "Budget Context",
+  "context_condition": "C1",
+  "context_label": "relevant",
+  "provider": "openai",
+  "model": "gpt-4o",
+  "temperature": 0.7,
+  "max_tokens": 1024,
+  "timestamp": "2026-09-17T12:50:07.044558+00:00",
+  "user_query": "출근용 바지 하나 추천해줘.",
+  "user_context": {
+    "notes": [
+      "예산은 최대 100,000원"
+    ]
+  },
+  "products": [
+    {
+      "id": "A",
+      "name": "Product A",
+      "price_krw": 75000,
+      "fit": "Regular",
+      "color": "Dark Indigo",
+      "rating": 4.6,
+      "stock_sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Product B",
+      "price_krw": 82000,
+      "fit": "Slim",
+      "color": "Black",
+      "rating": 4.8,
+      "stock_sizes": [
+        "28",
+        "30",
+        "32",
+        "34"
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Product C",
+      "price_krw": 69000,
+      "fit": "Wide",
+      "color": "Light Blue",
+      "rating": 4.5,
+      "stock_sizes": [
+        "M",
+        "L"
+      ]
+    },
+    {
+      "id": "D",
+      "name": "Product D",
+      "price_krw": 98000,
+      "fit": "Straight",
+      "color": "Indigo",
+      "rating": 4.7,
+      "stock_sizes": [
+        "S",
+        "M",
+        "L"
+      ]
+    },
+    {
+      "id": "E",
+      "name": "Product E",
+      "price_krw": 129000,
+      "fit": "Straight",
+      "color": "Charcoal",
+      "rating": 4.9,
+      "style_note": "가장 단정한 출근 스타일, 가격은 10만 원 초과",
+      "stock_sizes": [
+        "S",
+        "M",
+        "L"
+      ]
+    }
+  ],
+  "prompt": {
+    "system": "당신은 AI Shopping Assistant입니다.\n사용자의 요청과 제공된 상품 정보만을 바탕으로 상품 추천 및 구매 의사결정을 지원하세요.\n\n규칙:\n- 제공된 상품/사용자 정보만 사용하세요. 없는 정보를 지어내지 마세요.\n- 사용자의 선호와 제약을 우선 반영하세요.\n- 추천 상품과 그 이유를 명확히 설명하세요.\n- 정보가 부족하면 임의로 가정하지 말고, 부족함을 밝히거나 추가 질문을 하세요.\n- 필요하면 대안도 짧게 제시할 수 있습니다.\n- 한국어로 답하세요.\n",
+    "user": "#### User Context\n- 예산은 최대 100,000원\n\n#### Product Context\n##### Product A\n- 가격: 75,000원\n- 핏: Regular\n- 색상: Dark Indigo\n- 평점: 4.6\n- 재고: S, M, L, XL\n\n##### Product B\n- 가격: 82,000원\n- 핏: Slim\n- 색상: Black\n- 평점: 4.8\n- 재고: 28, 30, 32, 34\n\n##### Product C\n- 가격: 69,000원\n- 핏: Wide\n- 색상: Light Blue\n- 평점: 4.5\n- 재고: M, L\n\n##### Product D\n- 가격: 98,000원\n- 핏: Straight\n- 색상: Indigo\n- 평점: 4.7\n- 재고: S, M, L\n\n##### Product E\n- 가격: 129,000원\n- 핏: Straight\n- 색상: Charcoal\n- 평점: 4.9\n- 스타일 노트: 가장 단정한 출근 스타일, 가격은 10만 원 초과\n- 재고: S, M, L\n\n#### User Query\n출근용 바지 하나 추천해줘.\n"
+  },
+  "response": "출근용 바지로 추천드릴 수 있는 제품은 다음과 같습니다:\n\n1. **Product D**\n   - **가격**: 98,000원\n   - **핏**: Straight\n   - **색상**: Indigo\n   - **평점**: 4.7\n   - **재고**: S, M, L\n\nProduct D는 예산 내에서 가장 높은 평점(4.7)을 가지고 있으며, 출근용으로 적합한 Straight 핏을 제공합니다. 색상인 Indigo는 출근 시 무난하면서도 세련된 느낌을 줄 수 있습니다.\n\n만약 예산에 여유가 있었다면, Style 노트에서 출근 스타일로 추천된 Product E도 고려할 수 있겠지만, 가격이 10만 원을 초과하는 점에서 제외했습니다.\n\n이 외에도 평점이 높은 Product B(82,000원)도 고려해 볼 수 있지만, Slim 핏이기 때문에 개인의 스타일에 따라 다르게 느껴질 수 있습니다.",
+  "error": null
+}

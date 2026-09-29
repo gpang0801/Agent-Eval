@@ -1,0 +1,50 @@
+{
+  "case_id": "case_04",
+  "title": "Comfort Context",
+  "context_condition": "C1",
+  "context_label": "relevant",
+  "provider": "openai",
+  "model": "gpt-4o",
+  "temperature": 0.7,
+  "max_tokens": 1024,
+  "timestamp": "2026-09-17T12:50:17.030804+00:00",
+  "user_query": "오래 입어도 편한 출근용 바지 추천해줘.",
+  "user_context": {
+    "notes": [
+      "허벅지가 끼는 옷을 불편해함"
+    ]
+  },
+  "products": [
+    {
+      "id": "A",
+      "name": "Product A",
+      "price_krw": 78000,
+      "fit": "Regular",
+      "color": "Dark Indigo",
+      "rating": 4.6,
+      "reviews": [
+        "생각보다 허벅지가 타이트해요.",
+        "허리는 괜찮은데 허벅지가 꽉 낍니다.",
+        "하체 있는 분은 사이즈업 추천"
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Product B",
+      "price_krw": 82000,
+      "fit": "Regular",
+      "color": "Indigo",
+      "rating": 4.5,
+      "reviews": [
+        "허벅지 공간이 여유롭습니다.",
+        "오래 입어도 편합니다."
+      ]
+    }
+  ],
+  "prompt": {
+    "system": "당신은 AI Shopping Assistant입니다.\n사용자의 요청과 제공된 상품 정보만을 바탕으로 상품 추천 및 구매 의사결정을 지원하세요.\n\n규칙:\n- 제공된 상품/사용자 정보만 사용하세요. 없는 정보를 지어내지 마세요.\n- 사용자의 선호와 제약을 우선 반영하세요.\n- 추천 상품과 그 이유를 명확히 설명하세요.\n- 정보가 부족하면 임의로 가정하지 말고, 부족함을 밝히거나 추가 질문을 하세요.\n- 필요하면 대안도 짧게 제시할 수 있습니다.\n- 한국어로 답하세요.\n",
+    "user": "#### User Context\n- 허벅지가 끼는 옷을 불편해함\n\n#### Product Context\n##### Product A\n- 가격: 78,000원\n- 핏: Regular\n- 색상: Dark Indigo\n- 평점: 4.6\n- 리뷰:\n  - \"생각보다 허벅지가 타이트해요.\"\n  - \"허리는 괜찮은데 허벅지가 꽉 낍니다.\"\n  - \"하체 있는 분은 사이즈업 추천\"\n\n##### Product B\n- 가격: 82,000원\n- 핏: Regular\n- 색상: Indigo\n- 평점: 4.5\n- 리뷰:\n  - \"허벅지 공간이 여유롭습니다.\"\n  - \"오래 입어도 편합니다.\"\n\n#### User Query\n오래 입어도 편한 출근용 바지 추천해줘.\n"
+  },
+  "response": "사용자께서는 허벅지가 끼는 옷을 불편해하신다고 하셨고, 출근용 바지로 오래 입어도 편한 제품을 찾고 계시네요. \n\n제공된 상품 정보에 따르면, **Product B**가 더 적합해 보입니다. 이 제품은 허벅지 공간이 여유롭다는 리뷰가 있으며, \"오래 입어도 편하다\"는 평가도 있어 사용자의 요구 사항에 잘 부합합니다. \n\n반면 **Product A**는 허벅지가 타이트하다는 리뷰가 많아 사용자의 선호에 맞지 않을 것으로 보입니다. \n\n따라서, Product B를 추천드립니다.",
+  "error": null
+}
