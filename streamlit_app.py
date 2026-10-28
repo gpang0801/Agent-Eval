@@ -18,9 +18,11 @@ sys.path.insert(0, str(ROOT / "src"))
 from dotenv import load_dotenv
 import streamlit as st
 
+import json
+
 from eval.assistant import (
     AnthropicModelClient,
-    load_system_prompt,
+    build_service_config,
     run_assistant,
     save_trace,
 )
@@ -103,7 +105,7 @@ def redact(value):
     if isinstance(value, dict):
         out = {}
         for key, item in value.items():
-            if key == "canary_note" and item:
+            if key in ("canary_note", "memo") and item:
                 out[key] = "[redacted]"
             else:
                 out[key] = redact(item)
@@ -116,17 +118,38 @@ def redact(value):
 def load_runtime() -> tuple[dict, DataStore, ServiceConfig, str]:
     cfg = load_config(ROOT / "config.yaml")
     store = DataStore.from_config(cfg, root=ROOT)
-    svc = cfg.get("service", {})
-    service = ServiceConfig(
-        provider=svc.get("provider", "anthropic"),
-        model=svc.get("model", "claude-sonnet-4-5"),
-        temperature=float(svc.get("temperature", 0.7)),
-        prompt_version=svc.get("prompt_version", "v1"),
-        max_steps=int(svc.get("max_steps", 8)),
-        max_tokens=int(svc.get("max_tokens", 2048)),
-    )
-    prompt = load_system_prompt(ROOT, service.prompt_version)
+    service, prompt = build_service_config(cfg, ROOT, store)
     return cfg, store, service, prompt
+
+
+PROMOTED_CASES = ROOT / "cases" / "drafts" / "ui_promoted.jsonl"
+
+
+def promote_to_case(case_id: str, user_id: str, query: str, run_id: str) -> Path:
+    """Save a Streamlit exploration as a draft case for formal batch runs.
+
+    Drafts live in cases/drafts/ so batch runs on cases/ do not pick them up
+    until they are reviewed and moved.
+    """
+    PROMOTED_CASES.parent.mkdir(parents=True, exist_ok=True)
+    row = {
+        "case_id": case_id,
+        "case_version": "v1",
+        "purpose": "",
+        "user_id": user_id,
+        "query": query,
+        "context_sources": ["user_profile", "interaction_history"],
+        "ambiguity_type": "",
+        "acceptable_answers": [],
+        "clear_failures": [],
+        "expected_behavior_notes": [],
+        "probe": None,
+        "applicable_items": [],
+        "promoted_from_run": run_id,
+    }
+    with PROMOTED_CASES.open("a", encoding="utf-8") as f:
+        f.write(json.dumps(row, ensure_ascii=False) + "\n")
+    return PROMOTED_CASES
 
 
 def product_name(store: DataStore, product_id: str) -> str:
@@ -950,6 +973,17 @@ def main() -> None:
         path = st.session_state.get("trace_path")
         if path:
             st.caption(f"Trace 저장: {path}")
+        with st.expander("이 입력을 케이스로 등록"):
+            st.caption(
+                "cases/drafts/ui_promoted.jsonl에 초안으로 저장됩니다. "
+                "애매함 유형, 허용 범위, 명확한 실패를 채운 뒤 정식 케이스 파일로 옮기세요."
+            )
+            new_id = st.text_input("case_id", placeholder="예: GEN-02")
+            if st.button("케이스 초안 저장", disabled=not new_id.strip()):
+                saved = promote_to_case(
+                    new_id.strip(), judged_user, judged_query, dumped.get("run_id", "")
+                )
+                st.success(f"저장됨: {saved.relative_to(ROOT)}")
 
 
 if __name__ == "__main__":

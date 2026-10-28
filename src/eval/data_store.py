@@ -59,6 +59,32 @@ class DataStore:
         rows = [r for r in self.reviews if r.product_id == product_id]
         return rows[:limit]
 
+    def categories(self) -> list[str]:
+        return sorted({p.category for p in self.products.values() if p.category})
+
+    def subcategories(self) -> list[str]:
+        return sorted({p.subcategory for p in self.products.values() if p.subcategory})
+
+    def reviewer_info(self, review: Review) -> dict[str, Any]:
+        """Public reviewer context shown with a review (no internal user id).
+
+        Mirrors what shopping sites usually display next to a review:
+        the reviewer's body profile and the size they bought.
+        """
+        info: dict[str, Any] = {}
+        user = self.users.get(review.user_id or "")
+        if user and user.profile:
+            prof = user.profile.model_dump(exclude_none=True)
+            for key in ("height_cm", "weight_kg", "body_type"):
+                if key in prof:
+                    info[key] = prof[key]
+        for it in self.interactions:
+            if it.user_id == review.user_id and it.product_id == review.product_id:
+                if it.selected_size:
+                    info["selected_size"] = it.selected_size
+                break
+        return info
+
     def interactions_for(
         self,
         user_id: str,
@@ -76,6 +102,7 @@ class DataStore:
         self,
         *,
         category: str | None = None,
+        subcategory: str | None = None,
         color: str | None = None,
         min_price: float | None = None,
         max_price: float | None = None,
@@ -87,6 +114,8 @@ class DataStore:
         out: list[dict[str, Any]] = []
         for p in self.products.values():
             if category and (p.category or "").lower() != category.lower():
+                continue
+            if subcategory and (p.subcategory or "").lower() != subcategory.lower():
                 continue
             if brand and (p.brand or "").lower() != brand.lower():
                 continue
@@ -110,6 +139,7 @@ class DataStore:
                     "name": p.name,
                     "brand": p.brand,
                     "category": p.category,
+                    "subcategory": p.subcategory,
                     "price": p.price,
                     "currency": p.currency,
                     "colors": p.colors,

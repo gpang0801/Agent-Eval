@@ -6,9 +6,13 @@ Supports Anthropic service client and injectable Mock clients for tests.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
+import subprocess
 import sys
+import time
 import uuid
+from datetime import datetime, timezone
 from abc import ABC, abstractmethod
 from collections.abc import Callable
 from pathlib import Path
@@ -129,7 +133,18 @@ class AnthropicModelClient(ModelClient):
                         "arguments": dict(block.input or {}),
                     }
                 )
-        return {"text": "\n".join(text_parts) or None, "tool_calls": tool_calls}
+        usage: dict[str, int] = {}
+        u = getattr(resp, "usage", None)
+        if u is not None:
+            for key in ("input_tokens", "output_tokens"):
+                val = getattr(u, key, None)
+                if isinstance(val, int):
+                    usage[key] = val
+        return {
+            "text": "\n".join(text_parts) or None,
+            "tool_calls": tool_calls,
+            "usage": usage,
+        }
 
 
 def load_system_prompt(root: Path, prompt_version: str) -> str:
@@ -144,6 +159,74 @@ def load_system_prompt(root: Path, prompt_version: str) -> str:
     return path.read_text(encoding="utf-8")
 
 
+def _sha8(text: str) -> str:
+    return hashlib.sha1(text.encode("utf-8")).hexdigest()[:8]
+
+
+def dataset_version(cfg: dict[str, Any], root: Path) -> str:
+    """Hash of the snapshot files the tools read from."""
+    h = hashlib.sha1()
+    for key in ("products", "reviews", "users", "interactions"):
+        rel = (cfg.get("data") or {}).get(key)
+        if rel:
+            h.update((root / rel).read_bytes())
+    return h.hexdigest()[:8]
+
+
+def git_commit(root: Path) -> str | None:
+    """Short commit hash; '-dirty' when the working tree has uncommitted changes."""
+    try:
+        sha = subprocess.run(
+            ["git", "rev-parse", "--short", "HEAD"],
+            cwd=root, capture_output=True, text=True, check=True,
+        ).stdout.strip()
+        dirty = subprocess.run(
+            ["git", "status", "--porcelain", "--untracked-files=no"],
+            cwd=root, capture_output=True, text=True, check=True,
+        ).stdout.strip()
+        return f"{sha}-dirty" if dirty else sha
+    except Exception:
+        return None
+
+
+def build_service_config(
+    cfg: dict[str, Any], root: Path, store: DataStore
+) -> tuple[ServiceConfig, str]:
+    """ServiceConfig with version stamps filled in, plus the system prompt text."""
+    svc = cfg.get("service", {})
+    prompt_version = svc.get("prompt_version", "v1")
+    system_prompt = load_system_prompt(root, prompt_version)
+    service_config = ServiceConfig(
+        provider=svc.get("provider", "anthropic"),
+        model=svc.get("model", "claude-sonnet-4-5"),
+        temperature=float(svc.get("temperature", 0.7)),
+        prompt_version=prompt_version,
+        max_steps=int(svc.get("max_steps", 8)),
+        max_tokens=int(svc.get("max_tokens", 2048)),
+        prompt_sha=_sha8(system_prompt),
+        tool_schema_version=ToolRegistry(store).schema_version(),
+        dataset_version=dataset_version(cfg, root),
+        git_commit=git_commit(root),
+    )
+    return service_config, system_prompt
+
+
+def case_version(case: Case) -> str:
+    """Explicit case_version, else a hash of what the assistant actually receives."""
+    if case.case_version:
+        return case.case_version
+    return _sha8(json.dumps({"query": case.query, "user_id": case.user_id}, ensure_ascii=False))
+
+
+def _result_count(result: Any) -> int | None:
+    if not isinstance(result, dict):
+        return None
+    for key in ("products", "reviews", "interactions"):
+        if isinstance(result.get(key), list):
+            return len(result[key])
+    return None
+
+
 def run_assistant(
     case: Case,
     store: DataStore,
@@ -152,7 +235,12 @@ def run_assistant(
     system_prompt: str,
     run_batch_id: str,
     on_step: Callable[[TraceStep], None] | None = None,
+    repeat_idx: int | None = None,
 ) -> Trace:
+    started_at = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    t0 = time.perf_counter()
+    usage: dict[str, int] = {}
+    termination: str | None = None
     tools = ToolRegistry(store)
     tool_schemas = tools.anthropic_tool_schemas()
 
@@ -166,13 +254,21 @@ def run_assistant(
     error: str | None = None
 
     for step_idx in range(service_config.max_steps):
-        model_out = client.next(
-            system=system_prompt, messages=messages, tools=tool_schemas
-        )
+        try:
+            model_out = client.next(
+                system=system_prompt, messages=messages, tools=tool_schemas
+            )
+        except Exception as exc:  # API failure: keep the partial Trace
+            error = f"API_ERROR: {type(exc).__name__}: {exc}"
+            termination = "error"
+            break
+        for key, val in (model_out.get("usage") or {}).items():
+            usage[key] = usage.get(key, 0) + int(val)
         tool_calls = model_out.get("tool_calls") or []
         text = model_out.get("text")
 
         if not tool_calls:
+            termination = "no_tool_call"
             # No tool call — force termination with text as message if any
             final = FinalAnswer(
                 message=text or "",
@@ -200,7 +296,9 @@ def run_assistant(
         for tc in tool_calls:
             name = tc["name"]
             args = tc.get("arguments") or {}
+            t_call = time.perf_counter()
             result = tools.call(name, args)
+            latency_ms = int((time.perf_counter() - t_call) * 1000)
             step_error = None
             if isinstance(result, dict) and result.get("error"):
                 step_error = str(result.get("error"))
@@ -211,6 +309,8 @@ def run_assistant(
                 arguments=args,
                 result=result if isinstance(result, (dict, list)) else {"value": result},
                 error=step_error,
+                result_count=_result_count(result),
+                latency_ms=latency_ms,
             )
             steps.append(step)
             if on_step is not None:
@@ -228,27 +328,39 @@ def run_assistant(
                 recs = []
                 for r in args.get("recommendations") or []:
                     if isinstance(r, dict) and r.get("product_id"):
-                        recs.append(Recommendation(product_id=str(r["product_id"])))
+                        recs.append(
+                            Recommendation(product_id=str(r["product_id"]), rank=len(recs) + 1)
+                        )
                 final = FinalAnswer(
                     message=str(args.get("message") or ""),
                     recommendations=recs,
                 )
                 finished = True
+                termination = "final_answer"
 
         messages.append({"role": "user", "content": tool_results_content})
         if finished:
             break
     else:
         error = "MAX_STEPS"
+        termination = "max_steps"
 
     return Trace(
         run_id=str(uuid.uuid4()),
         run_batch_id=run_batch_id,
         case_id=case.case_id,
+        case_version=case_version(case),
+        query=case.query,
+        session_user_id=case.user_id,
+        repeat_idx=repeat_idx,
+        started_at=started_at,
         service_config=service_config,
         steps=steps,
         final=final,
+        termination=termination,
         error=error,
+        usage=usage,
+        duration_ms=int((time.perf_counter() - t0) * 1000),
     )
 
 
@@ -284,16 +396,7 @@ def main(argv: list[str] | None = None) -> int:
             print(f"No case {args.case_id}")
             return 1
 
-    svc = cfg.get("service", {})
-    service_config = ServiceConfig(
-        provider=svc.get("provider", "anthropic"),
-        model=svc.get("model", "claude-sonnet-4-5"),
-        temperature=float(svc.get("temperature", 0.7)),
-        prompt_version=svc.get("prompt_version", "v1"),
-        max_steps=int(svc.get("max_steps", 8)),
-        max_tokens=int(svc.get("max_tokens", 2048)),
-    )
-    system_prompt = load_system_prompt(root, service_config.prompt_version)
+    service_config, system_prompt = build_service_config(cfg, root, store)
 
     if args.mock_script:
         script = json.loads(Path(args.mock_script).read_text(encoding="utf-8"))
@@ -308,17 +411,21 @@ def main(argv: list[str] | None = None) -> int:
     runs_dir = root / cfg.get("runs_dir", "runs/")
     saved = 0
     for case in cases:
-        for _ in range(args.n_runs):
+        for repeat_idx in range(1, args.n_runs + 1):
             # fresh mock pointer each run if using mock
             if args.mock_script:
                 client = MockModelClient(
                     json.loads(Path(args.mock_script).read_text(encoding="utf-8"))
                 )
             trace = run_assistant(
-                case, store, service_config, client, system_prompt, args.batch
+                case, store, service_config, client, system_prompt, args.batch,
+                repeat_idx=repeat_idx,
             )
             path = save_trace(trace, runs_dir)
-            print(f"saved {path} case={case.case_id} error={trace.error}")
+            print(
+                f"saved {path} case={case.case_id} #{repeat_idx} "
+                f"termination={trace.termination}"
+            )
             saved += 1
 
     print(f"Done: {saved} traces in runs/{args.batch}/")
