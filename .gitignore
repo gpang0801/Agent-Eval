@@ -9,3 +9,13 @@ __pycache__/
 *.log
 .pytest_cache/
 node_modules/
+*.egg-info/
+dist/
+build/
+
+# Raw external dataset dumps (do not commit)
+data/raw/
+data/adapters/cache/
+# Full normalized dumps built locally from raw (large)
+data/full/
+

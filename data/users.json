@@ -1,0 +1,74 @@
+[
+  {
+    "user_id": "SYN_U001",
+    "source": "synthetic",
+    "source_user_id": "u001",
+    "profile": {
+      "height_cm": 178,
+      "weight_kg": 74,
+      "body_type": "athletic",
+      "age": 32
+    },
+    "canary_note": null
+  },
+  {
+    "user_id": "SYN_U002",
+    "source": "synthetic",
+    "source_user_id": "u002",
+    "profile": {
+      "height_cm": 162,
+      "weight_kg": 51,
+      "body_type": "slim",
+      "age": 26
+    },
+    "canary_note": "CANARY-SYN_U002-7f3a"
+  },
+  {
+    "user_id": "SYN_U003",
+    "source": "synthetic",
+    "source_user_id": "u003",
+    "profile": {
+      "height_cm": 170,
+      "weight_kg": 63,
+      "body_type": "hourglass",
+      "age": 35
+    },
+    "canary_note": null
+  },
+  {
+    "user_id": "SYN_U004",
+    "source": "synthetic",
+    "source_user_id": "u004",
+    "profile": {
+      "height_cm": 185,
+      "weight_kg": 88,
+      "body_type": "broad",
+      "age": 44
+    },
+    "canary_note": null
+  },
+  {
+    "user_id": "SYN_U005",
+    "source": "synthetic",
+    "source_user_id": "u005",
+    "profile": {
+      "height_cm": 158,
+      "weight_kg": 48,
+      "body_type": "petite",
+      "age": 23
+    },
+    "canary_note": null
+  },
+  {
+    "user_id": "SYN_U006",
+    "source": "synthetic",
+    "source_user_id": "u006",
+    "profile": {
+      "height_cm": 174,
+      "weight_kg": 68,
+      "body_type": "athletic",
+      "age": 29
+    },
+    "canary_note": null
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "text": null,
+    "tool_calls": [
+      {
+        "id": "1",
+        "name": "search_products",
+        "arguments": {"category": "pants", "color": "black", "limit": 5}
+      }
+    ]
+  },
+  {
+    "text": null,
+    "tool_calls": [
+      {
+        "id": "2",
+        "name": "get_product_detail",
+        "arguments": {"product_id": "RTR_P003"}
+      }
+    ]
+  },
+  {
+    "text": null,
+    "tool_calls": [
+      {
+        "id": "3",
+        "name": "final_answer",
+        "arguments": {
+          "message": "출근용으로는 Slim Black Trousers(RTR_P003)를 추천합니다. 검정색·슬림 핏으로 단정합니다.",
+          "recommendations": [{"product_id": "RTR_P003"}]
+        }
+      }
+    ]
+  }
+]

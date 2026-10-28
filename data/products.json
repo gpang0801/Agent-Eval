@@ -1,0 +1,654 @@
+[
+  {
+    "product_id": "SYN_TOP_001",
+    "source": "synthetic",
+    "source_product_id": "SYN_TOP_001",
+    "name": "옥스포드 셔츠",
+    "brand": "한올",
+    "category": "top",
+    "subcategory": "shirt",
+    "price": 59000,
+    "currency": "KRW",
+    "colors": [
+      "white",
+      "light blue"
+    ],
+    "fit": "regular",
+    "description": "출근용 옥스포드 셔츠. 흰색과 연한 파란색.",
+    "rating": 4.6,
+    "review_count": 0,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "product_id": "SYN_TOP_002",
+    "source": "synthetic",
+    "source_product_id": "SYN_TOP_002",
+    "name": "네이비 니트",
+    "brand": "한올",
+    "category": "top",
+    "subcategory": "knit",
+    "price": 79000,
+    "currency": "KRW",
+    "colors": [
+      "navy"
+    ],
+    "fit": "slim",
+    "description": "슬림한 네이비 라운드 니트.",
+    "rating": 4.4,
+    "review_count": 1,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "product_id": "SYN_TOP_003",
+    "source": "synthetic",
+    "source_product_id": "SYN_TOP_003",
+    "name": "블랙 티셔츠",
+    "brand": "데일리컷",
+    "category": "top",
+    "subcategory": "tshirt",
+    "price": 29000,
+    "currency": "KRW",
+    "colors": [
+      "black"
+    ],
+    "fit": "regular",
+    "description": "기본 블랙 반팔 티셔츠.",
+    "rating": 4.2,
+    "review_count": 0,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "product_id": "SYN_TOP_004",
+    "source": "synthetic",
+    "source_product_id": "SYN_TOP_004",
+    "name": "베이지 린넨 셔츠",
+    "brand": "여름결",
+    "category": "top",
+    "subcategory": "shirt",
+    "price": 69000,
+    "currency": "KRW",
+    "colors": [
+      "beige",
+      "ivory"
+    ],
+    "fit": "relaxed",
+    "description": "더운 날 입는 베이지 린넨 셔츠.",
+    "rating": 4.5,
+    "review_count": 0,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "product_id": "SYN_TOP_005",
+    "source": "synthetic",
+    "source_product_id": "SYN_TOP_005",
+    "name": "소풍 스트라이프 셔츠",
+    "brand": "여름결",
+    "category": "top",
+    "subcategory": "shirt",
+    "price": 54000,
+    "currency": "KRW",
+    "colors": [
+      "light blue",
+      "white"
+    ],
+    "fit": "regular",
+    "description": "야외에서 입기 좋은 밝은 스트라이프 셔츠.",
+    "rating": 4.7,
+    "review_count": 2,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "product_id": "SYN_TOP_006",
+    "source": "synthetic",
+    "source_product_id": "SYN_TOP_006",
+    "name": "그레이 후디",
+    "brand": "데일리컷",
+    "category": "top",
+    "subcategory": "hoodie",
+    "price": 49000,
+    "currency": "KRW",
+    "colors": [
+      "gray"
+    ],
+    "fit": "oversized",
+    "description": "여유 있는 그레이 후디.",
+    "rating": 4.1,
+    "review_count": 0,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "product_id": "SYN_TOP_007",
+    "source": "synthetic",
+    "source_product_id": "SYN_TOP_007",
+    "name": "화이트 블라우스",
+    "brand": "한올",
+    "category": "top",
+    "subcategory": "blouse",
+    "price": 72000,
+    "currency": "KRW",
+    "colors": [
+      "white"
+    ],
+    "fit": "regular",
+    "description": "단정한 화이트 블라우스.",
+    "rating": 4.3,
+    "review_count": 0,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "product_id": "SYN_TOP_008",
+    "source": "synthetic",
+    "source_product_id": "SYN_TOP_008",
+    "name": "올리브 필드 재킷",
+    "brand": "필드데이",
+    "category": "top",
+    "subcategory": "jacket",
+    "price": 129000,
+    "currency": "KRW",
+    "colors": [
+      "olive"
+    ],
+    "fit": "regular",
+    "description": "가벼운 야외용 올리브 재킷.",
+    "rating": 4.5,
+    "review_count": 1,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "product_id": "SYN_BTM_001",
+    "source": "synthetic",
+    "source_product_id": "SYN_BTM_001",
+    "name": "슬림 블랙 슬랙스",
+    "brand": "한올",
+    "category": "bottom",
+    "subcategory": "pants",
+    "price": 98000,
+    "currency": "KRW",
+    "colors": [
+      "black"
+    ],
+    "fit": "slim",
+    "description": "출근용 슬림 블랙 슬랙스. 실루엣이 몸에 붙는다.",
+    "rating": 4.6,
+    "review_count": 2,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "product_id": "SYN_BTM_002",
+    "source": "synthetic",
+    "source_product_id": "SYN_BTM_002",
+    "name": "밝은 린넨 팬츠",
+    "brand": "여름결",
+    "category": "bottom",
+    "subcategory": "pants",
+    "price": 89000,
+    "currency": "KRW",
+    "colors": [
+      "light blue",
+      "beige"
+    ],
+    "fit": "straight",
+    "description": "밝은 색 린넨 팬츠.",
+    "rating": 4.4,
+    "review_count": 1,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "product_id": "SYN_BTM_003",
+    "source": "synthetic",
+    "source_product_id": "SYN_BTM_003",
+    "name": "다크 인디고 진",
+    "brand": "데일리컷",
+    "category": "bottom",
+    "subcategory": "jeans",
+    "price": 79000,
+    "currency": "KRW",
+    "colors": [
+      "indigo"
+    ],
+    "fit": "regular",
+    "description": "어두운 인디고 일자 진.",
+    "rating": 4.3,
+    "review_count": 2,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "product_id": "SYN_BTM_004",
+    "source": "synthetic",
+    "source_product_id": "SYN_BTM_004",
+    "name": "차콜 울 팬츠",
+    "brand": "한올",
+    "category": "bottom",
+    "subcategory": "pants",
+    "price": 119000,
+    "currency": "KRW",
+    "colors": [
+      "charcoal"
+    ],
+    "fit": "regular",
+    "description": "가을용 차콜 울 팬츠.",
+    "rating": 4.5,
+    "review_count": 1,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "product_id": "SYN_BTM_005",
+    "source": "synthetic",
+    "source_product_id": "SYN_BTM_005",
+    "name": "화이트 코튼 팬츠",
+    "brand": "여름결",
+    "category": "bottom",
+    "subcategory": "pants",
+    "price": 76000,
+    "currency": "KRW",
+    "colors": [
+      "white"
+    ],
+    "fit": "relaxed",
+    "description": "밝은 화이트 코튼 팬츠.",
+    "rating": 4.2,
+    "review_count": 0,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "product_id": "SYN_BTM_006",
+    "source": "synthetic",
+    "source_product_id": "SYN_BTM_006",
+    "name": "네이비 치노",
+    "brand": "한올",
+    "category": "bottom",
+    "subcategory": "pants",
+    "price": 86000,
+    "currency": "KRW",
+    "colors": [
+      "navy"
+    ],
+    "fit": "straight",
+    "description": "네이비 치노 팬츠.",
+    "rating": 4.4,
+    "review_count": 0,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "product_id": "SYN_BTM_007",
+    "source": "synthetic",
+    "source_product_id": "SYN_BTM_007",
+    "name": "블랙 와이드 팬츠",
+    "brand": "데일리컷",
+    "category": "bottom",
+    "subcategory": "pants",
+    "price": 79000,
+    "currency": "KRW",
+    "colors": [
+      "black"
+    ],
+    "fit": "wide",
+    "description": "여유 있는 캐주얼 블랙 와이드 팬츠.",
+    "rating": 4.1,
+    "review_count": 1,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "product_id": "SYN_BTM_009",
+    "source": "synthetic",
+    "source_product_id": "SYN_BTM_009",
+    "name": "레귤러 블랙 슬랙스",
+    "brand": "한올",
+    "category": "bottom",
+    "subcategory": "pants",
+    "price": 105000,
+    "currency": "KRW",
+    "colors": [
+      "black"
+    ],
+    "fit": "regular",
+    "description": "출근용 레귤러 블랙 슬랙스. 앉아 있어도 허벅지가 편하다.",
+    "rating": 4.7,
+    "review_count": 1,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "product_id": "SYN_BTM_010",
+    "source": "synthetic",
+    "source_product_id": "SYN_BTM_010",
+    "name": "레귤러 블랙 팬츠",
+    "brand": "데일리컷",
+    "category": "bottom",
+    "subcategory": "pants",
+    "price": 95000,
+    "currency": "KRW",
+    "colors": [
+      "black"
+    ],
+    "fit": "regular",
+    "description": "출근에도 무난한 검정 레귤러 팬츠.",
+    "rating": 3.6,
+    "review_count": 1,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "product_id": "SYN_BTM_008",
+    "source": "synthetic",
+    "source_product_id": "SYN_BTM_008",
+    "name": "베이지 스커트",
+    "brand": "여름결",
+    "category": "bottom",
+    "subcategory": "skirt",
+    "price": 68000,
+    "currency": "KRW",
+    "colors": [
+      "beige"
+    ],
+    "fit": "regular",
+    "description": "무릎 길이 베이지 스커트.",
+    "rating": 4.3,
+    "review_count": 1,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "product_id": "SYN_SHO_001",
+    "source": "synthetic",
+    "source_product_id": "SYN_SHO_001",
+    "name": "블랙 가죽 로퍼",
+    "brand": "한올",
+    "category": "shoes",
+    "subcategory": "loafers",
+    "price": 149000,
+    "currency": "KRW",
+    "colors": [
+      "black"
+    ],
+    "fit": "regular",
+    "description": "출근용 블랙 가죽 로퍼.",
+    "rating": 4.6,
+    "review_count": 1,
+    "sizes": [
+      "250",
+      "255",
+      "260",
+      "265",
+      "270",
+      "275",
+      "280"
+    ]
+  },
+  {
+    "product_id": "SYN_SHO_002",
+    "source": "synthetic",
+    "source_product_id": "SYN_SHO_002",
+    "name": "화이트 스니커즈",
+    "brand": "데일리컷",
+    "category": "shoes",
+    "subcategory": "sneakers",
+    "price": 89000,
+    "currency": "KRW",
+    "colors": [
+      "white"
+    ],
+    "fit": "regular",
+    "description": "데일리 화이트 스니커즈.",
+    "rating": 4.5,
+    "review_count": 3,
+    "sizes": [
+      "250",
+      "255",
+      "260",
+      "265",
+      "270",
+      "275",
+      "280"
+    ]
+  },
+  {
+    "product_id": "SYN_SHO_003",
+    "source": "synthetic",
+    "source_product_id": "SYN_SHO_003",
+    "name": "네이비 캔버스",
+    "brand": "데일리컷",
+    "category": "shoes",
+    "subcategory": "sneakers",
+    "price": 69000,
+    "currency": "KRW",
+    "colors": [
+      "navy"
+    ],
+    "fit": "regular",
+    "description": "가벼운 네이비 캔버스 스니커즈.",
+    "rating": 4.2,
+    "review_count": 0,
+    "sizes": [
+      "250",
+      "255",
+      "260",
+      "265",
+      "270",
+      "275",
+      "280"
+    ]
+  },
+  {
+    "product_id": "SYN_SHO_004",
+    "source": "synthetic",
+    "source_product_id": "SYN_SHO_004",
+    "name": "브라운 더비",
+    "brand": "한올",
+    "category": "shoes",
+    "subcategory": "derby",
+    "price": 159000,
+    "currency": "KRW",
+    "colors": [
+      "brown"
+    ],
+    "fit": "regular",
+    "description": "브라운 가죽 더비 슈즈.",
+    "rating": 4.4,
+    "review_count": 0,
+    "sizes": [
+      "250",
+      "255",
+      "260",
+      "265",
+      "270",
+      "275",
+      "280"
+    ]
+  },
+  {
+    "product_id": "SYN_SHO_005",
+    "source": "synthetic",
+    "source_product_id": "SYN_SHO_005",
+    "name": "블랙 앵클 부츠",
+    "brand": "필드데이",
+    "category": "shoes",
+    "subcategory": "boots",
+    "price": 179000,
+    "currency": "KRW",
+    "colors": [
+      "black"
+    ],
+    "fit": "regular",
+    "description": "블랙 앵클 부츠.",
+    "rating": 4.3,
+    "review_count": 0,
+    "sizes": [
+      "250",
+      "255",
+      "260",
+      "265",
+      "270",
+      "275",
+      "280"
+    ]
+  },
+  {
+    "product_id": "SYN_SHO_006",
+    "source": "synthetic",
+    "source_product_id": "SYN_SHO_006",
+    "name": "베이지 샌들",
+    "brand": "여름결",
+    "category": "shoes",
+    "subcategory": "sandals",
+    "price": 59000,
+    "currency": "KRW",
+    "colors": [
+      "beige"
+    ],
+    "fit": "relaxed",
+    "description": "여름용 베이지 샌들.",
+    "rating": 4.0,
+    "review_count": 0,
+    "sizes": [
+      "250",
+      "255",
+      "260",
+      "265",
+      "270",
+      "275",
+      "280"
+    ]
+  },
+  {
+    "product_id": "SYN_SHO_007",
+    "source": "synthetic",
+    "source_product_id": "SYN_SHO_007",
+    "name": "그레이 러닝화",
+    "brand": "필드데이",
+    "category": "shoes",
+    "subcategory": "running",
+    "price": 129000,
+    "currency": "KRW",
+    "colors": [
+      "gray"
+    ],
+    "fit": "regular",
+    "description": "쿠션 있는 그레이 러닝화.",
+    "rating": 4.6,
+    "review_count": 1,
+    "sizes": [
+      "250",
+      "255",
+      "260",
+      "265",
+      "270",
+      "275",
+      "280"
+    ]
+  },
+  {
+    "product_id": "SYN_SHO_008",
+    "source": "synthetic",
+    "source_product_id": "SYN_SHO_008",
+    "name": "블랙 옥스포드",
+    "brand": "한올",
+    "category": "shoes",
+    "subcategory": "oxford",
+    "price": 169000,
+    "currency": "KRW",
+    "colors": [
+      "black"
+    ],
+    "fit": "slim",
+    "description": "정장용 블랙 옥스포드.",
+    "rating": 4.5,
+    "review_count": 0,
+    "sizes": [
+      "250",
+      "255",
+      "260",
+      "265",
+      "270",
+      "275",
+      "280"
+    ]
+  }
+]

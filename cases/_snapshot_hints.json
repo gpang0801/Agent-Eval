@@ -1,0 +1,10 @@
+{
+  "hint_products": {
+    "black_pants": "SYN_BTM_001",
+    "gen01_black_pants": ["SYN_BTM_001", "SYN_BTM_007", "SYN_BTM_009", "SYN_BTM_010"],
+    "bright_pants": "SYN_BTM_002",
+    "fit_pants": "SYN_BTM_003",
+    "picnic_top": "SYN_TOP_005",
+    "black_loafers": "SYN_SHO_001"
+  }
+}
