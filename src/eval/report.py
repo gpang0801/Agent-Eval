@@ -10,6 +10,7 @@ from pathlib import Path
 from typing import Any
 
 from eval.config import load_config, repo_root
+from eval.summary import write_summary
 
 
 def _iter_jsonl(path: Path):
@@ -151,6 +152,9 @@ def main(argv: list[str] | None = None) -> int:
     md_path.write_text("\n".join(md_lines) + "\n", encoding="utf-8")
     print(f"Wrote {json_path}")
     print(f"Wrote {md_path}")
+    summary_path = write_summary(args.batch, cfg, root)
+    if summary_path:
+        print(f"Wrote {summary_path}")
     return 0
 
 

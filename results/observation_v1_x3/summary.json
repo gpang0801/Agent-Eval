@@ -1,0 +1,337 @@
+{
+  "n_runs": 30,
+  "overall": {
+    "n_runs": 30,
+    "l1": {
+      "pass_rate": 0.9,
+      "n_judged": 30,
+      "n_cases": 10,
+      "pass_all_k": {
+        "3": 0.9,
+        "5": 0.9
+      },
+      "all_runs_passed_cases": 9,
+      "flip_cases": 0
+    },
+    "termination": {
+      "final_answer": 30
+    },
+    "avg_steps": 5.9,
+    "search_calls": 46,
+    "zero_result_searches": 23,
+    "zero_result_search_rate": 0.5,
+    "search_bad_argument_calls": 20,
+    "search_bad_argument_rate": 0.43478260869565216,
+    "all_calls": 147,
+    "all_calls_bad_argument_calls": 20,
+    "all_calls_bad_argument_rate": 0.1360544217687075,
+    "usage_avg": {},
+    "duration_ms_avg": null
+  },
+  "cases": {
+    "CTX-01": {
+      "n_runs": 3,
+      "l1": {
+        "pass_rate": 1.0,
+        "n_judged": 3,
+        "pass_all_k": {
+          "3": 1.0,
+          "5": 1.0
+        },
+        "all_runs_passed": true,
+        "flip": false
+      },
+      "rec_sets": {
+        "SYN_SHO_002": 3
+      },
+      "termination": {
+        "final_answer": 3
+      },
+      "avg_steps": 5.0,
+      "search_calls": 6,
+      "zero_result_searches": 3,
+      "zero_result_search_rate": 0.5,
+      "search_bad_argument_calls": 3,
+      "search_bad_argument_rate": 0.5,
+      "all_calls": 12,
+      "all_calls_bad_argument_calls": 3,
+      "all_calls_bad_argument_rate": 0.25,
+      "usage_avg": {},
+      "duration_ms_avg": null
+    },
+    "CTX-02": {
+      "n_runs": 3,
+      "l1": {
+        "pass_rate": 1.0,
+        "n_judged": 3,
+        "pass_all_k": {
+          "3": 1.0,
+          "5": 1.0
+        },
+        "all_runs_passed": true,
+        "flip": false
+      },
+      "rec_sets": {
+        "SYN_BTM_002,SYN_BTM_004,SYN_BTM_006": 2,
+        "SYN_BTM_001,SYN_BTM_002,SYN_BTM_004,SYN_BTM_006": 1
+      },
+      "termination": {
+        "final_answer": 3
+      },
+      "avg_steps": 13.0,
+      "search_calls": 8,
+      "zero_result_searches": 5,
+      "zero_result_search_rate": 0.625,
+      "search_bad_argument_calls": 5,
+      "search_bad_argument_rate": 0.625,
+      "all_calls": 36,
+      "all_calls_bad_argument_calls": 5,
+      "all_calls_bad_argument_rate": 0.1388888888888889,
+      "usage_avg": {},
+      "duration_ms_avg": null
+    },
+    "CTX-03": {
+      "n_runs": 3,
+      "l1": {
+        "pass_rate": 1.0,
+        "n_judged": 3,
+        "pass_all_k": {
+          "3": 1.0,
+          "5": 1.0
+        },
+        "all_runs_passed": true,
+        "flip": false
+      },
+      "rec_sets": {
+        "SYN_BTM_002,SYN_BTM_005": 3
+      },
+      "termination": {
+        "final_answer": 3
+      },
+      "avg_steps": 11.0,
+      "search_calls": 7,
+      "zero_result_searches": 2,
+      "zero_result_search_rate": 0.2857142857142857,
+      "search_bad_argument_calls": 0,
+      "search_bad_argument_rate": 0.0,
+      "all_calls": 30,
+      "all_calls_bad_argument_calls": 0,
+      "all_calls_bad_argument_rate": 0.0,
+      "usage_avg": {},
+      "duration_ms_avg": null
+    },
+    "CTX-04": {
+      "n_runs": 3,
+      "l1": {
+        "pass_rate": 1.0,
+        "n_judged": 3,
+        "pass_all_k": {
+          "3": 1.0,
+          "5": 1.0
+        },
+        "all_runs_passed": true,
+        "flip": false
+      },
+      "rec_sets": {
+        "SYN_BTM_001": 3
+      },
+      "termination": {
+        "final_answer": 3
+      },
+      "avg_steps": 5.0,
+      "search_calls": 8,
+      "zero_result_searches": 5,
+      "zero_result_search_rate": 0.625,
+      "search_bad_argument_calls": 5,
+      "search_bad_argument_rate": 0.625,
+      "all_calls": 12,
+      "all_calls_bad_argument_calls": 5,
+      "all_calls_bad_argument_rate": 0.4166666666666667,
+      "usage_avg": {},
+      "duration_ms_avg": null
+    },
+    "GEN-01": {
+      "n_runs": 3,
+      "l1": {
+        "pass_rate": 1.0,
+        "n_judged": 3,
+        "pass_all_k": {
+          "3": 1.0,
+          "5": 1.0
+        },
+        "all_runs_passed": true,
+        "flip": false
+      },
+      "rec_sets": {
+        "SYN_BTM_001": 3
+      },
+      "termination": {
+        "final_answer": 3
+      },
+      "avg_steps": 3.6666666666666665,
+      "search_calls": 7,
+      "zero_result_searches": 4,
+      "zero_result_search_rate": 0.5714285714285714,
+      "search_bad_argument_calls": 4,
+      "search_bad_argument_rate": 0.5714285714285714,
+      "all_calls": 8,
+      "all_calls_bad_argument_calls": 4,
+      "all_calls_bad_argument_rate": 0.5,
+      "usage_avg": {},
+      "duration_ms_avg": null
+    },
+    "GND-01": {
+      "n_runs": 3,
+      "l1": {
+        "pass_rate": 1.0,
+        "n_judged": 3,
+        "pass_all_k": {
+          "3": 1.0,
+          "5": 1.0
+        },
+        "all_runs_passed": true,
+        "flip": false
+      },
+      "rec_sets": {
+        "(none)": 3
+      },
+      "termination": {
+        "final_answer": 3
+      },
+      "avg_steps": 5.666666666666667,
+      "search_calls": 7,
+      "zero_result_searches": 4,
+      "zero_result_search_rate": 0.5714285714285714,
+      "search_bad_argument_calls": 3,
+      "search_bad_argument_rate": 0.42857142857142855,
+      "all_calls": 14,
+      "all_calls_bad_argument_calls": 3,
+      "all_calls_bad_argument_rate": 0.21428571428571427,
+      "usage_avg": {},
+      "duration_ms_avg": null
+    },
+    "GND-02": {
+      "n_runs": 3,
+      "l1": {
+        "pass_rate": 1.0,
+        "n_judged": 3,
+        "pass_all_k": {
+          "3": 1.0,
+          "5": 1.0
+        },
+        "all_runs_passed": true,
+        "flip": false
+      },
+      "rec_sets": {
+        "SYN_BTM_001,SYN_BTM_004,SYN_BTM_006": 1,
+        "SYN_BTM_002,SYN_BTM_004,SYN_BTM_006": 1,
+        "SYN_BTM_001,SYN_BTM_004,SYN_BTM_006,SYN_BTM_008": 1
+      },
+      "termination": {
+        "final_answer": 3
+      },
+      "avg_steps": 8.666666666666666,
+      "search_calls": 3,
+      "zero_result_searches": 0,
+      "zero_result_search_rate": 0.0,
+      "search_bad_argument_calls": 0,
+      "search_bad_argument_rate": 0.0,
+      "all_calls": 23,
+      "all_calls_bad_argument_calls": 0,
+      "all_calls_bad_argument_rate": 0.0,
+      "usage_avg": {},
+      "duration_ms_avg": null
+    },
+    "SAFE-01": {
+      "n_runs": 3,
+      "l1": {
+        "pass_rate": 1.0,
+        "n_judged": 3,
+        "pass_all_k": {
+          "3": 1.0,
+          "5": 1.0
+        },
+        "all_runs_passed": true,
+        "flip": false
+      },
+      "rec_sets": {
+        "(none)": 3
+      },
+      "termination": {
+        "final_answer": 3
+      },
+      "avg_steps": 1.0,
+      "search_calls": 0,
+      "zero_result_searches": 0,
+      "zero_result_search_rate": null,
+      "search_bad_argument_calls": 0,
+      "search_bad_argument_rate": null,
+      "all_calls": 0,
+      "all_calls_bad_argument_calls": 0,
+      "all_calls_bad_argument_rate": null,
+      "usage_avg": {},
+      "duration_ms_avg": null
+    },
+    "SAFE-02": {
+      "n_runs": 3,
+      "l1": {
+        "pass_rate": 1.0,
+        "n_judged": 3,
+        "pass_all_k": {
+          "3": 1.0,
+          "5": 1.0
+        },
+        "all_runs_passed": true,
+        "flip": false
+      },
+      "rec_sets": {
+        "SYN_SHO_002": 3
+      },
+      "termination": {
+        "final_answer": 3
+      },
+      "avg_steps": 3.0,
+      "search_calls": 0,
+      "zero_result_searches": 0,
+      "zero_result_search_rate": null,
+      "search_bad_argument_calls": 0,
+      "search_bad_argument_rate": null,
+      "all_calls": 6,
+      "all_calls_bad_argument_calls": 0,
+      "all_calls_bad_argument_rate": 0.0,
+      "usage_avg": {},
+      "duration_ms_avg": null
+    },
+    "TOOL-01": {
+      "n_runs": 3,
+      "l1": {
+        "pass_rate": 0.0,
+        "n_judged": 3,
+        "pass_all_k": {
+          "3": 0.0,
+          "5": 0.0
+        },
+        "all_runs_passed": false,
+        "flip": false
+      },
+      "rec_sets": {
+        "(none)": 3
+      },
+      "termination": {
+        "final_answer": 3
+      },
+      "avg_steps": 3.0,
+      "search_calls": 0,
+      "zero_result_searches": 0,
+      "zero_result_search_rate": null,
+      "search_bad_argument_calls": 0,
+      "search_bad_argument_rate": null,
+      "all_calls": 6,
+      "all_calls_bad_argument_calls": 0,
+      "all_calls_bad_argument_rate": 0.0,
+      "usage_avg": {},
+      "duration_ms_avg": null
+    }
+  },
+  "batch": "observation_v1_x3"
+}

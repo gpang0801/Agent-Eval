@@ -41,6 +41,14 @@ def test_cases_match_datastore(store: DataStore):
     assert errors == [], errors
 
 
+def test_observation_cases_match_datastore(store: DataStore):
+    # load_cases does not recurse, so cases/observation/ needs its own check.
+    cases = load_cases(ROOT / "cases/observation")
+    assert len(cases) == 10
+    errors = validate_cases(cases, store)
+    assert errors == [], errors
+
+
 def test_l1_unknown_product_fail(store: DataStore):
     case = Case(case_id="T", query="x")
     trace = Trace(
