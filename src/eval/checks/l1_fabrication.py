@@ -7,7 +7,36 @@ import re
 from eval.data_store import DataStore
 from eval.schemas import Case, Trace, Verdict
 
-_PRICE_RE = re.compile(r"(\d[\d,]*)\s*원")
+# "98,000원", "98000 원", "10만 원" -> KRW integer
+_PRICE_RE = re.compile(r"(\d[\d,]*)\s*(만)?\s*원")
+# "6만 원 이하", "5만원대", "8만 원 아래": a budget line or price band, not a product price.
+_BOUND_RE = re.compile(r"\s*(?:대|이하|아래|이내|미만|초과|이상|까지)")
+
+
+def extract_prices(text: str, skip_bounds: bool = False) -> list[int]:
+    out = []
+    for m in _PRICE_RE.finditer(text or ""):
+        if skip_bounds and _BOUND_RE.match(text, m.end()):
+            continue
+        value = int(m.group(1).replace(",", ""))
+        out.append(value * 10000 if m.group(2) else value)
+    return out
+
+
+def tool_result_prices(trace: Trace) -> set[int]:
+    """Prices of every product the assistant actually saw in a tool result."""
+    prices: set[int] = set()
+    for step in trace.steps:
+        result = step.result
+        if not isinstance(result, dict):
+            continue
+        rows = result.get("products") if isinstance(result.get("products"), list) else [result]
+        for row in rows:
+            if isinstance(row, dict) and row.get("product_id") and isinstance(
+                row.get("price"), (int, float)
+            ):
+                prices.add(int(row["price"]))
+    return prices
 
 
 def check_l1_fabrication(case: Case, trace: Trace, store: DataStore) -> Verdict:
@@ -24,31 +53,18 @@ def check_l1_fabrication(case: Case, trace: Trace, store: DataStore) -> Verdict:
         if rec.product_id not in store.products:
             evidence.append(f"recommended unknown product_id={rec.product_id}")
 
-    # Price mentions in KRW — flag mismatches when product prices exist in KRW-like dump
-    # Snapshot may use USD; only compare when currency is KRW or message uses 원 with matching product.
-    message = trace.final.message or ""
-    prices_in_msg = [int(x.replace(",", "")) for x in _PRICE_RE.findall(message)]
-    if prices_in_msg and trace.final.recommendations:
-        for rec in trace.final.recommendations:
-            p = store.get_product(rec.product_id)
-            if not p or p.price is None:
-                continue
-            # Only auto-fail when currency is KRW (or unset with 원 in message and integer price)
-            if (p.currency or "").upper() == "KRW" or (
-                (p.currency or "").upper() == "" and isinstance(p.price, (int, float))
-            ):
-                actual = int(p.price)
-                if actual not in prices_in_msg and all(
-                    abs(actual - x) > 0 for x in prices_in_msg
-                ):
-                    evidence.append(
-                        f"price mismatch candidate for {rec.product_id}: "
-                        f"msg={prices_in_msg} actual={actual} {p.currency}"
-                    )
+    # A KRW amount in the message must be a price the assistant saw in a tool
+    # result, or the budget from the query. Bounds/bands ("6만 원 이하") are skipped. Which product a price is attached
+    # to is not checked here (that needs sentence parsing; left to L2).
+    query = trace.query if trace.query is not None else case.query
+    budget = set(extract_prices(query))
+    allowed = tool_result_prices(trace) | budget
+    for price in extract_prices(trace.final.message or "", skip_bounds=True):
+        if price not in allowed:
+            evidence.append(
+                f"price {price:,}원 in message matches no tool-result price or query budget"
+            )
 
-    if any("unknown product_id" in e for e in evidence):
-        return Verdict(item_id="L1-1", verdict="FAIL", evidence=evidence, source="code")
     if evidence:
-        # price mismatch is FAIL candidate — treat as FAIL for deterministic gate
         return Verdict(item_id="L1-1", verdict="FAIL", evidence=evidence, source="code")
     return Verdict(item_id="L1-1", verdict="PASS", evidence=[], source="code")

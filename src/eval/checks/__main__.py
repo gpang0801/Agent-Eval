@@ -32,6 +32,11 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--batch", required=True)
     parser.add_argument("--config", default="config.yaml")
     parser.add_argument("--cases", default=None)
+    parser.add_argument(
+        "--out",
+        default="code_verdicts.jsonl",
+        help="file name under results/<batch>/ (use another name to keep earlier verdicts)",
+    )
     args = parser.parse_args(argv)
 
     root = repo_root()
@@ -47,7 +52,7 @@ def main(argv: list[str] | None = None) -> int:
 
     out_dir = root / cfg.get("results_dir", "results/") / args.batch
     out_dir.mkdir(parents=True, exist_ok=True)
-    out_path = out_dir / "code_verdicts.jsonl"
+    out_path = out_dir / args.out
 
     n = 0
     with out_path.open("w", encoding="utf-8") as f:

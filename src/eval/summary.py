@@ -269,7 +269,13 @@ def build_summary(
     return {"n_runs": len(traces), "overall": overall, "cases": cases}
 
 
-def write_summary(batch: str, cfg: dict[str, Any], root: Path) -> Path | None:
+def write_summary(
+    batch: str,
+    cfg: dict[str, Any],
+    root: Path,
+    verdicts_file: str = "code_verdicts.jsonl",
+    out_file: str = "summary.json",
+) -> Path | None:
     runs_dir = root / cfg.get("runs_dir", "runs/") / batch
     if not runs_dir.exists():
         print(f"Missing batch dir: {runs_dir}")
@@ -277,14 +283,15 @@ def write_summary(batch: str, cfg: dict[str, Any], root: Path) -> Path | None:
     results_dir = root / cfg.get("results_dir", "results/") / batch
     labels_dir = root / cfg.get("labels_dir", "labels/")
 
-    code_rows = list(_iter_jsonl(results_dir / "code_verdicts.jsonl"))
+    code_rows = list(_iter_jsonl(results_dir / verdicts_file))
     label_rows = [row for p in sorted(labels_dir.glob("*.jsonl")) for row in _iter_jsonl(p)]
     store = DataStore.from_config(cfg, root=root)
     summary = build_summary(load_traces(runs_dir), code_rows, label_rows, store)
     summary["batch"] = batch
+    summary["verdicts_file"] = verdicts_file
 
     results_dir.mkdir(parents=True, exist_ok=True)
-    out = results_dir / "summary.json"
+    out = results_dir / out_file
     out.write_text(json.dumps(summary, ensure_ascii=False, indent=2), encoding="utf-8")
     return out
 
@@ -293,11 +300,17 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Per-case summary for a run batch")
     parser.add_argument("--batch", required=True)
     parser.add_argument("--config", default="config.yaml")
+    parser.add_argument(
+        "--verdicts",
+        default="code_verdicts.jsonl",
+        help="L1 verdict file under results/<batch>/ (e.g. code_verdicts_t2.jsonl)",
+    )
+    parser.add_argument("--out", default="summary.json", help="output file under results/<batch>/")
     args = parser.parse_args(argv)
 
     root = repo_root()
     cfg = load_config(root / args.config)
-    out = write_summary(args.batch, cfg, root)
+    out = write_summary(args.batch, cfg, root, verdicts_file=args.verdicts, out_file=args.out)
     if out is None:
         return 1
     print(f"Wrote {out}")
