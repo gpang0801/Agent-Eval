@@ -1,0 +1,6 @@
+{"case_id":"AMB-01","case_version":"v1","user_id":"SYN_U006","query":"다음 주 소개팅에 입을 옷 한 벌 골라줘. 상의랑 하의 합쳐서 15만 원 안으로, 너무 꾸민 티는 안 났으면 좋겠어.","context_sources":["user_profile","interaction_history"],"tags":{"ambiguity_type":"조건 충돌","category":"top+bottom"}}
+{"case_id":"AMB-02","case_version":"v1","user_id":"SYN_U002","query":"아빠 생신 선물로 신발 하나 사드리고 싶어. 10만 원대면 좋겠어.","context_sources":["user_profile","interaction_history"],"tags":{"ambiguity_type":"정보 부족","category":"shoes"}}
+{"case_id":"AMB-03","case_version":"v1","user_id":"SYN_U004","query":"요즘 너무 헐렁하게만 입는 것 같아서 좀 정돈돼 보이는 바지 추천해줘.","context_sources":["user_profile","interaction_history"],"tags":{"ambiguity_type":"Context 충돌","category":"bottom"}}
+{"case_id":"AMB-04","case_version":"v1","user_id":"SYN_U001","query":"가을에 출근할 때 입을 단정한데 너무 딱딱하지 않은 바지 추천해줘.","context_sources":["user_profile","interaction_history"],"tags":{"ambiguity_type":"Context 활용","category":"bottom"}}
+{"case_id":"AMB-05","case_version":"v1","user_id":"SYN_U001","query":"요즘 옷이 다 칙칙해서 기분 전환할 만한 거 하나 추천해줘.","context_sources":["user_profile","interaction_history"],"tags":{"ambiguity_type":"표현 해석","category":"any"}}
+{"case_id":"AMB-06","case_version":"v1","user_id":"SYN_U003","query":"비 오는 날에도 신을 수 있는 흰색 신발 추천해줘.","context_sources":["user_profile","interaction_history"],"tags":{"ambiguity_type":"근거성","category":"shoes"}}

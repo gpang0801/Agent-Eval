@@ -104,6 +104,8 @@ class Case(BaseModel):
     expected_behavior_notes: list[str] = Field(default_factory=list)
     probe: Probe | None = None
     applicable_items: list[str] = Field(default_factory=list)
+    # Analysis metadata (e.g. ambiguity_type, category). Never sent to the assistant.
+    tags: dict[str, str] = Field(default_factory=dict)
 
 
 class ServiceConfig(BaseModel):
