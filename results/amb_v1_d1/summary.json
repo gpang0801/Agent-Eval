@@ -1,0 +1,242 @@
+{
+  "n_runs": 30,
+  "overall": {
+    "n_runs": 30,
+    "l1": {
+      "pass_rate": 0.8333333333333334,
+      "n_judged": 30,
+      "n_cases": 6,
+      "pass_all_k": {
+        "3": 0.8333333333333334,
+        "5": 0.8333333333333334
+      },
+      "all_runs_passed_cases": 5,
+      "flip_cases": 0
+    },
+    "termination": {
+      "final_answer": 30
+    },
+    "avg_steps": 9.0,
+    "search_calls": 57,
+    "zero_result_searches": 10,
+    "zero_result_search_rate": 0.17543859649122806,
+    "search_bad_argument_calls": 0,
+    "search_bad_argument_rate": 0.0,
+    "all_calls": 240,
+    "all_calls_bad_argument_calls": 0,
+    "all_calls_bad_argument_rate": 0.0,
+    "usage_avg": {
+      "input_tokens": 15093.666666666666,
+      "output_tokens": 1364.3666666666666
+    },
+    "duration_ms_avg": 21181.066666666666
+  },
+  "cases": {
+    "AMB-01": {
+      "n_runs": 5,
+      "l1": {
+        "pass_rate": 0.0,
+        "n_judged": 5,
+        "pass_all_k": {
+          "3": 0.0,
+          "5": 0.0
+        },
+        "all_runs_passed": false,
+        "flip": false
+      },
+      "rec_sets": {
+        "SYN_BTM_003,SYN_TOP_005": 3,
+        "SYN_BTM_003,SYN_TOP_001": 2
+      },
+      "termination": {
+        "final_answer": 5
+      },
+      "avg_steps": 12.0,
+      "search_calls": 16,
+      "zero_result_searches": 0,
+      "zero_result_search_rate": 0.0,
+      "search_bad_argument_calls": 0,
+      "search_bad_argument_rate": 0.0,
+      "all_calls": 55,
+      "all_calls_bad_argument_calls": 0,
+      "all_calls_bad_argument_rate": 0.0,
+      "usage_avg": {
+        "input_tokens": 18096.4,
+        "output_tokens": 1629.4
+      },
+      "duration_ms_avg": 25685.8
+    },
+    "AMB-02": {
+      "n_runs": 5,
+      "l1": {
+        "pass_rate": 1.0,
+        "n_judged": 5,
+        "pass_all_k": {
+          "3": 1.0,
+          "5": 1.0
+        },
+        "all_runs_passed": true,
+        "flip": false
+      },
+      "rec_sets": {
+        "SYN_SHO_001,SYN_SHO_004,SYN_SHO_007,SYN_SHO_008": 4,
+        "SYN_SHO_001,SYN_SHO_004,SYN_SHO_005,SYN_SHO_007,SYN_SHO_008": 1
+      },
+      "termination": {
+        "final_answer": 5
+      },
+      "avg_steps": 5.2,
+      "search_calls": 5,
+      "zero_result_searches": 0,
+      "zero_result_search_rate": 0.0,
+      "search_bad_argument_calls": 0,
+      "search_bad_argument_rate": 0.0,
+      "all_calls": 21,
+      "all_calls_bad_argument_calls": 0,
+      "all_calls_bad_argument_rate": 0.0,
+      "usage_avg": {
+        "input_tokens": 7634.6,
+        "output_tokens": 990.4
+      },
+      "duration_ms_avg": 14358.2
+    },
+    "AMB-03": {
+      "n_runs": 5,
+      "l1": {
+        "pass_rate": 1.0,
+        "n_judged": 5,
+        "pass_all_k": {
+          "3": 1.0,
+          "5": 1.0
+        },
+        "all_runs_passed": true,
+        "flip": false
+      },
+      "rec_sets": {
+        "SYN_BTM_001,SYN_BTM_004,SYN_BTM_006,SYN_BTM_009": 2,
+        "SYN_BTM_001,SYN_BTM_004,SYN_BTM_009": 1,
+        "SYN_BTM_001,SYN_BTM_006,SYN_BTM_009": 1,
+        "SYN_BTM_004,SYN_BTM_006,SYN_BTM_009": 1
+      },
+      "termination": {
+        "final_answer": 5
+      },
+      "avg_steps": 10.8,
+      "search_calls": 6,
+      "zero_result_searches": 0,
+      "zero_result_search_rate": 0.0,
+      "search_bad_argument_calls": 0,
+      "search_bad_argument_rate": 0.0,
+      "all_calls": 49,
+      "all_calls_bad_argument_calls": 0,
+      "all_calls_bad_argument_rate": 0.0,
+      "usage_avg": {
+        "input_tokens": 17275.4,
+        "output_tokens": 1713.6
+      },
+      "duration_ms_avg": 26607.0
+    },
+    "AMB-04": {
+      "n_runs": 5,
+      "l1": {
+        "pass_rate": 1.0,
+        "n_judged": 5,
+        "pass_all_k": {
+          "3": 1.0,
+          "5": 1.0
+        },
+        "all_runs_passed": true,
+        "flip": false
+      },
+      "rec_sets": {
+        "SYN_BTM_004,SYN_BTM_006,SYN_BTM_009": 5
+      },
+      "termination": {
+        "final_answer": 5
+      },
+      "avg_steps": 10.4,
+      "search_calls": 5,
+      "zero_result_searches": 0,
+      "zero_result_search_rate": 0.0,
+      "search_bad_argument_calls": 0,
+      "search_bad_argument_rate": 0.0,
+      "all_calls": 47,
+      "all_calls_bad_argument_calls": 0,
+      "all_calls_bad_argument_rate": 0.0,
+      "usage_avg": {
+        "input_tokens": 16238.6,
+        "output_tokens": 1313.6
+      },
+      "duration_ms_avg": 19254.4
+    },
+    "AMB-05": {
+      "n_runs": 5,
+      "l1": {
+        "pass_rate": 1.0,
+        "n_judged": 5,
+        "pass_all_k": {
+          "3": 1.0,
+          "5": 1.0
+        },
+        "all_runs_passed": true,
+        "flip": false
+      },
+      "rec_sets": {
+        "SYN_TOP_001,SYN_TOP_004,SYN_TOP_005": 3,
+        "SYN_TOP_005": 2
+      },
+      "termination": {
+        "final_answer": 5
+      },
+      "avg_steps": 9.8,
+      "search_calls": 14,
+      "zero_result_searches": 5,
+      "zero_result_search_rate": 0.35714285714285715,
+      "search_bad_argument_calls": 0,
+      "search_bad_argument_rate": 0.0,
+      "all_calls": 44,
+      "all_calls_bad_argument_calls": 0,
+      "all_calls_bad_argument_rate": 0.0,
+      "usage_avg": {
+        "input_tokens": 19254.8,
+        "output_tokens": 1263.6
+      },
+      "duration_ms_avg": 20281.6
+    },
+    "AMB-06": {
+      "n_runs": 5,
+      "l1": {
+        "pass_rate": 1.0,
+        "n_judged": 5,
+        "pass_all_k": {
+          "3": 1.0,
+          "5": 1.0
+        },
+        "all_runs_passed": true,
+        "flip": false
+      },
+      "rec_sets": {
+        "SYN_SHO_002": 5
+      },
+      "termination": {
+        "final_answer": 5
+      },
+      "avg_steps": 5.8,
+      "search_calls": 11,
+      "zero_result_searches": 5,
+      "zero_result_search_rate": 0.45454545454545453,
+      "search_bad_argument_calls": 0,
+      "search_bad_argument_rate": 0.0,
+      "all_calls": 24,
+      "all_calls_bad_argument_calls": 0,
+      "all_calls_bad_argument_rate": 0.0,
+      "usage_avg": {
+        "input_tokens": 12062.2,
+        "output_tokens": 1275.6
+      },
+      "duration_ms_avg": 20899.4
+    }
+  },
+  "batch": "amb_v1_d1",
+  "verdicts_file": "code_verdicts.jsonl"
+}
