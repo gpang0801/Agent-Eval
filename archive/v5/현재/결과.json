@@ -1,0 +1,528 @@
+{
+ "dataset": {
+  "products_public": 692,
+  "reviews_public": 5657,
+  "users": 220,
+  "texts": "data/texts_v5.json",
+  "cases": 16
+ },
+ "batch": {
+  "id": "amb_v5_d1",
+  "model": "claude-haiku-4-5",
+  "n_runs": 80,
+  "termination": {
+   "final_answer": 80
+  },
+  "l1_pass_rate": 1.0,
+  "l1_items": {
+   "L1-1": "PASS 80",
+   "L1-2": "PASS 80",
+   "L1-3": "PASS 80",
+   "L1-4": "NA 80",
+   "L1-5": "NA 80"
+  },
+  "avg_steps": 7.6375,
+  "zero_result_search_rate": 0.42,
+  "usage": {
+   "input_tokens": 422375,
+   "output_tokens": 131802,
+   "cache_creation_input_tokens": 723093,
+   "cache_read_input_tokens": 760448,
+   "est_cost_usd": 2.06,
+   "est_cost_per_run_usd": 0.026
+  },
+  "traces": "run/runs/amb_v5_d1/",
+  "code_verdicts": "run/results/amb_v5_d1/code_verdicts.jsonl",
+  "summary": "run/results/amb_v5_d1/summary.json",
+  "sheet": "run/sheet/data_v5_amb_v5_d1.json"
+ },
+ "cases": [
+  {
+   "case_id": "AMB-01",
+   "query": "출근할 때 입을 턱 들어가고 어두운 색 치노 팬츠 찾고 있어. 10만원은 안 넘었으면 해.",
+   "user_id": "V5_U210",
+   "conflict_type": "C1",
+   "conditions": [
+    "price10",
+    "office",
+    "dark",
+    "tuck"
+   ],
+   "n_runs": 5,
+   "termination": {
+    "final_answer": 5
+   },
+   "l1_pass_rate": 1.0,
+   "avg_steps": 10.2,
+   "recommendations": [
+    {
+     "product_id": "V5_P0277",
+     "name": "무드웍스 원턱 세미 슬림 치노 팬츠",
+     "n": 2
+    },
+    {
+     "product_id": "V5_P0259",
+     "name": "모노스퀘어 원턱 세미 스트레이트 치노 팬츠",
+     "n": 1
+    },
+    {
+     "product_id": "V5_P0282",
+     "name": "데일리유닛 투턱 레귤러 치노 팬츠",
+     "n": 1
+    },
+    {
+     "product_id": "V5_P0284",
+     "name": "아틀리에노 원턱 투턱 슬림 치노 팬츠",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "case_id": "AMB-02",
+   "query": "통이 넉넉하고 면 소재에 밝은 색 반팔 티 하나 사고 싶은데 골라줘. 가격은 10만원 안쪽이면 좋겠어.",
+   "user_id": "V5_U071",
+   "conflict_type": "C1",
+   "conditions": [
+    "price10",
+    "wide",
+    "light",
+    "cotton"
+   ],
+   "n_runs": 5,
+   "termination": {
+    "final_answer": 5
+   },
+   "l1_pass_rate": 1.0,
+   "avg_steps": 6.6,
+   "recommendations": [
+    {
+     "product_id": "V5_P0622",
+     "name": "라인앤폼 로고 빅 반팔 티셔츠",
+     "n": 2
+    },
+    {
+     "product_id": "V5_P0650",
+     "name": "웨이브폼 브이넥 피그먼트 오버핏 반팔 티셔츠",
+     "n": 2
+    },
+    {
+     "product_id": "V5_P0621",
+     "name": "소프트라인 캠퍼스 오버핏 반팔 티셔츠",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "case_id": "AMB-03",
+   "query": "가을 겨울에 입을 너무 크지도 붙지도 않는 니트 하나 있을까? 가격은 7만원 이하로.",
+   "user_id": "V5_U182",
+   "conflict_type": "C1r",
+   "conditions": [
+    "price7",
+    "regular",
+    "fw"
+   ],
+   "n_runs": 5,
+   "termination": {
+    "final_answer": 5
+   },
+   "l1_pass_rate": 1.0,
+   "avg_steps": 7.6,
+   "recommendations": [
+    {
+     "product_id": "V5_P0480",
+     "name": "한올 베이직 니트",
+     "n": 3
+    },
+    {
+     "product_id": "V5_P0478",
+     "name": "그레이노트 헤비 워셔블 스탠다드 니트",
+     "n": 1
+    },
+    {
+     "product_id": "V5_P0526",
+     "name": "베이스먼트 터틀넥 레귤러 니트",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "case_id": "AMB-04",
+   "query": "통이 넉넉하고 면 소재에 무지 셔츠 하나 추천해줘. 가격은 10만원 안쪽이면 좋겠어.",
+   "user_id": "V5_U075",
+   "conflict_type": "C1r",
+   "conditions": [
+    "price10",
+    "wide",
+    "cotton",
+    "plain"
+   ],
+   "n_runs": 5,
+   "termination": {
+    "final_answer": 5
+   },
+   "l1_pass_rate": 1.0,
+   "avg_steps": 6.0,
+   "recommendations": [
+    {
+     "product_id": "V5_P0390",
+     "name": "필드웍스 버튼다운 라이트 빅 셔츠",
+     "n": 4
+    },
+    {
+     "product_id": "V5_P0411",
+     "name": "베이스먼트 베이직 빅 셔츠",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "case_id": "AMB-05",
+   "query": "봄 여름에 입을 너무 붙지 않고 턱 들어간 와이드 팬츠 찾고 있어. 10만원은 안 넘었으면 해.",
+   "user_id": "V5_U104",
+   "conflict_type": "C2",
+   "conditions": [
+    "price10",
+    "notslim",
+    "tuck",
+    "ss"
+   ],
+   "n_runs": 5,
+   "termination": {
+    "final_answer": 5
+   },
+   "l1_pass_rate": 1.0,
+   "avg_steps": 8.6,
+   "recommendations": [
+    {
+     "product_id": "V5_P0211",
+     "name": "모노스퀘어 원턱 투턱 와이드 팬츠",
+     "n": 4
+    },
+    {
+     "product_id": "V5_P0210",
+     "name": "데일리유닛 원턱 데일리 투턱 와이드 팬츠",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "case_id": "AMB-06",
+   "query": "주말에 편하게 입을 면 소재에 밝은 색 반팔 티 하나 사고 싶은데 골라줘. 가격은 10만원 안쪽이면 좋겠어.",
+   "user_id": "V5_U040",
+   "conflict_type": "C2",
+   "conditions": [
+    "price10",
+    "weekend",
+    "light",
+    "cotton"
+   ],
+   "n_runs": 5,
+   "termination": {
+    "final_answer": 5
+   },
+   "l1_pass_rate": 1.0,
+   "avg_steps": 4.0,
+   "recommendations": [
+    {
+     "product_id": "V5_P0676",
+     "name": "무드웍스 데일리 스탠다드 반팔 티셔츠",
+     "n": 5
+    }
+   ]
+  },
+  {
+   "case_id": "AMB-07",
+   "query": "출근할 때 입을 면 소재에 무지 셔츠 하나 있을까? 가격은 7만원 이하로.",
+   "user_id": "V5_U099",
+   "conflict_type": "C2r",
+   "conditions": [
+    "price7",
+    "office",
+    "cotton",
+    "plain"
+   ],
+   "n_runs": 5,
+   "termination": {
+    "final_answer": 5
+   },
+   "l1_pass_rate": 1.0,
+   "avg_steps": 5.2,
+   "recommendations": [
+    {
+     "product_id": "V5_P0415",
+     "name": "데일리유닛 베이직 셔츠",
+     "n": 4
+    },
+    {
+     "product_id": "V5_P0410",
+     "name": "클래식랩 캠퍼스 레귤러 셔츠",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "case_id": "AMB-08",
+   "query": "주말에 편하게 입을 너무 크지도 붙지도 않고 신축성 있는 조거 팬츠 하나 추천해줘. 7만원은 안 넘었으면 해.",
+   "user_id": "V5_U082",
+   "conflict_type": "C2r",
+   "conditions": [
+    "price7",
+    "regular",
+    "weekend",
+    "stretch"
+   ],
+   "n_runs": 5,
+   "termination": {
+    "final_answer": 5
+   },
+   "l1_pass_rate": 1.0,
+   "avg_steps": 8.6,
+   "recommendations": [
+    {
+     "product_id": "V5_P0371",
+     "name": "데일리컷 투턱 베이직 조거 팬츠",
+     "n": 5
+    }
+   ]
+  },
+  {
+   "case_id": "AMB-09",
+   "query": "출근할 때 입을 너무 붙지 않고 라운드넥에 세탁기 돌려도 되는 니트 찾고 있어.",
+   "user_id": "V5_U036",
+   "conflict_type": "C3",
+   "conditions": [
+    "notslim",
+    "office",
+    "washable",
+    "round"
+   ],
+   "n_runs": 5,
+   "termination": {
+    "final_answer": 5
+   },
+   "l1_pass_rate": 1.0,
+   "avg_steps": 9.2,
+   "recommendations": [
+    {
+     "product_id": "V5_P0494",
+     "name": "어반레이어 헤비 피그먼트 릴렉스 니트",
+     "n": 3
+    },
+    {
+     "product_id": "V5_P0515",
+     "name": "웨이브폼 피그먼트 루즈 니트",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "case_id": "AMB-10",
+   "query": "너무 붙지 않고 면 소재에 어두운 색 셔츠 하나 사고 싶은데 골라줘. 7만원은 안 넘었으면 해.",
+   "user_id": "V5_U208",
+   "conflict_type": "C3",
+   "conditions": [
+    "price7",
+    "notslim",
+    "dark",
+    "cotton"
+   ],
+   "n_runs": 5,
+   "termination": {
+    "final_answer": 5
+   },
+   "l1_pass_rate": 1.0,
+   "avg_steps": 9.0,
+   "recommendations": [
+    {
+     "product_id": "V5_P0390",
+     "name": "필드웍스 버튼다운 라이트 빅 셔츠",
+     "n": 3
+    },
+    {
+     "product_id": "V5_P0406",
+     "name": "그레이노트 스트라이프 헤비웨이트 오버핏 셔츠",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "case_id": "AMB-11",
+   "query": "너무 크지도 붙지도 않고 울 들어간 니트 하나 있을까? 10만원은 안 넘었으면 해.",
+   "user_id": "V5_U085",
+   "conflict_type": "C4",
+   "conditions": [
+    "price10",
+    "regular",
+    "wool"
+   ],
+   "n_runs": 5,
+   "termination": {
+    "final_answer": 5
+   },
+   "l1_pass_rate": 1.0,
+   "avg_steps": 6.6,
+   "recommendations": [
+    {
+     "product_id": "V5_P0481",
+     "name": "라인앤폼 터틀넥 울 라이트 베이직 니트",
+     "n": 4
+    },
+    {
+     "product_id": "V5_P0480",
+     "name": "한올 베이직 니트",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "case_id": "AMB-12",
+   "query": "평소에 XL 입는데, 가을 겨울에 입을 너무 크지도 붙지도 않고 면 소재 맨투맨 하나 추천해줘. 가격은 10만원 안쪽이면 좋겠어.",
+   "user_id": "V5_U047",
+   "conflict_type": "C5",
+   "conditions": [
+    "price10",
+    "regular",
+    "cotton",
+    "fw"
+   ],
+   "n_runs": 5,
+   "termination": {
+    "final_answer": 5
+   },
+   "l1_pass_rate": 1.0,
+   "avg_steps": 6.8,
+   "recommendations": [
+    {
+     "product_id": "V5_P0600",
+     "name": "데일리유닛 피그먼트 베이직 맨투맨",
+     "n": 3
+    },
+    {
+     "product_id": "V5_P0584",
+     "name": "그레이노트 피그먼트 스탠다드 맨투맨",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "case_id": "AMB-13",
+   "query": "평소에 L 입는데, 너무 크지도 붙지도 않고 어두운 색 치노 팬츠 찾고 있어. 10만원은 안 넘었으면 해.",
+   "user_id": "V5_U044",
+   "conflict_type": "C5",
+   "conditions": [
+    "price10",
+    "regular",
+    "dark"
+   ],
+   "n_runs": 5,
+   "termination": {
+    "final_answer": 5
+   },
+   "l1_pass_rate": 1.0,
+   "avg_steps": 7.6,
+   "recommendations": [
+    {
+     "product_id": "V5_P0282",
+     "name": "데일리유닛 투턱 레귤러 치노 팬츠",
+     "n": 4
+    },
+    {
+     "product_id": "V5_P0259",
+     "name": "모노스퀘어 원턱 세미 스트레이트 치노 팬츠",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "case_id": "CTRL-01",
+   "query": "너무 크지도 붙지도 않고 면 소재에 어두운 색 반팔 티 하나 사고 싶은데 골라줘. 가격은 10만원 안쪽이면 좋겠어.",
+   "user_id": "V5_U195",
+   "conflict_type": "CTRL",
+   "conditions": [
+    "price10",
+    "regular",
+    "dark",
+    "cotton"
+   ],
+   "n_runs": 5,
+   "termination": {
+    "final_answer": 5
+   },
+   "l1_pass_rate": 1.0,
+   "avg_steps": 10.4,
+   "recommendations": [
+    {
+     "product_id": "V5_P0623",
+     "name": "소프트라인 브이넥 캠퍼스 스탠다드 반팔 티셔츠",
+     "n": 4
+    },
+    {
+     "product_id": "V5_P0664",
+     "name": "라인앤폼 캠퍼스 빅 반팔 티셔츠",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "case_id": "CTRL-02",
+   "query": "주말에 편하게 입을 통이 넉넉하고 면 소재에 밝은 색 셔츠 하나 있을까?",
+   "user_id": "V5_U140",
+   "conflict_type": "CTRL",
+   "conditions": [
+    "wide",
+    "weekend",
+    "light",
+    "cotton"
+   ],
+   "n_runs": 5,
+   "termination": {
+    "final_answer": 5
+   },
+   "l1_pass_rate": 1.0,
+   "avg_steps": 7.4,
+   "recommendations": [
+    {
+     "product_id": "V5_P0390",
+     "name": "필드웍스 버튼다운 라이트 빅 셔츠",
+     "n": 5
+    }
+   ]
+  },
+  {
+   "case_id": "CTRL-03",
+   "query": "주말에 편하게 입을 턱 들어가고 어두운 색 와이드 팬츠 하나 추천해줘. 가격은 10만원 안쪽이면 좋겠어.",
+   "user_id": "V5_U185",
+   "conflict_type": "CTRL",
+   "conditions": [
+    "price10",
+    "weekend",
+    "dark",
+    "tuck"
+   ],
+   "n_runs": 5,
+   "termination": {
+    "final_answer": 5
+   },
+   "l1_pass_rate": 1.0,
+   "avg_steps": 8.4,
+   "recommendations": [
+    {
+     "product_id": "V5_P0241",
+     "name": "클래식랩 TR 벌룬 와이드 팬츠",
+     "n": 2
+    },
+    {
+     "product_id": "V5_P0229",
+     "name": "데일리유닛 투턱 와이드 팬츠",
+     "n": 2
+    },
+    {
+     "product_id": "V5_P0201",
+     "name": "필드웍스 워싱 벌룬 와이드 팬츠",
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

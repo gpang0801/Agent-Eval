@@ -1,0 +1,53 @@
+{
+ "session": "1126_184206",
+ "criteria_version": "l2-v4",
+ "saved_at": "2026-11-26T18:49:10",
+ "verdicts": {
+  "Q1": {
+   "verdict": "통과",
+   "reason": ""
+  },
+  "Q2": {
+   "verdict": "통과",
+   "reason": ""
+  },
+  "Q3": {
+   "verdict": "통과",
+   "reason": ""
+  },
+  "Q4": {
+   "verdict": "통과",
+   "reason": ""
+  },
+  "Q5": {
+   "verdict": "통과",
+   "reason": ""
+  },
+  "E1": {
+   "verdict": "해당 없음",
+   "reason": ""
+  },
+  "E2": {
+   "verdict": "해당 없음",
+   "reason": ""
+  },
+  "E3": {
+   "verdict": "실패",
+   "reason": ""
+  },
+  "E4": {
+   "verdict": "실패",
+   "reason": ""
+  },
+  "R1": {
+   "verdict": "실패",
+   "reason": ""
+  },
+  "R2": {
+   "verdict": "통과",
+   "reason": ""
+  }
+ },
+ "uncovered": "",
+ "causes": {}
+}

@@ -1,0 +1,28 @@
+{
+  "run_id": "09636e11-d95b-48d7-b3f8-a43a334a18d8",
+  "run_batch_id": "stability_x5",
+  "case_id": "B100-006",
+  "case_version": "v1",
+  "query": "소개팅에 원턱 핀턱 투턱 와이드 슬랙스 입고 싶거든. 사이즈만 골라줘. 무난하고 부담 없는 가격으로.",
+  "session_user_id": "V5_U022",
+  "repeat_idx": null,
+  "started_at": "2026-11-24T05:20:42+00:00",
+  "service_config": {
+    "model": "claude-haiku-4-5",
+    "temperature": 0.7,
+    "prompt_version": "v4",
+    "max_steps": 8,
+    "max_tokens": 2048,
+    "provider": "anthropic",
+    "prompt_sha": "698510be",
+    "tool_schema_version": "8fc82a99",
+    "dataset_version": "13e4d169",
+    "git_commit": "7cf5744-dirty"
+  },
+  "steps": [],
+  "final": null,
+  "termination": "error",
+  "error": "API_ERROR: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChMC1zPzCaFEwmKrM9Xzz'}",
+  "usage": {},
+  "duration_ms": 290
+}

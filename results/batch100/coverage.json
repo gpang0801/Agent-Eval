@@ -1,0 +1,24 @@
+{
+  "pair_tested": 134,
+  "pair_total": 157,
+  "pair_rate": 0.8535031847133758,
+  "triple_tested": 398,
+  "triple_total": 633,
+  "triple_rate": 0.6287519747235387,
+  "data_hit": 125400,
+  "data_total": 125400,
+  "data_rate": 1.0,
+  "data_cells_tested": 15,
+  "data_cells_total": 15,
+  "question_hit": 13,
+  "question_total": 20,
+  "question_miss": [
+    "B100-084",
+    "B100-085",
+    "B100-091",
+    "B100-095",
+    "B100-096",
+    "B100-098",
+    "B100-099"
+  ]
+}

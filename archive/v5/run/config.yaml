@@ -1,0 +1,34 @@
+# Shopping Assistant Evaluation — runtime config
+# Model names and API keys are NOT hardcoded; use env vars.
+
+service:
+  provider: anthropic
+  model: ${ANTHROPIC_MODEL:claude-haiku-4-5}
+  temperature: 0.7
+  max_steps: 8
+  prompt_version: v1
+  max_tokens: 2048
+
+data:
+  products: ../data/products.json
+  reviews: ../data/reviews.json
+  users: ../data/users.json
+  interactions: ../data/interactions.json
+
+cases_dir: ../cases/
+runs_dir: runs/
+labels_dir: labels/
+results_dir: results/
+
+rubric:
+  frozen: false
+
+golden_set:
+  ready: false
+
+judge:
+  enabled: false
+  provider: anthropic
+  model: ${JUDGE_MODEL:claude-sonnet-4-5}
+  temperature: 0.0
+  max_tokens: 2048

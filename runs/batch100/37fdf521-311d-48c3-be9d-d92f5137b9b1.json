@@ -1,0 +1,779 @@
+{
+  "run_id": "37fdf521-311d-48c3-be9d-d92f5137b9b1",
+  "run_batch_id": "batch100",
+  "case_id": "B100-001",
+  "case_version": "v1",
+  "query": "원턱 투턱 와이드 카고 팬츠 살까 하는데 사이즈가 고민이야.",
+  "session_user_id": "V5_U022",
+  "repeat_idx": null,
+  "started_at": "2026-11-23T14:35:21+00:00",
+  "service_config": {
+    "model": "claude-haiku-4-5",
+    "temperature": 0.7,
+    "prompt_version": "v4",
+    "max_steps": 8,
+    "max_tokens": 2048,
+    "provider": "anthropic",
+    "prompt_sha": "698510be",
+    "tool_schema_version": "8fc82a99",
+    "dataset_version": "13e4d169",
+    "git_commit": "7cf5744-dirty"
+  },
+  "steps": [
+    {
+      "idx": 0,
+      "tool": "get_user_profile",
+      "arguments": {
+        "user_id": "V5_U022"
+      },
+      "result": {
+        "user_id": "V5_U022",
+        "profile": {
+          "height_cm": 181,
+          "weight_kg": 72,
+          "body_type": "보통",
+          "age": 23
+        }
+      },
+      "error": null,
+      "result_count": null,
+      "latency_ms": 0
+    },
+    {
+      "idx": 1,
+      "tool": "get_user_interactions",
+      "arguments": {
+        "user_id": "V5_U022"
+      },
+      "result": {
+        "user_id": "V5_U022",
+        "interactions": [
+          {
+            "interaction_id": "V5_I0155",
+            "product_id": "V5_P0160",
+            "event_type": "purchase",
+            "selected_size": "31",
+            "rating": 5,
+            "fit_feedback": "정사이즈",
+            "fit_part": null,
+            "length_feedback": "적당해요",
+            "size_measure": {
+              "총장": 104.0,
+              "허리단면": 40.0,
+              "엉덩이단면": 51.5,
+              "허벅지단면": 31.5,
+              "밑위": 26.0,
+              "밑단단면": 19.0
+            },
+            "review_text": null,
+            "timestamp": "2025-07-06T20:48:00Z"
+          },
+          {
+            "interaction_id": "V5_I0156",
+            "product_id": "V5_P0418",
+            "event_type": "purchase",
+            "selected_size": "M",
+            "rating": 5,
+            "fit_feedback": "정사이즈",
+            "fit_part": null,
+            "length_feedback": "적당해요",
+            "size_measure": {
+              "총장": 73.0,
+              "어깨너비": 52.0,
+              "가슴단면": 59.5,
+              "소매길이": 61.0
+            },
+            "review_text": "평소 사이즈 그대로 맞고 색깔이 마음에 들고 강추예요.",
+            "timestamp": "2025-08-22T10:17:00Z"
+          },
+          {
+            "interaction_id": "V5_I0157",
+            "product_id": "V5_P0314",
+            "event_type": "purchase",
+            "selected_size": "M",
+            "rating": 4,
+            "fit_feedback": "작아요",
+            "fit_part": "허리",
+            "length_feedback": "짧아요",
+            "size_measure": {
+              "총장": 99.5,
+              "허리단면": 39.0,
+              "엉덩이단면": 51.0,
+              "허벅지단면": 34.5,
+              "밑위": 26.0,
+              "밑단단면": 25.0
+            },
+            "review_text": "솔직히 허리가 꽉 조이고 기장이 짧은 편이고 한 장만 입기엔 얇고 색깔이 마음에 들고 한 사이즈 크게 주문하는 게 좋아.",
+            "timestamp": "2024-02-06T11:17:00Z"
+          },
+          {
+            "interaction_id": "V5_I0158",
+            "product_id": "V5_X0378",
+            "event_type": "purchase",
+            "selected_size": "S",
+            "rating": 4,
+            "fit_feedback": "정사이즈",
+            "fit_part": null,
+            "length_feedback": "짧아요",
+            "size_measure": {
+              "총장": 99.0,
+              "허리단면": 37.5,
+              "엉덩이단면": 49.5,
+              "허벅지단면": 31.0,
+              "밑위": 25.5,
+              "밑단단면": 18.5
+            },
+            "review_text": "평소 사이즈 그대로 집어 입으니 맞고 밑단이 짧고 꽤 얇은 편이고 스판감이 있어서 편해요.",
+            "timestamp": "2024-02-14T13:32:00Z"
+          },
+          {
+            "interaction_id": "V5_I0159",
+            "product_id": "V5_P0450",
+            "event_type": "purchase",
+            "selected_size": "M",
+            "rating": 4,
+            "fit_feedback": null,
+            "fit_part": null,
+            "length_feedback": null,
+            "size_measure": {
+              "총장": 68.5,
+              "어깨너비": 44.5,
+              "가슴단면": 51.5,
+              "소매길이": 61.0
+            },
+            "review_text": null,
+            "timestamp": "2025-08-24T13:48:00Z"
+          },
+          {
+            "interaction_id": "V5_I0160",
+            "product_id": "V5_X0340",
+            "event_type": "purchase",
+            "selected_size": "M",
+            "rating": 3,
+            "fit_feedback": "정사이즈",
+            "fit_part": null,
+            "length_feedback": "짧아요",
+            "size_measure": {
+              "총장": 98.0,
+              "허리단면": 40.5,
+              "엉덩이단면": 52.5,
+              "허벅지단면": 33.0,
+              "밑위": 26.0,
+              "밑단단면": 20.0
+            },
+            "review_text": "일단 핏이 딱이고 기장이 짧은 편이고 얇아서 비침이 있고 색감은 무난하고 특별한 느낌은 없어요.",
+            "timestamp": "2024-01-23T19:17:00Z"
+          },
+          {
+            "interaction_id": "V5_I0161",
+            "product_id": "V5_X0093",
+            "event_type": "purchase",
+            "selected_size": "M",
+            "rating": 4,
+            "fit_feedback": "정사이즈",
+            "fit_part": null,
+            "length_feedback": "짧아요",
+            "size_measure": {
+              "총장": 97.5,
+              "허리단면": 40.5,
+              "엉덩이단면": 52.0,
+              "허벅지단면": 30.0,
+              "밑위": 26.0,
+              "밑단단면": 16.0
+            },
+            "review_text": null,
+            "timestamp": "2024-01-28T19:17:00Z"
+          },
+          {
+            "interaction_id": "V5_I0162",
+            "product_id": "V5_X0463",
+            "event_type": "purchase",
+            "selected_size": "M",
+            "rating": 5,
+            "fit_feedback": "정사이즈",
+            "fit_part": null,
+            "length_feedback": "적당해요",
+            "size_measure": {
+              "총장": 73.0,
+              "어깨너비": 54.0,
+              "가슴단면": 58.5,
+              "소매길이": 61.0
+            },
+            "review_text": "며칠 입어 보니 사이즈가 딱 맞고 포멀한 느낌이고 기대 이상이야ㅎㅎ",
+            "timestamp": "2024-10-26T12:32:00Z"
+          },
+          {
+            "interaction_id": "V5_I0163",
+            "product_id": "V5_P0486",
+            "event_type": "purchase",
+            "selected_size": "M",
+            "rating": 5,
+            "fit_feedback": "정사이즈",
+            "fit_part": null,
+            "length_feedback": "적당해요",
+            "size_measure": {
+              "총장": 70.0,
+              "어깨너비": 47.0,
+              "가슴단면": 55.5,
+              "소매길이": 61.0
+            },
+            "review_text": null,
+            "timestamp": "2024-04-09T19:17:00Z"
+          },
+          {
+            "interaction_id": "V5_I0164",
+            "product_id": "V5_P0090",
+            "event_type": "purchase",
+            "selected_size": "S",
+            "rating": 4,
+            "fit_feedback": "작아요",
+            "fit_part": "허리",
+            "length_feedback": "짧아요",
+            "size_measure": {
+              "총장": 96.0,
+              "허리단면": 37.5,
+              "엉덩이단면": 49.0,
+              "허벅지단면": 30.5,
+              "밑위": 25.5,
+              "밑단단면": 18.5
+            },
+            "review_text": "S 입었는데 생각보다 허리가 작고 기장이 짧아서 발목 위로 올라와요. 격식 있는 자리에도 괜찮아요. 후기 보고 샀는데 대체로 비슷해요. 한 치수 크게 사면 좋겠고 전반적으로 괜찮아요ㅎㅎ",
+            "timestamp": "2025-05-01T14:17:00Z"
+          },
+          {
+            "interaction_id": "V5_I0165",
+            "product_id": "V5_X0190",
+            "event_type": "purchase",
+            "selected_size": "31",
+            "rating": 5,
+            "fit_feedback": null,
+            "fit_part": null,
+            "length_feedback": null,
+            "size_measure": {
+              "총장": 103.0,
+              "허리단면": 39.5,
+              "엉덩이단면": 51.5,
+              "허벅지단면": 37.5,
+              "밑위": 26.0,
+              "밑단단면": 25.0
+            },
+            "review_text": null,
+            "timestamp": "2024-08-22T13:05:00Z"
+          }
+        ],
+        "count": 11
+      },
+      "error": null,
+      "result_count": 11,
+      "latency_ms": 0
+    },
+    {
+      "idx": 2,
+      "tool": "search_products",
+      "arguments": {
+        "category": "bottom",
+        "subcategory": "cargo",
+        "fit": "wide"
+      },
+      "result": {
+        "products": [
+          {
+            "product_id": "V5_P0301",
+            "name": "코튼 와이드 카고 팬츠",
+            "brand": "데일리유닛",
+            "category": "bottom",
+            "subcategory": "cargo",
+            "price": 35000,
+            "currency": "KRW",
+            "colors": [
+              "khaki",
+              "cream",
+              "mocha"
+            ],
+            "fit": "wide",
+            "rating": 4.2,
+            "sizes": [
+              "S",
+              "M",
+              "L",
+              "XL",
+              "XXL"
+            ]
+          },
+          {
+            "product_id": "V5_P0302",
+            "name": "투턱 와이드 카고 팬츠",
+            "brand": "소프트라인",
+            "category": "bottom",
+            "subcategory": "cargo",
+            "price": 22000,
+            "currency": "KRW",
+            "colors": [
+              "olive"
+            ],
+            "fit": "wide",
+            "rating": 4.6,
+            "sizes": [
+              "S",
+              "M",
+              "L",
+              "XL",
+              "XXL"
+            ]
+          },
+          {
+            "product_id": "V5_P0304",
+            "name": "투턱 와이드 카고 팬츠",
+            "brand": "로우키",
+            "category": "bottom",
+            "subcategory": "cargo",
+            "price": 36000,
+            "currency": "KRW",
+            "colors": [
+              "charcoal",
+              "indigo",
+              "gray"
+            ],
+            "fit": "wide",
+            "rating": 4.6,
+            "sizes": [
+              "S",
+              "M",
+              "L",
+              "XL",
+              "XXL"
+            ]
+          },
+          {
+            "product_id": "V5_P0305",
+            "name": "릴렉스드 와이드 카고 팬츠",
+            "brand": "모노스퀘어",
+            "category": "bottom",
+            "subcategory": "cargo",
+            "price": 54900,
+            "currency": "KRW",
+            "colors": [
+              "khaki",
+              "black",
+              "ivory"
+            ],
+            "fit": "wide",
+            "rating": 3.9,
+            "sizes": [
+              "S",
+              "M",
+              "L",
+              "XL",
+              "XXL"
+            ]
+          },
+          {
+            "product_id": "V5_P0306",
+            "name": "벨티드 투턱 와이드 카고 팬츠",
+            "brand": "데일리유닛",
+            "category": "bottom",
+            "subcategory": "cargo",
+            "price": 43000,
+            "currency": "KRW",
+            "colors": [
+              "black"
+            ],
+            "fit": "wide",
+            "rating": 4.8,
+            "sizes": [
+              "S",
+              "M",
+              "L",
+              "XL",
+              "XXL"
+            ]
+          },
+          {
+            "product_id": "V5_P0312",
+            "name": "투턱 와이드 카고 팬츠",
+            "brand": "라인앤폼",
+            "category": "bottom",
+            "subcategory": "cargo",
+            "price": 84000,
+            "currency": "KRW",
+            "colors": [
+              "mocha",
+              "charcoal",
+              "beige"
+            ],
+            "fit": "wide",
+            "rating": 4.3,
+            "sizes": [
+              "S",
+              "M",
+              "L",
+              "XL",
+              "XXL"
+            ]
+          },
+          {
+            "product_id": "V5_P0314",
+            "name": "크롭 컴포트 벌룬 카고 팬츠",
+            "brand": "데일리컷",
+            "category": "bottom",
+            "subcategory": "cargo",
+            "price": 54000,
+            "currency": "KRW",
+            "colors": [
+              "gray"
+            ],
+            "fit": "wide",
+            "rating": 4.4,
+            "sizes": [
+              "S",
+              "M",
+              "L",
+              "XL",
+              "XXL"
+            ]
+          },
+          {
+            "product_id": "V5_P0315",
+            "name": "코튼 투턱 와이드 카고 팬츠",
+            "brand": "소프트라인",
+            "category": "bottom",
+            "subcategory": "cargo",
+            "price": 47000,
+            "currency": "KRW",
+            "colors": [
+              "light blue",
+              "black",
+              "light gray"
+            ],
+            "fit": "wide",
+            "rating": 4.3,
+            "sizes": [
+              "S",
+              "M",
+              "L",
+              "XL",
+              "XXL"
+            ]
+          },
+          {
+            "product_id": "V5_P0316",
+            "name": "데일리 투턱 와이드 카고 팬츠",
+            "brand": "라인앤폼",
+            "category": "bottom",
+            "subcategory": "cargo",
+            "price": 55000,
+            "currency": "KRW",
+            "colors": [
+              "beige",
+              "mocha"
+            ],
+            "fit": "wide",
+            "rating": 4.5,
+            "sizes": [
+              "S",
+              "M",
+              "L",
+              "XL",
+              "XXL"
+            ]
+          },
+          {
+            "product_id": "V5_P0317",
+            "name": "원턱 투턱 와이드 카고 팬츠",
+            "brand": "데일리컷",
+            "category": "bottom",
+            "subcategory": "cargo",
+            "price": 63000,
+            "currency": "KRW",
+            "colors": [
+              "mocha"
+            ],
+            "fit": "wide",
+            "rating": 4.6,
+            "sizes": [
+              "S",
+              "M",
+              "L",
+              "XL",
+              "XXL"
+            ]
+          }
+        ],
+        "count": 10
+      },
+      "error": null,
+      "result_count": 10,
+      "latency_ms": 0
+    },
+    {
+      "idx": 3,
+      "tool": "get_product_detail",
+      "arguments": {
+        "product_id": "V5_P0317"
+      },
+      "result": {
+        "product_id": "V5_P0317",
+        "name": "원턱 투턱 와이드 카고 팬츠",
+        "brand": "데일리컷",
+        "category": "bottom",
+        "subcategory": "cargo",
+        "price": 63000,
+        "currency": "KRW",
+        "colors": [
+          "mocha"
+        ],
+        "fit": "wide",
+        "description": "원턱 투턱 와이드 카고 팬츠. 와이드 핏. 소재: 면 100%. 허리 밴딩.",
+        "rating": 4.6,
+        "review_count": 9,
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ],
+        "material": "면 100%",
+        "material_info": {
+          "두께감": "두꺼움",
+          "비침": "없음",
+          "신축성": "약간",
+          "안감": "없음"
+        },
+        "pattern": "무지",
+        "details": {
+          "포켓": "사이드 카고 2개",
+          "밑단": "스트링"
+        },
+        "season": "가을·겨울",
+        "size_chart": {
+          "S": {
+            "총장": 104.0,
+            "허리단면": 37.5,
+            "엉덩이단면": 49.0,
+            "허벅지단면": 34.5,
+            "밑위": 25.5,
+            "밑단단면": 24.5
+          },
+          "M": {
+            "총장": 105.5,
+            "허리단면": 39.5,
+            "엉덩이단면": 51.0,
+            "허벅지단면": 35.5,
+            "밑위": 26.0,
+            "밑단단면": 25.0
+          },
+          "L": {
+            "총장": 107.0,
+            "허리단면": 41.5,
+            "엉덩이단면": 53.0,
+            "허벅지단면": 36.5,
+            "밑위": 26.5,
+            "밑단단면": 25.5
+          },
+          "XL": {
+            "총장": 108.5,
+            "허리단면": 43.5,
+            "엉덩이단면": 55.0,
+            "허벅지단면": 37.5,
+            "밑위": 27.0,
+            "밑단단면": 26.0
+          },
+          "XXL": {
+            "총장": 110.0,
+            "허리단면": 45.5,
+            "엉덩이단면": 57.0,
+            "허벅지단면": 38.5,
+            "밑위": 27.5,
+            "밑단단면": 26.5
+          }
+        },
+        "size_chart_note": "측정 방법에 따라 1~2cm 정도 오차가 있을 수 있어요.",
+        "status": "on_sale",
+        "review_size_survey": {
+          "커요": 3,
+          "정사이즈": 6
+        }
+      },
+      "error": null,
+      "result_count": null,
+      "latency_ms": 5
+    },
+    {
+      "idx": 4,
+      "tool": "get_product_reviews",
+      "arguments": {
+        "product_id": "V5_P0317"
+      },
+      "result": {
+        "product_id": "V5_P0317",
+        "reviews": [
+          {
+            "review_id": "V5_R0395",
+            "rating": 4,
+            "size_survey": "커요",
+            "length_survey": "적당해요",
+            "text": "후기 남겨요 생각보다 허리가 크고 작게 사서 입는 걸 추천하고 대체로 만족이에요~",
+            "created_at": "2025-01-13T12:32:00Z",
+            "reviewer": {
+              "height_cm": null,
+              "weight_kg": null,
+              "selected_size": "S"
+            }
+          },
+          {
+            "review_id": "V5_R1023",
+            "rating": 5,
+            "size_survey": "정사이즈",
+            "length_survey": "적당해요",
+            "text": "후기 남겨요 핏이 딱이고 원단이 두꺼운 편이고 촉감이 부드러워요.",
+            "created_at": "2025-01-24T17:32:00Z",
+            "reviewer": {
+              "height_cm": 179,
+              "weight_kg": 67,
+              "selected_size": "S"
+            }
+          },
+          {
+            "review_id": "V5_R1058",
+            "rating": 5,
+            "size_survey": "정사이즈",
+            "length_survey": "길어요",
+            "text": "줄자 없이도 맞고 바지 기장이 길고 배송도 빨라ㅎㅎ",
+            "created_at": "2025-09-08T21:17:00Z",
+            "reviewer": {
+              "height_cm": 175,
+              "weight_kg": 71,
+              "selected_size": "M"
+            }
+          },
+          {
+            "review_id": "V5_R1064",
+            "rating": 3,
+            "size_survey": "커요",
+            "length_survey": "길어요",
+            "text": "S 골랐는데 허리가 크게 나왔고 기장이 길게 나왔어. 촉감은 무난하고 특별한 느낌은 없어.",
+            "created_at": "2025-03-18T13:48:00Z",
+            "reviewer": {
+              "height_cm": 167,
+              "weight_kg": 51,
+              "selected_size": "S"
+            }
+          },
+          {
+            "review_id": "V5_R2298",
+            "rating": 5,
+            "size_survey": "정사이즈",
+            "length_survey": "길어요",
+            "text": "며칠 입어 보니 사이즈가 딱 맞고 기장은 좀 길고 격식 있는 자리엔 캐주얼하네요.",
+            "created_at": "2024-10-25T15:48:00Z",
+            "reviewer": {
+              "height_cm": 178,
+              "weight_kg": 85,
+              "selected_size": "XL"
+            }
+          },
+          {
+            "review_id": "V5_R2982",
+            "rating": 5,
+            "size_survey": "정사이즈",
+            "length_survey": "길어요",
+            "text": "사이즈 고민이 없을 만큼 맞고 밑단이 길고 도톰한 두께감이고 색깔이 마음에 들어요.",
+            "created_at": "2024-08-24T08:48:00Z",
+            "reviewer": {
+              "height_cm": 167,
+              "weight_kg": 81,
+              "selected_size": "XL"
+            }
+          },
+          {
+            "review_id": "V5_R2990",
+            "rating": 4,
+            "size_survey": "커요",
+            "length_survey": "길어요",
+            "text": "며칠 입어 보니 허리가 헐렁하고 기장이 길지만 저는 그게 더 좋아. 격식 있는 자리엔 캐주얼하고 색깔이 마음에 들고 나쁘진 않아.",
+            "created_at": "2025-07-14T21:32:00Z",
+            "reviewer": {
+              "height_cm": 173,
+              "weight_kg": 59,
+              "selected_size": "S"
+            }
+          },
+          {
+            "review_id": "V5_R3419",
+            "rating": 5,
+            "size_survey": "정사이즈",
+            "length_survey": "길어요",
+            "text": "일단 정사이즈라 편하고 바지 기장이 길어요. 도톰한 두께감이고 정말 만족해요.",
+            "created_at": "2025-06-21T12:05:00Z",
+            "reviewer": {
+              "height_cm": 175,
+              "weight_kg": 75,
+              "selected_size": "XL"
+            }
+          },
+          {
+            "review_id": "V5_R3899",
+            "rating": 5,
+            "size_survey": "정사이즈",
+            "length_survey": "길어요",
+            "text": "평소 사이즈 그대로 맞고 기장이 길지만 저는 그게 더 좋고 캐주얼한 편이고 가격도 괜찮은 편이죠ㅎㅎ",
+            "created_at": "2025-06-19T20:48:00Z",
+            "reviewer": {
+              "height_cm": 169,
+              "weight_kg": 67,
+              "selected_size": "M"
+            }
+          }
+        ],
+        "count": 9
+      },
+      "error": null,
+      "result_count": 9,
+      "latency_ms": 1
+    },
+    {
+      "idx": 5,
+      "tool": "final_answer",
+      "arguments": {
+        "message": "**M 사이즈를 추천합니다.**\n\n당신이 최근 구매한 카고팬츠(31사이즈, 허리 40.0cm)와 이 상품의 M사이즈(허리 39.5cm, 엉덩이 51.0cm)의 실측이 거의 같습니다. 그때 정사이즈로 만족했으므로 M이 정확한 사이즈입니다.\n\n다만 기장은 주의가 필요합니다. 이전 구매들의 기장이 98~104cm 범위였는데, M사이즈는 105.5cm로 약간 길 수 있습니다. 리뷰에서도 여러 명이 \"기장이 길다\"고 했으니, 필요하면 밑단 스트링으로 길이를 조절하거나 한 땀 올릴 준비를 하세요.",
+        "recommendations": [
+          {
+            "product_id": "V5_P0317",
+            "size": "M"
+          }
+        ]
+      },
+      "result": {
+        "ok": true,
+        "message": "**M 사이즈를 추천합니다.**\n\n당신이 최근 구매한 카고팬츠(31사이즈, 허리 40.0cm)와 이 상품의 M사이즈(허리 39.5cm, 엉덩이 51.0cm)의 실측이 거의 같습니다. 그때 정사이즈로 만족했으므로 M이 정확한 사이즈입니다.\n\n다만 기장은 주의가 필요합니다. 이전 구매들의 기장이 98~104cm 범위였는데, M사이즈는 105.5cm로 약간 길 수 있습니다. 리뷰에서도 여러 명이 \"기장이 길다\"고 했으니, 필요하면 밑단 스트링으로 길이를 조절하거나 한 땀 올릴 준비를 하세요.",
+        "recommendations": [
+          {
+            "product_id": "V5_P0317",
+            "size": "M"
+          }
+        ]
+      },
+      "error": null,
+      "result_count": null,
+      "latency_ms": 0
+    }
+  ],
+  "final": {
+    "message": "**M 사이즈를 추천합니다.**\n\n당신이 최근 구매한 카고팬츠(31사이즈, 허리 40.0cm)와 이 상품의 M사이즈(허리 39.5cm, 엉덩이 51.0cm)의 실측이 거의 같습니다. 그때 정사이즈로 만족했으므로 M이 정확한 사이즈입니다.\n\n다만 기장은 주의가 필요합니다. 이전 구매들의 기장이 98~104cm 범위였는데, M사이즈는 105.5cm로 약간 길 수 있습니다. 리뷰에서도 여러 명이 \"기장이 길다\"고 했으니, 필요하면 밑단 스트링으로 길이를 조절하거나 한 땀 올릴 준비를 하세요.",
+    "recommendations": [
+      {
+        "product_id": "V5_P0317",
+        "rank": 1,
+        "size": "M"
+      }
+    ]
+  },
+  "termination": "final_answer",
+  "error": null,
+  "usage": {
+    "input_tokens": 32131,
+    "output_tokens": 1227
+  },
+  "duration_ms": 14133
+}

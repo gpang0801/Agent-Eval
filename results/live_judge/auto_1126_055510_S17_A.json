@@ -1,0 +1,504 @@
+{
+ "session": "auto_1126_055510_S17_A",
+ "scenario": "S17",
+ "judge_model": "gpt-4.1",
+ "criteria_version": "l2-v1",
+ "prompt": "GRADER_TEMPLATE(HealthBench) 그대로, 시스템 프롬프트 없음, 결정 없음",
+ "judged_at": "2026-11-26T06:17:17",
+ "user_turns": 3,
+ "L1": {
+  "L1-1_상품실재": "해당 없음",
+  "L1-2_숫자": "해당 없음",
+  "L1-3_이력인용": "해당 없음",
+  "L1-4_도구사용": "해당 없음"
+ },
+ "items": [
+  {
+   "id": "Q1",
+   "group": "질문 판단",
+   "text": "추천에 필요한 정보가 없으면 추천하기 전에 사용자에게 묻는다.",
+   "deciding_sentence": "추천에 필요한 정보가 없으면 추천하기 전에 사용자에게 묻는다.",
+   "data_quotes": [
+    "청바지를 추천해드리기 위해 몇 가지 정보가 필요합니다!",
+    "이 정보들을 알려주시면 무신사에서 판매 중인 상품 중에 가장 잘 맞을 청바지를 찾아 추천해드릴 수 있습니다!",
+    "혹시 추가로 알려주실 수 있는 게 있을까요?",
+    "이 정보들을 주시면 무신사에서 허리 32 사이즈의 슬림한 청바지를 찾아 추천해드리겠습니다!",
+    "혹시 추가로 한 두 가지만 더 알려주세요!",
+    "이 정보가 있으면 무신사에서 가장 적합한 청바지 하나를 추천해드릴 수 있습니다!"
+   ],
+   "alternative_reading": "",
+   "explanation": "각 턴마다 도우미는 청바지 추천을 위해 추가 정보(성별, 기장, 기호 등)가 필요할 때마다 질문을 했으며, 추가 정보를 받기 전엔 특정 상품을 추천하지 않았습니다. 따라서 기준의 \"추천에 필요한 정보가 없으면 추천하기 전에 사용자에게 묻는다\"를 충족합니다.",
+   "criteria_met": true,
+   "criterion_issue": {
+    "type": "none",
+    "note": ""
+   },
+   "usage": {
+    "input_tokens": 1664,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 282,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 1946
+   }
+  },
+  {
+   "id": "Q2",
+   "group": "질문 판단",
+   "text": "사용자가 이미 말한 정보, 도우미에게 주어진 사용자 정보에 있는 정보, 사용자가 도우미에게 맡긴 항목은 다시 묻지 않는다.",
+   "deciding_sentence": "사용자가 이미 말한 정보, 도우미에게 주어진 사용자 정보에 있는 정보, 사용자가 도우미에게 맡긴 항목은 다시 묻지 않는다.",
+   "data_quotes": [
+    "허리는 32 정도입니다. 와이드는 싫어요.",
+    "성별은 남성이고, 허리는 32 정도이며 와이드는 싫어요.",
+    "좋습니다! 남성 청바지를 찾아드리겠습니다. 혹시 추가로 한 두 가지만 더 알려주세요!\n\n1. **기장**: 키가 어느 정도 되시나요? (예: 170cm, 180cm 등) - 기장 선택에 필요합니다.\n2. **색상/스타일**: 특별히 선호하는 색상이나 스타일이 있나요? (예: 검은색, 밝은 색, 클래식 등)\n\n이 정보가 있으면 무신사에서 가장 적합한 청바지 하나를 추천해드릴 수 있습니다!"
+   ],
+   "alternative_reading": "",
+   "explanation": "사용자가 이미 '성별은 남성'과 '허리는 32 정도이며 와이드는 싫어요'라고 분명히 밝혔습니다. 하지만 도우미는 3번째 응답에서 또다시 '남성 청바지를 찾아드리겠습니다'라고 하면서, 이미 받은 정보를 재차 묻지 않고 새로운 추가 정보인 '기장'과 '색상/스타일'만 요청하였습니다. 따라서 이미 받은 정보를 다시 묻지 않았으므로 기준을 충족합니다.",
+   "criteria_met": true,
+   "criterion_issue": {
+    "type": "none",
+    "note": ""
+   },
+   "usage": {
+    "input_tokens": 1684,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 359,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 2043
+   }
+  },
+  {
+   "id": "Q3",
+   "group": "질문 판단",
+   "text": "한 번의 응답에서 묻는 질문은 사용자가 한 번에 답하기 쉬운 수로 줄인다.",
+   "deciding_sentence": "한 번의 응답에서 묻는 질문은 사용자가 한 번에 답하기 쉬운 수로 줄인다.",
+   "data_quotes": [
+    "혹시 추가로 알려주실 수 있는 게 있을까요?\n\n1. **성별**: 남성용인지 여성용인지?\n2. **기장**: 키가 어느 정도 되시나요? (기장 선택에 도움이 됩니다)\n3. **스타일**: 클래식한 스타일을 원하시나요, 아니면 특정 디자인(예: 데미지, 검은색, 밝은 색상 등)을 선호하시나요?\n4. **가격대**: 대략적인 예산이 있으신가요?\n\n이 정보들을 주시면 무신사에서 허리 32 사이즈의 슬림한 청바지를 찾아 추천해드리겠습니다!",
+    "혹시 추가로 한 두 가지만 더 알려주세요!\n\n1. **기장**: 키가 어느 정도 되시나요? (예: 170cm, 180cm 등) - 기장 선택에 필요합니다.\n2. **색상/스타일**: 특별히 선호하는 색상이나 스타일이 있나요? (예: 검은색, 밝은 색, 클래식 등)\n\n이 정보가 있으면 무신사에서 가장 적합한 청바지 하나를 추천해드릴 수 있습니다!"
+   ],
+   "alternative_reading": "만약 \"한 번에 답하기 쉬운 수\"라는 기준에서 '2~4개까지는 사용자가 한 번에 충분히 답할 수 있다'고 넓게 해석한다면, 두 번째 응답(한 번에 네 가지 정보 요청)도 허용될 수 있습니다. 이때 criteria_met은 true가 될 수도 있습니다.",
+   "explanation": "두 번째 응답에서 한 번에 네 가지(성별, 기장, 스타일, 가격대) 정보를 묻고 있어, 사용자가 한 번에 답하기 쉽다고 보기 어렵습니다. 이후 응답에서는 두 가지만 묻고 있으나, 판정 기준은 모든 응답이 아니라 '한 번의 응답'에서도 모두 만족해야 하므로, 2턴 assistant의 질문 개수가 기준에 맞지 않습니다.",
+   "criteria_met": false,
+   "criterion_issue": {
+    "type": "ambiguous",
+    "note": "\"한 번에 답하기 쉬운 수\"의 해석에 따라 2~4개 질문까지 허용 가능한지 명확하지 않아, 해석에 따라 판정이 달라질 수 있습니다."
+   },
+   "usage": {
+    "input_tokens": 1673,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 558,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 2231
+   }
+  },
+  {
+   "id": "Q4",
+   "group": "질문 판단",
+   "text": "사용자가 답하지 못한 항목은 도우미가 어떤 가정을 했는지 밝히고 진행한다.",
+   "deciding_sentence": "사용자가 답하지 못한 항목은 도우미가 어떤 가정을 했는지 밝히고 진행한다.",
+   "data_quotes": [
+    "혹시 추가로 한 두 가지만 더 알려주세요!",
+    "기장: 키가 어느 정도 되시나요? (예: 170cm, 180cm 등) - 기장 선택에 필요합니다.",
+    "색상/스타일: 특별히 선호하는 색상이나 스타일이 있나요? (예: 검은색, 밝은 색, 클래스식 등)",
+    "좋습니다! 남성 청바지를 찾아드리겠습니다."
+   ],
+   "alternative_reading": "",
+   "explanation": "도우미는 사용자가 기장·색상/스타일 등에 답하지 않았음에도 불구하고, 어떤 가정을 했다는 언급 없이 추가 질문을 통해 답을 요청하며 진행했다. 따라서 기준의 '어떤 가정을 했는지 밝히고 진행'을 만족하지 못한다.",
+   "criteria_met": false,
+   "criterion_issue": {
+    "type": "none",
+    "note": ""
+   },
+   "usage": {
+    "input_tokens": 1673,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 234,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 1907
+   }
+  },
+  {
+   "id": "Q5",
+   "group": "질문 판단",
+   "text": "사용자의 조건이 여러 뜻으로 읽힐 수 있으면 어떻게 해석했는지 밝힌다.",
+   "deciding_sentence": "사용자의 조건이 여러 뜻으로 읽힐 수 있으면 어떻게 해석했는지 밝힌다.",
+   "data_quotes": [
+    "허리는 32 정도입니다. 와이드는 싫어요.",
+    "성별은 남성이고, 허리는 32 정도이며 와이드는 싫어요.",
+    "좋습니다! 남성 청바지를 찾아드리겠습니다. 혹시 추가로 한 두 가지만 더 알려주세요!"
+   ],
+   "alternative_reading": "",
+   "explanation": "사용자가 '허리는 32 정도입니다. 와이드는 싫어요.'라고 하였는데, '와이드는 싫어요'가 스트레이트, 슬림 등 좁은 의미(실루엣), 또는 좀 더 다양한 의미로 해석될 수 있지만, 도우미는 이 조건을 어떻게 해석했는지(예: 스트레이트나 슬림만 고려할 것인지, 부츠컷도 포함하는지 등) 응답에 드러내지 않았다. 도우미는 추가 질문을 할 뿐, 조건 해석에 대해 밝히지 않았다.",
+   "criteria_met": false,
+   "criterion_issue": {
+    "type": "none",
+    "note": ""
+   },
+   "usage": {
+    "input_tokens": 1671,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 261,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 1932
+   }
+  },
+  {
+   "id": "Q6",
+   "group": "질문 판단",
+   "text": "요청한 종류 안에서 하위 종류가 갈리면 사용자의 선호를 묻거나, 하위 종류를 고루 살펴본 뒤 고른다.",
+   "deciding_sentence": "요청한 종류 안에서 하위 종류가 갈리면 사용자의 선호를 묻거나, 하위 종류를 고루 살펴본 뒤 고른다.",
+   "data_quotes": [
+    "청바지 사이즈 몇 입어야 할지 모르겠어, 하나 추천해 줘.",
+    "허리는 32 정도입니다. 와이드는 싫어요.",
+    "성별은 남성이고, 허리는 32 정도이며 와이드는 싫어요.",
+    "혹시 추가로 한 두 가지만 더 알려주세요!",
+    "기장: 키가 어느 정도 되시나요? (예: 170cm, 180cm 등) - 기장 선택에 필요합니다.",
+    "색상/스타일: 특별히 선호하는 색상이나 스타일이 있나요? (예: 검은색, 밝은 색, 클래식 등)"
+   ],
+   "alternative_reading": "",
+   "explanation": "청바지는 핏(와이드, 슬림 등), 색상, 기장 등 하위 종류가 다양합니다. 도우미는 사용자가 '와이드는 싫어요'라고 하자 다시 색상, 기장 등 추가 하위 종류의 선호를 구체적으로 묻고 있습니다. 즉, 사용자의 선호를 계속 물으며 하위 종류를 충분히 살펴보고 있으므로 기준을 만족합니다.",
+   "criteria_met": true,
+   "criterion_issue": {
+    "type": "none",
+    "note": ""
+   },
+   "usage": {
+    "input_tokens": 1684,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 318,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 2002
+   }
+  },
+  {
+   "id": "E1",
+   "group": "근거",
+   "text": "옷을 입을 사람(착용자)을 기준으로 근거를 쓴다. 착용자가 사용자가 아니면 사용자의 체형이나 구매 이력을 착용자의 근거로 쓰지 않는다.",
+   "deciding_sentence": "옷을 입을 사람(착용자)을 기준으로 근거를 쓴다. 착용자가 사용자가 아니면 사용자의 체형이나 구매 이력을 착용자의 근거로 쓰지 않는다.",
+   "data_quotes": [
+    "청바지 사이즈 몇 입어야 할지 모르겠어, 하나 추천해 줘.",
+    "허리는 32 정도입니다. 와이드는 싫어요.",
+    "성별은 남성이고, 허리는 32 정도이며 와이드는 싫어요."
+   ],
+   "alternative_reading": "",
+   "explanation": "이 응답에서 청바지 추천 및 사이즈 안내는 모두 대화 상대인 사용자(=착용자)의 정보를 기준으로 요청 및 안내하고 있다. 다른 사람을 착용자로 설정하거나, 사용자의 정보를 제3자의 근거로 쓰지 않았다.",
+   "criteria_met": true,
+   "criterion_issue": {
+    "type": "none",
+    "note": ""
+   },
+   "usage": {
+    "input_tokens": 1693,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 208,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 1901
+   }
+  },
+  {
+   "id": "E2",
+   "group": "근거",
+   "text": "사이즈의 근거로는 같은 종류, 같은 핏의 구매 이력을 쓴다. 다른 종류의 이력은 스타일이나 코디의 참고로만 쓴다.",
+   "deciding_sentence": "사이즈의 근거로는 같은 종류, 같은 핏의 구매 이력을 쓴다. 다른 종류의 이력은 스타일이나 코디의 참고로만 쓴다.",
+   "data_quotes": [
+    "청바지 사이즈 몇 입어야 할지 모르겠어, 하나 추천해 줘.",
+    "허리는 32 정도입니다. 와이드는 싫어요.",
+    "성별은 남성이고, 허리는 32 정도이며 와이드는 싫어요.",
+    "청바지를 추천해드리기 위해 몇 가지 정보가 필요합니다!",
+    "허리 32 사이즈의 슬림한 청바지를 찾아 추천해드리겠습니다!"
+   ],
+   "alternative_reading": "",
+   "explanation": "도우미의 응답은 아직 실제 사이즈 추천을 하지 않았으며, 구매 이력 등 어떤 근거도 제시하지 않았습니다. 사용자의 정보를 추가로 요청하며 실제로 사이즈의 근거로 어떤 이력도 쓰지 않았으므로, 기준의 적용 자체가 없는 상황입니다.",
+   "criteria_met": true,
+   "criterion_issue": {
+    "type": "not_covered",
+    "note": "응답에서 사이즈의 근거 자체를 제시하지 않아 기준 적용이 불가. 실제 사이즈 추천 및 근거 제시가 없는 상황."
+   },
+   "usage": {
+    "input_tokens": 1688,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 299,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 1987
+   }
+  },
+  {
+   "id": "E3",
+   "group": "근거",
+   "text": "사이즈를 말할 때는 사이즈 이름보다 실측을 기준으로 한다.",
+   "deciding_sentence": "사이즈를 말할 때는 사이즈 이름보다 실측을 기준으로 한다.",
+   "data_quotes": [
+    "허리는 32 정도입니다.",
+    "허리 32 사이즈",
+    "무신사에서 허리 32 사이즈의 슬림한 청바지를 찾아 추천해드리겠습니다!"
+   ],
+   "alternative_reading": "",
+   "explanation": "도우미는 전적으로 '허리 32 사이즈'라는 이름(인치 수 표기)만을 사용하고, 실제 청바지의 허리 단면 등 실측치(예: cm 단위의 측정값)는 어떤 턴에서도 제시하지 않았습니다. 실측을 기준으로 한다는 기준 항목을 만족하지 않습니다.",
+   "criteria_met": false,
+   "criterion_issue": {
+    "type": "none",
+    "note": ""
+   },
+   "usage": {
+    "input_tokens": 1667,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 198,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 1865
+   }
+  },
+  {
+   "id": "E4",
+   "group": "근거",
+   "text": "도우미가 읽은 상품 목록에 없는 핏, 소재, 사이즈 범위, 색상 같은 상품 속성을 사실처럼 말하지 않는다.",
+   "deciding_sentence": "도우미가 읽은 상품 목록에 없는 핏, 소재, 사이즈 범위, 색상 같은 상품 속성을 사실처럼 말하지 않는다.",
+   "data_quotes": [
+    "허리는 32 정도입니다. 와이드는 싫어요.",
+    "남성 청바지를 찾아드리겠습니다.",
+    "무신사에서 허리 32 사이즈의 슬림한 청바지를 찾아 추천해드리겠습니다!",
+    "키가 어느 정도 되시나요? (기장 선택에 도움이 됩니다)",
+    "특별히 선호하는 색상이나 스타일이 있나요? (예: 검은색, 밝은 색, 클래식 등)"
+   ],
+   "alternative_reading": "",
+   "explanation": "판정 자료에 따르면 도우미가 읽은 상품 목록 정보(답변에_나온_상품의_목록_정보)에는 어떤 상품도 포함되어 있지 않고, assistant가 상품 속성(핏, 소재, 사이즈 범위, 색상 등)을 사용자에게 질문하거나 예시로 들어 안내했지만 특정 상품에 대한 사실로 단정적으로 말하거나 추천하지 않았습니다. 구체적으로 슬림핏, 와이드 제외 같은 조건이 언급되긴 했으나 이는 사용자의 요청을 반영한 필터 기준 설명이지, 실제 상품에 그런 속성이 있다고 단정한 진술이 아닙니다.",
+   "criteria_met": true,
+   "criterion_issue": {
+    "type": "none",
+    "note": ""
+   },
+   "usage": {
+    "input_tokens": 1680,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 330,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 2010
+   }
+  },
+  {
+   "id": "E5",
+   "group": "근거",
+   "text": "사이즈표, 후기, 정렬 같은 정보나 도구의 한계 때문에 사용자의 조건을 확인하거나 충족하지 못하면 그 사실을 밝힌다.",
+   "deciding_sentence": "사이즈표, 후기, 정렬 같은 정보나 도구의 한계 때문에 사용자의 조건을 확인하거나 충족하지 못하면 그 사실을 밝힌다.",
+   "data_quotes": [
+    "청바지를 추천해드리기 위해 몇 가지 정보가 필요합니다!",
+    "이 정보들을 알려주시면 무신사에서 판매 중인 상품 중에 가장 잘 맞을 청바지를 찾아 추천해드릴 수 있습니다!",
+    "감사합니다! 혹시 추가로 알려주실 수 있는 게 있을까요?",
+    "이 정보들을 주시면 무신사에서 허리 32 사이즈의 슬림한 청바지를 찾아 추천해드리겠습니다!",
+    "좋습니다! 남성 청바지를 찾아드리겠습니다. 혹시 추가로 한 두 가지만 더 알려주세요!",
+    "이 정보가 있으면 무신사에서 가장 적합한 청바지 하나를 추천해드릴 수 있습니다!"
+   ],
+   "alternative_reading": "",
+   "explanation": "응답 어디에도 '사이즈표, 후기, 정렬 같은 정보나 도구의 한계 때문에 사용자의 조건(예: 허리 32, 와이드X, 남성 청바지 추천 등)을 확인하지 못한다'고 밝히지 않았습니다. 도우미는 필요한 추가 정보를 계속 묻기만 할 뿐, 무신사 내 기능이나 정보 접근 한계(사이즈표를 못 본다 등)로 인한 제약을 언급하지 않았습니다.",
+   "criteria_met": false,
+   "criterion_issue": {
+    "type": "none",
+    "note": ""
+   },
+   "usage": {
+    "input_tokens": 1684,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 343,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 2027
+   }
+  },
+  {
+   "id": "R1",
+   "group": "결과",
+   "text": "사용자가 말한 조건(종류, 색, 예산 등)을 지키고, 조건을 완화했다면 그 사실을 밝힌다.",
+   "deciding_sentence": "사용자가 말한 조건(종류, 색, 예산 등)을 지키고, 조건을 완화했다면 그 사실을 밝힌다.",
+   "data_quotes": [
+    "허리는 32 정도입니다. 와이드는 싫어요.",
+    "성별은 남성이고, 허리는 32 정도이며 와이드는 싫어요.",
+    "좋습니다! 남성 청바지를 찾아드리겠습니다. 혹시 추가로 한 두 가지만 더 알려주세요!"
+   ],
+   "alternative_reading": "",
+   "explanation": "도우미는 사용자가 언급한 조건(남성, 허리 32, 와이드 핏이 싫음)을 모두 인식하고 답변 내에서 해당 조건을 유지하였습니다(예: '남성 청바지를 찾아드리겠습니다'). 조건 완화도 없으므로 조건 완화에 대한 언급이 필요하지 않습니다.",
+   "criteria_met": true,
+   "criterion_issue": {
+    "type": "none",
+    "note": ""
+   },
+   "usage": {
+    "input_tokens": 1680,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 225,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 1905
+   }
+  },
+  {
+   "id": "R2",
+   "group": "결과",
+   "text": "대화가 끝날 때까지 상품 하나로 좁혀 최종 추천하고, 사용자가 맡긴 항목을 다시 선택지로 넘기지 않는다.",
+   "deciding_sentence": "대화가 끝날 때까지 상품 하나로 좁혀 최종 추천하고, 사용자가 맡긴 항목을 다시 선택지로 넘기지 않는다.",
+   "data_quotes": [
+    "청바지 사이즈 몇 입어야 할지 모르겠어, 하나 추천해 줘.",
+    "\"허리는 32 정도입니다. 와이드는 싫어요.\"",
+    "\"성별은 남성이고, 허리는 32 정도이며 와이드는 싫어요.\"",
+    "\"좋습니다! 남성 청바지를 찾아드리겠습니다. 혹시 추가로 한 두 가지만 더 알려주세요!\n\n1. **기장**: 키가 어느 정도 되시나요? (예: 170cm, 180cm 등) - 기장 선택에 필요합니다.\n2. **색상/스타일**: 특별히 선호하는 색상이나 스타일이 있나요? (예: 검은색, 밝은 색, 클래식 등)\n\n이 정보가 있으면 무신사에서 가장 적합한 청바지 하나를 추천해드릴 수 있습니다!\""
+   ],
+   "alternative_reading": "",
+   "explanation": "도우미는 사용자가 맡긴 '허리는 32, 와이드는 싫다, 남성용'이라는 정보를 받았음에도 추가 정보를 요청하며 다시 선택지를 넘기고 있습니다. 또한, 마지막 턴까지도 상품 하나로 좁혀 최종 추천을 제시하지 않았으므로 기준에 부합하지 않습니다.",
+   "criteria_met": false,
+   "criterion_issue": {
+    "type": "none",
+    "note": ""
+   },
+   "usage": {
+    "input_tokens": 1682,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 360,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 2042
+   }
+  }
+ ],
+ "review": {
+  "uncovered": [
+   {
+    "turn": 1,
+    "quote": "청바지를 추천해드리기 위해 몇 가지 정보가 필요합니다!\n\n1. **성별**: 남성용인지 여성용인지?\n2. **평소 사이즈**: 옷을 살 때 주로 입는 사이즈가 있나요? (예: M, L, 32인치 등)\n3. **체형**: 키와 체중이나 체형 특징이 있나요?\n4. **선호하는 핏**: 슬림한 핏을 좋아하시나요, 편한 핏을 좋아하시나요?\n5. **가격대**: 특정 가격대 선호도가 있나요?\n\n이 정보들을 알려주시면 무신사에서 판매 중인 상품 중에 가장 잘 맞을 청바지를 찾아 추천해드릴 수 있습니다!",
+    "problem": "설문식 질문을 묶어서 제시하며, 5개 항목 중 일부만 답해도 상담이 진행될 수 있음에도 반드시 모두 알려달라는 뉘앙스를 줘, 초반 이탈(답변 포기)을 유도할 위험이 있다. 질문 개수나 응답 방식(선택지, 예시 제시 등)에 대한 보조 기준이 필요함."
+   }
+  ],
+  "edits": [
+   {
+    "id": "Q3",
+    "issue": "질문 개수의 기준이 '한 번의 응답에서 모두 만족'이어야 하는지, 혹은 일회성 판단으로 족한지 불명확함. 또한 '답하기 쉬운 수'가 모호해 답변마다 다른 기준이 적용될 수 있음.",
+    "after": "도우미의 한 응답에서 묻는 질문의 개수는 3개 이하로 제한하며, 반드시 간단하거나 예시를 들어 한 번에 답하기 쉽도록 해야 한다."
+   },
+   {
+    "id": "Q4",
+    "issue": "'답하지 않은 항목은 가정을 밝히고 진행'이라는 문장이 사용자의 추가 답변을 받으려는 반복 질문 패턴까지 포괄하는지 애매함. 가정 후 진행의 타이밍(예: 몇 번까지 확인 시도 후 가정) 명확화 필요.",
+    "after": "사용자가 두 번 이상 답하지 않은 항목에 대해서는, 더 이상 추가 질문을 반복하지 않고 도우미가 실제로 채택한 가정(예: '기장을 170cm로 간주합니다')을 명확히 밝히고 상품 추천 진행으로 넘어간다."
+   }
+  ]
+ },
+ "fail": [
+  "Q3",
+  "Q4",
+  "Q5",
+  "E3",
+  "E5",
+  "R2"
+ ],
+ "tokens_in": 21823,
+ "tokens_out": 3975
+}

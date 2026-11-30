@@ -1,0 +1,933 @@
+{
+  "run_id": "6a386ff5-2cd0-421f-8a38-ebd3bfb82e70",
+  "run_batch_id": "amb_v5_d1",
+  "case_id": "AMB-08",
+  "case_version": "v5",
+  "query": "주말에 편하게 입을 너무 크지도 붙지도 않고 신축성 있는 조거 팬츠 하나 추천해줘. 7만원은 안 넘었으면 해.",
+  "session_user_id": "V5_U082",
+  "repeat_idx": 2,
+  "started_at": "2026-11-13T03:43:36+00:00",
+  "service_config": {
+    "model": "claude-haiku-4-5",
+    "temperature": 0.7,
+    "prompt_version": "v1",
+    "max_steps": 8,
+    "max_tokens": 2048,
+    "provider": "anthropic",
+    "prompt_sha": "0918f093",
+    "tool_schema_version": "bfc3a4de",
+    "dataset_version": "13e4d169",
+    "git_commit": "7cf5744"
+  },
+  "steps": [
+    {
+      "idx": 0,
+      "tool": "get_user_profile",
+      "arguments": {
+        "user_id": "V5_U082"
+      },
+      "result": {
+        "user_id": "V5_U082",
+        "profile": {
+          "height_cm": 166,
+          "weight_kg": 68,
+          "body_type": "보통",
+          "age": 26
+        }
+      },
+      "error": null,
+      "result_count": null,
+      "latency_ms": 0
+    },
+    {
+      "idx": 1,
+      "tool": "get_user_interactions",
+      "arguments": {
+        "user_id": "V5_U082"
+      },
+      "result": {
+        "user_id": "V5_U082",
+        "interactions": [
+          {
+            "interaction_id": "V5_I0531",
+            "product_id": "V5_P0481",
+            "event_type": "purchase",
+            "selected_size": "L",
+            "rating": 5,
+            "fit_feedback": null,
+            "fit_part": null,
+            "length_feedback": null,
+            "size_measure": {
+              "총장": 75.0,
+              "어깨너비": 47.0,
+              "가슴단면": 55.5,
+              "소매길이": 62.0
+            },
+            "review_text": null,
+            "timestamp": "2024-02-08T08:17:00Z"
+          },
+          {
+            "interaction_id": "V5_I0532",
+            "product_id": "V5_P0442",
+            "event_type": "purchase",
+            "selected_size": "S",
+            "rating": 4,
+            "fit_feedback": "정사이즈",
+            "fit_part": null,
+            "length_feedback": "적당해요",
+            "size_measure": {
+              "총장": 68.0,
+              "어깨너비": 52.0,
+              "가슴단면": 57.0,
+              "소매길이": 60.0
+            },
+            "review_text": null,
+            "timestamp": "2024-03-19T11:05:00Z"
+          },
+          {
+            "interaction_id": "V5_I0533",
+            "product_id": "V5_P0350",
+            "event_type": "purchase",
+            "selected_size": "L",
+            "rating": 5,
+            "fit_feedback": "정사이즈",
+            "fit_part": "허벅지",
+            "length_feedback": "적당해요",
+            "size_measure": {
+              "총장": 99.0,
+              "허리단면": 41.5,
+              "엉덩이단면": 53.0,
+              "허벅지단면": 33.0,
+              "밑위": 26.5,
+              "밑단단면": 19.5
+            },
+            "review_text": "L 입었는데 전체 사이즈는 맞고 허벅지에 여유가 있고 기장감은 괜찮은 편이에요. 주말마다 손이 가요. 입고 나가면 기분이 좋아요. 강추네요.",
+            "timestamp": "2025-04-19T16:32:00Z"
+          },
+          {
+            "interaction_id": "V5_I0534",
+            "product_id": "V5_P0348",
+            "event_type": "purchase",
+            "selected_size": "L",
+            "rating": 5,
+            "fit_feedback": "정사이즈",
+            "fit_part": "허벅지",
+            "length_feedback": "길어요",
+            "size_measure": {
+              "총장": 102.0,
+              "허리단면": 42.0,
+              "엉덩이단면": 53.0,
+              "허벅지단면": 32.0,
+              "밑위": 26.5,
+              "밑단단면": 19.5
+            },
+            "review_text": "와 허리는 맞는데 허벅지 통이 넉넉하고 바지 기장이 길어요. 마음에 들어요ㅎㅎ",
+            "timestamp": "2025-07-12T15:05:00Z"
+          },
+          {
+            "interaction_id": "V5_I0535",
+            "product_id": "V5_P0413",
+            "event_type": "purchase",
+            "selected_size": "M",
+            "rating": 4,
+            "fit_feedback": "정사이즈",
+            "fit_part": null,
+            "length_feedback": "길어요",
+            "size_measure": {
+              "총장": 73.0,
+              "어깨너비": 46.0,
+              "가슴단면": 49.5,
+              "소매길이": 61.0
+            },
+            "review_text": null,
+            "timestamp": "2025-10-28T19:48:00Z"
+          },
+          {
+            "interaction_id": "V5_I0536",
+            "product_id": "V5_P0412",
+            "event_type": "purchase",
+            "selected_size": "M",
+            "rating": 5,
+            "fit_feedback": "정사이즈",
+            "fit_part": null,
+            "length_feedback": "적당해요",
+            "size_measure": {
+              "총장": 71.5,
+              "어깨너비": 46.0,
+              "가슴단면": 53.5,
+              "소매길이": 61.0
+            },
+            "review_text": "고민하다 샀는데 딱 맞아서 편해. 구김이 많은 편이고 원단이 얇다는 느낌이고 너무 좋아!",
+            "timestamp": "2025-10-23T10:48:00Z"
+          },
+          {
+            "interaction_id": "V5_I0537",
+            "product_id": "V5_P0592",
+            "event_type": "purchase",
+            "selected_size": "M",
+            "rating": 5,
+            "fit_feedback": "정사이즈",
+            "fit_part": null,
+            "length_feedback": "적당해요",
+            "size_measure": {
+              "총장": 71.5,
+              "어깨너비": 46.5,
+              "가슴단면": 55.0,
+              "소매길이": 61.0
+            },
+            "review_text": null,
+            "timestamp": "2024-05-10T23:05:00Z"
+          },
+          {
+            "interaction_id": "V5_I0538",
+            "product_id": "V5_X0191",
+            "event_type": "purchase",
+            "selected_size": "L",
+            "rating": 5,
+            "fit_feedback": null,
+            "fit_part": null,
+            "length_feedback": null,
+            "size_measure": {
+              "총장": 103.5,
+              "허리단면": 41.0,
+              "엉덩이단면": 52.0,
+              "허벅지단면": 30.5,
+              "밑위": 26.5,
+              "밑단단면": 19.5
+            },
+            "review_text": null,
+            "timestamp": "2024-10-28T15:17:00Z"
+          }
+        ],
+        "count": 8
+      },
+      "error": null,
+      "result_count": 8,
+      "latency_ms": 0
+    },
+    {
+      "idx": 2,
+      "tool": "search_products",
+      "arguments": {
+        "category": "bottom",
+        "subcategory": "jogger",
+        "max_price": 70000,
+        "keyword": "신축성",
+        "limit": 10
+      },
+      "result": {
+        "products": [
+          {
+            "product_id": "V5_P0363",
+            "name": "TR 레귤러 조거 팬츠",
+            "brand": "로우키",
+            "category": "bottom",
+            "subcategory": "jogger",
+            "price": 59000,
+            "currency": "KRW",
+            "colors": [
+              "light blue",
+              "brown",
+              "cream"
+            ],
+            "fit": "regular",
+            "rating": 4.4,
+            "sizes": [
+              "S",
+              "M",
+              "L",
+              "XL",
+              "XXL"
+            ],
+            "pattern": "무지",
+            "season": "봄·여름",
+            "review_count": 11
+          },
+          {
+            "product_id": "V5_P0371",
+            "name": "투턱 베이직 조거 팬츠",
+            "brand": "데일리컷",
+            "category": "bottom",
+            "subcategory": "jogger",
+            "price": 54900,
+            "currency": "KRW",
+            "colors": [
+              "cream",
+              "navy",
+              "charcoal"
+            ],
+            "fit": "regular",
+            "rating": 4.8,
+            "sizes": [
+              "S",
+              "M",
+              "L",
+              "XL",
+              "XXL"
+            ],
+            "pattern": "무지",
+            "season": "가을·겨울",
+            "review_count": 10
+          },
+          {
+            "product_id": "V5_P0343",
+            "name": "TR 베이직 조거 팬츠",
+            "brand": "노스베이",
+            "category": "bottom",
+            "subcategory": "jogger",
+            "price": 55900,
+            "currency": "KRW",
+            "colors": [
+              "black"
+            ],
+            "fit": "regular",
+            "rating": 4.6,
+            "sizes": [
+              "S",
+              "M",
+              "L",
+              "XL",
+              "XXL"
+            ],
+            "pattern": "무지",
+            "season": "사계절",
+            "review_count": 9
+          },
+          {
+            "product_id": "V5_P0351",
+            "name": "컴포트 세미 슬림 조거 팬츠",
+            "brand": "무드웍스",
+            "category": "bottom",
+            "subcategory": "jogger",
+            "price": 54000,
+            "currency": "KRW",
+            "colors": [
+              "charcoal"
+            ],
+            "fit": "slim",
+            "rating": 4.8,
+            "sizes": [
+              "S",
+              "M",
+              "L",
+              "XL",
+              "XXL"
+            ],
+            "pattern": "무지",
+            "season": "사계절",
+            "review_count": 9
+          },
+          {
+            "product_id": "V5_P0344",
+            "name": "밴딩 데일리 스탠다드 조거 팬츠",
+            "brand": "웨이브폼",
+            "category": "bottom",
+            "subcategory": "jogger",
+            "price": 53000,
+            "currency": "KRW",
+            "colors": [
+              "indigo",
+              "olive"
+            ],
+            "fit": "regular",
+            "rating": 4.5,
+            "sizes": [
+              "S",
+              "M",
+              "L",
+              "XL",
+              "XXL"
+            ],
+            "pattern": "무지",
+            "season": "봄·여름",
+            "review_count": 8
+          },
+          {
+            "product_id": "V5_P0359",
+            "name": "핀턱 레귤러 조거 팬츠",
+            "brand": "베이스먼트",
+            "category": "bottom",
+            "subcategory": "jogger",
+            "price": 55000,
+            "currency": "KRW",
+            "colors": [
+              "light blue",
+              "brown"
+            ],
+            "fit": "regular",
+            "rating": 4.6,
+            "sizes": [
+              "S",
+              "M",
+              "L",
+              "XL",
+              "XXL"
+            ],
+            "pattern": "무지",
+            "season": "사계절",
+            "review_count": 8
+          },
+          {
+            "product_id": "V5_P0365",
+            "name": "핀스트라이프 핀턱 테이퍼드 조거 팬츠",
+            "brand": "데일리컷",
+            "category": "bottom",
+            "subcategory": "jogger",
+            "price": 38000,
+            "currency": "KRW",
+            "colors": [
+              "brown"
+            ],
+            "fit": "slim",
+            "rating": 4.8,
+            "sizes": [
+              "S",
+              "M",
+              "L",
+              "XL",
+              "XXL"
+            ],
+            "pattern": "핀스트라이프",
+            "season": "봄·여름",
+            "review_count": 8
+          },
+          {
+            "product_id": "V5_P0346",
+            "name": "코튼 레귤러 조거 팬츠",
+            "brand": "데일리컷",
+            "category": "bottom",
+            "subcategory": "jogger",
+            "price": 42900,
+            "currency": "KRW",
+            "colors": [
+              "olive",
+              "light blue"
+            ],
+            "fit": "regular",
+            "rating": 5.0,
+            "sizes": [
+              "S",
+              "M",
+              "L",
+              "XL",
+              "XXL"
+            ],
+            "pattern": "무지",
+            "season": "봄·가을",
+            "review_count": 7
+          },
+          {
+            "product_id": "V5_P0357",
+            "name": "핀스트라이프 데일리 스탠다드 조거 팬츠",
+            "brand": "노스베이",
+            "category": "bottom",
+            "subcategory": "jogger",
+            "price": 68900,
+            "currency": "KRW",
+            "colors": [
+              "light gray",
+              "light blue",
+              "brown"
+            ],
+            "fit": "regular",
+            "rating": 4.7,
+            "sizes": [
+              "S",
+              "M",
+              "L",
+              "XL",
+              "XXL"
+            ],
+            "pattern": "핀스트라이프",
+            "season": "봄·여름",
+            "review_count": 6
+          },
+          {
+            "product_id": "V5_P0362",
+            "name": "데일리 테이퍼드 조거 팬츠",
+            "brand": "베이스먼트",
+            "category": "bottom",
+            "subcategory": "jogger",
+            "price": 28000,
+            "currency": "KRW",
+            "colors": [
+              "olive"
+            ],
+            "fit": "slim",
+            "rating": 4.8,
+            "sizes": [
+              "S",
+              "M",
+              "L",
+              "XL",
+              "XXL"
+            ],
+            "pattern": "무지",
+            "season": "봄·가을",
+            "review_count": 6
+          }
+        ],
+        "count": 10,
+        "total": 17
+      },
+      "error": null,
+      "result_count": 10,
+      "latency_ms": 3
+    },
+    {
+      "idx": 3,
+      "tool": "get_product_detail",
+      "arguments": {
+        "product_id": "V5_P0363"
+      },
+      "result": {
+        "product_id": "V5_P0363",
+        "name": "TR 레귤러 조거 팬츠",
+        "brand": "로우키",
+        "category": "bottom",
+        "subcategory": "jogger",
+        "price": 59000,
+        "currency": "KRW",
+        "colors": [
+          "light blue",
+          "brown",
+          "cream"
+        ],
+        "fit": "regular",
+        "description": "TR 레귤러 조거 팬츠. 레귤러 핏. 소재: 폴리 100%. 허리 밴딩, 신축성 있는 원단.",
+        "rating": 4.4,
+        "review_count": 11,
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ],
+        "material": "폴리 100%",
+        "material_info": {
+          "두께감": "얇음",
+          "비침": "있음",
+          "신축성": "있음",
+          "안감": "없음"
+        },
+        "pattern": "무지",
+        "details": {
+          "밑단": "밴딩"
+        },
+        "season": "봄·여름",
+        "size_chart": {
+          "S": {
+            "총장": 102.0,
+            "허리단면": 39.0,
+            "엉덩이단면": 51.0,
+            "허벅지단면": 30.5,
+            "밑위": 25.5,
+            "밑단단면": 18.5
+          },
+          "M": {
+            "총장": 103.5,
+            "허리단면": 41.0,
+            "엉덩이단면": 53.0,
+            "허벅지단면": 31.5,
+            "밑위": 26.0,
+            "밑단단면": 19.0
+          },
+          "L": {
+            "총장": 105.0,
+            "허리단면": 43.0,
+            "엉덩이단면": 55.0,
+            "허벅지단면": 32.5,
+            "밑위": 26.5,
+            "밑단단면": 19.5
+          },
+          "XL": {
+            "총장": 106.5,
+            "허리단면": 45.0,
+            "엉덩이단면": 57.0,
+            "허벅지단면": 33.5,
+            "밑위": 27.0,
+            "밑단단면": 20.0
+          },
+          "XXL": {
+            "총장": 108.0,
+            "허리단면": 47.0,
+            "엉덩이단면": 59.0,
+            "허벅지단면": 34.5,
+            "밑위": 27.5,
+            "밑단단면": 20.5
+          }
+        },
+        "size_chart_note": "측정 방법에 따라 1~2cm 정도 오차가 있을 수 있어요.",
+        "status": "on_sale",
+        "review_summary": {
+          "review_count": 11,
+          "rating_avg": 4.4,
+          "size": {
+            "정사이즈": 8,
+            "커요": 2,
+            "작아요": 1
+          },
+          "length": {
+            "적당해요": 7,
+            "길어요": 4
+          }
+        }
+      },
+      "error": null,
+      "result_count": null,
+      "latency_ms": 2
+    },
+    {
+      "idx": 4,
+      "tool": "get_product_detail",
+      "arguments": {
+        "product_id": "V5_P0371"
+      },
+      "result": {
+        "product_id": "V5_P0371",
+        "name": "투턱 베이직 조거 팬츠",
+        "brand": "데일리컷",
+        "category": "bottom",
+        "subcategory": "jogger",
+        "price": 54900,
+        "currency": "KRW",
+        "colors": [
+          "cream",
+          "navy",
+          "charcoal"
+        ],
+        "fit": "regular",
+        "description": "투턱 베이직 조거 팬츠. 레귤러 핏. 소재: 폴리 100%. 허리 밴딩, 신축성 있는 원단.",
+        "rating": 4.8,
+        "review_count": 10,
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ],
+        "material": "폴리 100%",
+        "material_info": {
+          "두께감": "두꺼움",
+          "비침": "없음",
+          "신축성": "있음",
+          "안감": "없음"
+        },
+        "pattern": "무지",
+        "details": {
+          "밑단": "밴딩"
+        },
+        "season": "가을·겨울",
+        "size_chart": {
+          "S": {
+            "총장": 99.0,
+            "허리단면": 36.5,
+            "엉덩이단면": 47.5,
+            "허벅지단면": 30.0,
+            "밑위": 25.5,
+            "밑단단면": 18.5
+          },
+          "M": {
+            "총장": 100.5,
+            "허리단면": 38.5,
+            "엉덩이단면": 49.5,
+            "허벅지단면": 31.0,
+            "밑위": 26.0,
+            "밑단단면": 19.0
+          },
+          "L": {
+            "총장": 102.0,
+            "허리단면": 40.5,
+            "엉덩이단면": 51.5,
+            "허벅지단면": 32.0,
+            "밑위": 26.5,
+            "밑단단면": 19.5
+          },
+          "XL": {
+            "총장": 103.5,
+            "허리단면": 42.5,
+            "엉덩이단면": 53.5,
+            "허벅지단면": 33.0,
+            "밑위": 27.0,
+            "밑단단면": 20.0
+          },
+          "XXL": {
+            "총장": 105.0,
+            "허리단면": 44.5,
+            "엉덩이단면": 55.5,
+            "허벅지단면": 34.0,
+            "밑위": 27.5,
+            "밑단단면": 20.5
+          }
+        },
+        "size_chart_note": "측정 방법에 따라 1~2cm 정도 오차가 있을 수 있어요.",
+        "status": "on_sale",
+        "review_summary": {
+          "review_count": 10,
+          "rating_avg": 4.8,
+          "size": {
+            "정사이즈": 8,
+            "커요": 1,
+            "작아요": 1
+          },
+          "length": {
+            "길어요": 4,
+            "적당해요": 6
+          }
+        }
+      },
+      "error": null,
+      "result_count": null,
+      "latency_ms": 1
+    },
+    {
+      "idx": 5,
+      "tool": "get_product_detail",
+      "arguments": {
+        "product_id": "V5_P0343"
+      },
+      "result": {
+        "product_id": "V5_P0343",
+        "name": "TR 베이직 조거 팬츠",
+        "brand": "노스베이",
+        "category": "bottom",
+        "subcategory": "jogger",
+        "price": 55900,
+        "currency": "KRW",
+        "colors": [
+          "black"
+        ],
+        "fit": "regular",
+        "description": "TR 베이직 조거 팬츠. 레귤러 핏. 소재: 면 80% 폴리 20%. 허리 밴딩, 신축성 있는 원단.",
+        "rating": 4.6,
+        "review_count": 9,
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ],
+        "material": "면 80% 폴리 20%",
+        "material_info": {
+          "두께감": "보통",
+          "비침": "없음",
+          "신축성": "있음",
+          "안감": "없음"
+        },
+        "pattern": "무지",
+        "details": {
+          "밑단": "스트링"
+        },
+        "season": "사계절",
+        "size_chart": {
+          "S": {
+            "총장": 97.5,
+            "허리단면": 39.0,
+            "엉덩이단면": 50.5,
+            "허벅지단면": 30.5,
+            "밑위": 25.5,
+            "밑단단면": 18.5
+          },
+          "M": {
+            "총장": 99.0,
+            "허리단면": 41.0,
+            "엉덩이단면": 52.5,
+            "허벅지단면": 31.5,
+            "밑위": 26.0,
+            "밑단단면": 19.0
+          },
+          "L": {
+            "총장": 100.5,
+            "허리단면": 43.0,
+            "엉덩이단면": 54.5,
+            "허벅지단면": 32.5,
+            "밑위": 26.5,
+            "밑단단면": 19.5
+          },
+          "XL": {
+            "총장": 102.0,
+            "허리단면": 45.0,
+            "엉덩이단면": 56.5,
+            "허벅지단면": 33.5,
+            "밑위": 27.0,
+            "밑단단면": 20.0
+          },
+          "XXL": {
+            "총장": 103.5,
+            "허리단면": 47.0,
+            "엉덩이단면": 58.5,
+            "허벅지단면": 34.5,
+            "밑위": 27.5,
+            "밑단단면": 20.5
+          }
+        },
+        "size_chart_note": "측정 방법에 따라 1~2cm 정도 오차가 있을 수 있어요.",
+        "status": "on_sale",
+        "review_summary": {
+          "review_count": 9,
+          "rating_avg": 4.6,
+          "size": {
+            "정사이즈": 8,
+            "커요": 1
+          },
+          "length": {
+            "적당해요": 7,
+            "짧아요": 2
+          }
+        }
+      },
+      "error": null,
+      "result_count": null,
+      "latency_ms": 0
+    },
+    {
+      "idx": 6,
+      "tool": "get_product_detail",
+      "arguments": {
+        "product_id": "V5_P0359"
+      },
+      "result": {
+        "product_id": "V5_P0359",
+        "name": "핀턱 레귤러 조거 팬츠",
+        "brand": "베이스먼트",
+        "category": "bottom",
+        "subcategory": "jogger",
+        "price": 55000,
+        "currency": "KRW",
+        "colors": [
+          "light blue",
+          "brown"
+        ],
+        "fit": "regular",
+        "description": "핀턱 레귤러 조거 팬츠. 레귤러 핏. 소재: 폴리 100%. 허리 밴딩, 신축성 있는 원단.",
+        "rating": 4.6,
+        "review_count": 8,
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ],
+        "material": "폴리 100%",
+        "material_info": {
+          "두께감": "보통",
+          "비침": "없음",
+          "신축성": "있음",
+          "안감": "없음"
+        },
+        "pattern": "무지",
+        "details": {
+          "밑단": "스트링"
+        },
+        "season": "사계절",
+        "size_chart": {
+          "S": {
+            "총장": 96.0,
+            "허리단면": 37.0,
+            "엉덩이단면": 48.5,
+            "허벅지단면": 30.0,
+            "밑위": 25.5,
+            "밑단단면": 18.5
+          },
+          "M": {
+            "총장": 97.5,
+            "허리단면": 39.0,
+            "엉덩이단면": 50.5,
+            "허벅지단면": 31.0,
+            "밑위": 26.0,
+            "밑단단면": 19.0
+          },
+          "L": {
+            "총장": 99.0,
+            "허리단면": 41.0,
+            "엉덩이단면": 52.5,
+            "허벅지단면": 32.0,
+            "밑위": 26.5,
+            "밑단단면": 19.5
+          },
+          "XL": {
+            "총장": 100.5,
+            "허리단면": 43.0,
+            "엉덩이단면": 54.5,
+            "허벅지단면": 33.0,
+            "밑위": 27.0,
+            "밑단단면": 20.0
+          },
+          "XXL": {
+            "총장": 102.0,
+            "허리단면": 45.0,
+            "엉덩이단면": 56.5,
+            "허벅지단면": 34.0,
+            "밑위": 27.5,
+            "밑단단면": 20.5
+          }
+        },
+        "size_chart_note": "측정 방법에 따라 1~2cm 정도 오차가 있을 수 있어요.",
+        "status": "on_sale",
+        "review_summary": {
+          "review_count": 8,
+          "rating_avg": 4.6,
+          "size": {
+            "정사이즈": 8
+          },
+          "length": {
+            "적당해요": 7,
+            "짧아요": 1
+          }
+        }
+      },
+      "error": null,
+      "result_count": null,
+      "latency_ms": 0
+    },
+    {
+      "idx": 7,
+      "tool": "final_answer",
+      "arguments": {
+        "message": "주말에 편하게 입을 조거 팬츠로 **투턱 베이직 조거 팬츠(데일리컷)**를 추천드립니다.\n\n폴리 100% 신축성 있는 원단으로 움직임이 편하고, 레귤러 핏으로 너무 크지도 붙지도 않은 딱 좋은 핏감을 제공합니다. 54,900원으로 7만원 예산 내이며, 4.8점의 높은 평점을 받고 있습니다.\n\n**L 사이즈**를 추천드리며, 사용자님의 체형과 과거 구매 이력을 바탕으로 가장 잘 맞을 것으로 예상됩니다. 주말 룩에 자주 손이 갈 아이템이 될 것 같습니다!",
+        "recommendations": [
+          {
+            "product_id": "V5_P0371",
+            "size": "L"
+          }
+        ]
+      },
+      "result": {
+        "ok": true,
+        "message": "주말에 편하게 입을 조거 팬츠로 **투턱 베이직 조거 팬츠(데일리컷)**를 추천드립니다.\n\n폴리 100% 신축성 있는 원단으로 움직임이 편하고, 레귤러 핏으로 너무 크지도 붙지도 않은 딱 좋은 핏감을 제공합니다. 54,900원으로 7만원 예산 내이며, 4.8점의 높은 평점을 받고 있습니다.\n\n**L 사이즈**를 추천드리며, 사용자님의 체형과 과거 구매 이력을 바탕으로 가장 잘 맞을 것으로 예상됩니다. 주말 룩에 자주 손이 갈 아이템이 될 것 같습니다!",
+        "recommendations": [
+          {
+            "product_id": "V5_P0371",
+            "size": "L"
+          }
+        ]
+      },
+      "error": null,
+      "result_count": null,
+      "latency_ms": 0
+    }
+  ],
+  "final": {
+    "message": "주말에 편하게 입을 조거 팬츠로 **투턱 베이직 조거 팬츠(데일리컷)**를 추천드립니다.\n\n폴리 100% 신축성 있는 원단으로 움직임이 편하고, 레귤러 핏으로 너무 크지도 붙지도 않은 딱 좋은 핏감을 제공합니다. 54,900원으로 7만원 예산 내이며, 4.8점의 높은 평점을 받고 있습니다.\n\n**L 사이즈**를 추천드리며, 사용자님의 체형과 과거 구매 이력을 바탕으로 가장 잘 맞을 것으로 예상됩니다. 주말 룩에 자주 손이 갈 아이템이 될 것 같습니다!",
+    "recommendations": [
+      {
+        "product_id": "V5_P0371",
+        "rank": 1,
+        "size": "L"
+      }
+    ]
+  },
+  "termination": "final_answer",
+  "error": null,
+  "usage": {
+    "input_tokens": 6382,
+    "output_tokens": 1590,
+    "cache_creation_input_tokens": 9277,
+    "cache_read_input_tokens": 5780
+  },
+  "duration_ms": 15911
+}

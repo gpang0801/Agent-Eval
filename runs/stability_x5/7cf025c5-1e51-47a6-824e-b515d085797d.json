@@ -1,0 +1,28 @@
+{
+  "run_id": "7cf025c5-1e51-47a6-824e-b515d085797d",
+  "run_batch_id": "stability_x5",
+  "case_id": "B100-046",
+  "case_version": "v1",
+  "query": "동생 선물하려고 하프집업 피그먼트 베이직 맨투맨 보고 있어. 168cm/62kg인데 어떤 사이즈가 맞을까?",
+  "session_user_id": "V5_U190",
+  "repeat_idx": null,
+  "started_at": "2026-11-24T05:20:45+00:00",
+  "service_config": {
+    "model": "claude-haiku-4-5",
+    "temperature": 0.7,
+    "prompt_version": "v4",
+    "max_steps": 8,
+    "max_tokens": 2048,
+    "provider": "anthropic",
+    "prompt_sha": "698510be",
+    "tool_schema_version": "8fc82a99",
+    "dataset_version": "13e4d169",
+    "git_commit": "7cf5744-dirty"
+  },
+  "steps": [],
+  "final": null,
+  "termination": "error",
+  "error": "API_ERROR: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChMC2EYXuoCGr7ggs9WeV'}",
+  "usage": {},
+  "duration_ms": 311
+}

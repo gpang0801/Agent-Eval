@@ -1,0 +1,34 @@
+{
+  "run_id": "60ba1503-81f4-4718-8990-da89ff763585",
+  "run_batch_id": "streamlit",
+  "case_id": "UI",
+  "case_version": "c6f2463b",
+  "query": "동생이 172cm, 70kg인데 선물할만한 티좀 찾아줘",
+  "session_user_id": "V5_U218",
+  "repeat_idx": null,
+  "started_at": "2026-11-22T06:26:04+00:00",
+  "service_config": {
+    "model": "claude-haiku-4-5",
+    "temperature": 0.7,
+    "prompt_version": "v3",
+    "max_steps": 8,
+    "max_tokens": 2048,
+    "provider": "anthropic",
+    "prompt_sha": "cfb40ede",
+    "tool_schema_version": "8fc82a99",
+    "dataset_version": "13e4d169",
+    "git_commit": "7cf5744-dirty"
+  },
+  "steps": [],
+  "final": {
+    "message": "동생분의 체형에 맞는 티셔츠를 찾아드리겠습니다. 먼저 어떤 스타일의 티를 원하시는지 확인하고 싶습니다.\n\n**몇 가지 질문:**\n1. 색상 선호도가 있으신가요? (예: 검은색, 흰색, 파란색 등)\n2. 특정 브랜드가 있으신가요?\n3. 가격대는 어느 정도를 생각하고 계세요?\n4. 평소 편하게 입는 핏(정사이즈, 오버사이즈 등)을 알고 계세요?\n\n지금은 이 정보 없이 체형과 맞는 사이즈를 먼저 파악해서, 인기 있는 티셔츠 몇 가지를 보여드릴 수 있습니다. 어떻게 하시겠어요?",
+    "recommendations": []
+  },
+  "termination": "no_tool_call",
+  "error": null,
+  "usage": {
+    "input_tokens": 4971,
+    "output_tokens": 286
+  },
+  "duration_ms": 2966
+}

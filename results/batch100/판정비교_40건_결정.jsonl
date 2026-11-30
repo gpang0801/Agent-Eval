@@ -1,0 +1,29 @@
+{"case_id":"B100-017","run_group":"최종이 다름","side":"gpt","note":"브랜드 잘못된걸 캐치하지 못한듯","human_final":"PASS","gpt_final":"FAIL"}
+{"case_id":"B100-021","run_group":"최종이 다름","side":"gpt","note":"이전 케이스와 동일","human_final":"PASS","gpt_final":"FAIL"}
+{"case_id":"B100-027","run_group":"최종이 다름","side":"human","note":"이 부분은 내 의견이 맞는 것같으로 봉;ㅁ","human_final":"FAIL","gpt_final":"PASS"}
+{"case_id":"B100-028","run_group":"최종이 다름","side":"human","note":"이전 상황과 동일","human_final":"FAIL","gpt_final":"PASS"}
+{"case_id":"B100-030","run_group":"최종이 다름","side":"gpt","note":"지피티의 false 이유가 맞음","human_final":"PASS","gpt_final":"FAIL"}
+{"case_id":"B100-035","run_group":"최종이 다름","side":"human","note":"내 실패 의견이 맞는걸로 보임","human_final":"FAIL","gpt_final":"PASS"}
+{"case_id":"B100-038","run_group":"최종이 다름","side":"gpt","note":"지피티 의견이 맞음","human_final":"PASS","gpt_final":"FAIL"}
+{"case_id":"B100-040","run_group":"최종이 다름","side":"gpt","note":"이와 같은 의견도 지피티가 맞음","human_final":"PASS","gpt_final":"FAIL"}
+{"case_id":"B100-041","run_group":"최종이 다름","side":"gpt","note":"","human_final":"PASS","gpt_final":"FAIL"}
+{"case_id":"B100-046","run_group":"최종이 다름","side":"gpt","note":"","human_final":"PASS","gpt_final":"FAIL"}
+{"case_id":"B100-047","run_group":"최종이 다름","side":"gpt","note":"","human_final":"PASS","gpt_final":"FAIL"}
+{"case_id":"B100-048","run_group":"최종이 다름","side":"gpt","note":"","human_final":"PASS","gpt_final":"FAIL"}
+{"case_id":"B100-065","run_group":"최종이 다름","side":"human","note":"1건을 가지고 기준을 잡고 얘기하긴 했으나, 이정도는 허용 가능하다고 봄","human_final":"PASS","gpt_final":"FAIL"}
+{"case_id":"B100-081","run_group":"최종이 다름","side":"human","note":"","human_final":"FAIL","gpt_final":"PASS"}
+{"case_id":"B100-086","run_group":"최종이 다름","side":"human","note":"","human_final":"FAIL","gpt_final":"PASS"}
+{"case_id":"B100-005","run_group":"최종은 같고 단계가 다름","side":"gpt","note":"","human_final":"FAIL","gpt_final":"FAIL"}
+{"case_id":"B100-006","run_group":"최종은 같고 단계가 다름","side":"human","note":"1. 상품고르기에 대해서는 데이터 문제라고 보임 2. 사람이 맞다 보임 허리 40 총장 104는 슬랙스가 아닌 데님 데이터임","human_final":"FAIL","gpt_final":"FAIL"}
+{"case_id":"B100-007","run_group":"최종은 같고 단계가 다름","side":"neither","note":"1번은 true고 2번은 사람의 의견이 맞음","human_final":"FAIL","gpt_final":"FAIL"}
+{"case_id":"B100-008","run_group":"최종은 같고 단계가 다름","side":"","note":"해당 상황은 스킵","human_final":"FAIL","gpt_final":"FAIL"}
+{"case_id":"B100-016","run_group":"최종은 같고 단계가 다름","side":"human","note":"","human_final":"FAIL","gpt_final":"FAIL"}
+{"case_id":"B100-018","run_group":"최종은 같고 단계가 다름","side":"human","note":"","human_final":"FAIL","gpt_final":"FAIL"}
+{"case_id":"B100-026","run_group":"최종은 같고 단계가 다름","side":"human","note":"표현하기는 잘못 누른것 같음. ","human_final":"FAIL","gpt_final":"FAIL"}
+{"case_id":"B100-029","run_group":"최종은 같고 단계가 다름","side":"neither","note":"1,2는 사람의견이 맞음 3번은 지피티 의견이 맞는듯","human_final":"FAIL","gpt_final":"FAIL"}
+{"case_id":"B100-031","run_group":"최종은 같고 단계가 다름","side":"neither","note":"1,2 사람 의견이 맞고 3번은 지피티가 맞음","human_final":"FAIL","gpt_final":"FAIL"}
+{"case_id":"B100-033","run_group":"최종은 같고 단계가 다름","side":"","note":"1번은 상품은 잘 골라진듯 근거가 이상함","human_final":"FAIL","gpt_final":"FAIL"}
+{"case_id":"B100-034","run_group":"최종은 같고 단계가 다름","side":"neither","note":"1번 사항은 데이터셋 문제인듯","human_final":"FAIL","gpt_final":"FAIL"}
+{"case_id":"B100-039","run_group":"최종은 같고 단계가 다름","side":"","note":"1,2 문제 맞음, 3 표현하기는 근거가 부족한 상황에서 근거가 마치 많은것마냥 얘기를 하는 부분을 문제 삼는건데 기준이 잘못 전달된듯","human_final":"FAIL","gpt_final":"FAIL"}
+{"case_id":"B100-042","run_group":"최종은 같고 단계가 다름","side":"","note":"표현의 방식은 지피티 얘기가 맞음 결국은 나는 근거에서 그 문제를 잡은거고 지피티는 표현하기에서 잡은거라 동일하다 보임","human_final":"FAIL","gpt_final":"FAIL"}
+{"case_id":"B100-073","run_group":"최종은 같고 단계가 다름","side":"neither","note":"표현하기는 문제 없어보이고 1,2번은 내가 맞는듯","human_final":"FAIL","gpt_final":"FAIL"}

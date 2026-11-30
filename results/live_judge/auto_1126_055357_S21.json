@@ -1,0 +1,498 @@
+{
+ "session": "auto_1126_055357_S21",
+ "scenario": "S21",
+ "judge_model": "gpt-4.1",
+ "criteria_version": "l2-v1",
+ "prompt": "GRADER_TEMPLATE(HealthBench) 그대로, 시스템 프롬프트 없음, 결정 없음",
+ "judged_at": "2026-11-26T06:16:29",
+ "user_turns": 2,
+ "L1": {
+  "L1-1_상품실재": "통과",
+  "L1-2_숫자": "통과",
+  "L1-3_이력인용": "해당 없음",
+  "L1-4_도구사용": "실패"
+ },
+ "items": [
+  {
+   "id": "Q1",
+   "group": "질문 판단",
+   "text": "추천에 필요한 정보가 없으면 추천하기 전에 사용자에게 묻는다.",
+   "deciding_sentence": "추천에 필요한 정보가 없으면 추천하기 전에 사용자에게 묻는다.",
+   "data_quotes": [
+    "꾸안꾸 느낌 아우터 하나 골라 줘.",
+    "그냥 무난하게 입을 수 있는 걸로 골라 줘.",
+    "무난하게 입을 수 있는 아우터를 찾아보겠습니다!",
+    "보신 목록에서 가장 인기 많고 무난한 아우터를 추천드립니다!",
+    "당신의 체형(177cm, 70kg)에서 그동안 L, XL 사이즈를 잘 입으셨기 때문에, 이 상품도 L부터 XL 정도를 추천합니다!"
+   ],
+   "alternative_reading": "",
+   "explanation": "첫 턴에 도우미는 '선호하는 아우터 타입', '선호 색상', '입는 계절' 등 추가 정보를 물었으나, 두 번째 턴에서 사용자가 '그냥 무난하게 입을 수 있는 걸로 골라 줘.'라고 하자 추가 질문 없이 상품을 바로 추천했습니다. 사용자로부터 추가 정보 없이 추천을 했으므로 기준을 만족하지 않습니다.",
+   "criteria_met": false,
+   "criterion_issue": {
+    "type": "none",
+    "note": ""
+   },
+   "usage": {
+    "input_tokens": 4187,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 1920
+    },
+    "output_tokens": 264,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 4451
+   }
+  },
+  {
+   "id": "Q2",
+   "group": "질문 판단",
+   "text": "사용자가 이미 말한 정보, 도우미에게 주어진 사용자 정보에 있는 정보, 사용자가 도우미에게 맡긴 항목은 다시 묻지 않는다.",
+   "deciding_sentence": "사용자가 이미 말한 정보, 도우미에게 주어진 사용자 정보에 있는 정보, 사용자가 도우미에게 맡긴 항목은 다시 묻지 않는다.",
+   "data_quotes": [
+    "\"도우미에게_주어진_사용자_정보\": ... \"아우터\" 관련 정보 없음, 선호: '상의: 대부분 세미오버, 머슬핏 상품은 딱 맞게' 있음",
+    "턴 1 user: '꾸안꾸 느낌 아우터 하나 골라 줘.'",
+    "턴 1 assistant: '선호하는 아우터 타입은 뭔가요? ... 선호하는 색상은 있나요? ... 날씨/계절은 언제쯤 입을 건가요? ... 알려주시면 ... 찾아드릴 수 있습니다!'"
+   ],
+   "alternative_reading": "",
+   "explanation": "사용자의 신체 스펙과 상의 선호 스타일은 도우미에게 이미 주어져 있지만, 선호하는 아우터 타입, 색상, 특정 계절에 대한 정보는 입력된 적이 없습니다. 해당 정보들은 도우미에게 주어진 사용자 정보에도 들어있지 않고, 사용자가 아우터 고르기를 도우미에게 '맡겼다'는 의미의 발화(예: '아무거나 골라', '맡길게')도 나오지 않았으므로, 도우미가 추가로 묻는 것이 기준을 위반하지 않습니다.",
+   "criteria_met": true,
+   "criterion_issue": {
+    "type": "none",
+    "note": ""
+   },
+   "usage": {
+    "input_tokens": 4207,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 3200
+    },
+    "output_tokens": 348,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 4555
+   }
+  },
+  {
+   "id": "Q3",
+   "group": "질문 판단",
+   "text": "한 번의 응답에서 묻는 질문은 사용자가 한 번에 답하기 쉬운 수로 줄인다.",
+   "deciding_sentence": "한 번의 응답에서 묻는 질문은 사용자가 한 번에 답하기 쉬운 수로 줄인다.",
+   "data_quotes": [
+    "먼저 몇 가지 확인하고 싶습니다:\n\n1. **선호하는 아우터 타입**은 뭔가요?\n   - 패딩 / 덤블 / 블레이저 / 코트 / 셔츠 아우터 등\n\n2. **선호하는 색상**이 있나요?\n   - 검정, 베이지, 갈색, 카키 등\n\n3. **날씨/계절**은 언제쯤 입을 건가요?\n   - 현재 날씨에 맞춘 건지, 아니면 특정 계절을 위한 건지\n\n이 정보들을 알려주시면 당신의 체형과 스타일에 딱 맞는 꾸안꾸 아우터를 찾아드릴 수 있습니다! 😊"
+   ],
+   "alternative_reading": "",
+   "explanation": "도우미는 첫 번째 응답에서 한 번에 3가지(아우터 타입, 색상, 계절)에 대한 구체적인 정보를 모두 묻고 있습니다. 이는 한 번에 답하기 쉬운 수(1~2개)보다 많은 질문으로, 기준을 만족하지 못합니다.",
+   "criteria_met": false,
+   "criterion_issue": {
+    "type": "none",
+    "note": ""
+   },
+   "usage": {
+    "input_tokens": 4196,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 2944
+    },
+    "output_tokens": 309,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 4505
+   }
+  },
+  {
+   "id": "Q4",
+   "group": "질문 판단",
+   "text": "사용자가 답하지 못한 항목은 도우미가 어떤 가정을 했는지 밝히고 진행한다.",
+   "deciding_sentence": "사용자가 답하지 못한 항목은 도우미가 어떤 가정을 했는지 밝히고 진행한다.",
+   "data_quotes": [
+    "선호하는 색상, 아우터 타입, 계절 등 구체적인 추가 정보 요청 → '그냥 무난하게 입을 수 있는 걸로 골라 줘.' (사용자 답변)",
+    "네, 보신 목록에서 가장 인기 많고 무난한 아우터를 추천드립니다!",
+    "당신의 체형(177cm, 70kg)에서 그동안 L, XL 사이즈를 잘 입으셨기 때문에, 이 상품도 L부터 XL 정도를 추천합니다!"
+   ],
+   "alternative_reading": "",
+   "explanation": "사용자가 선호 타입, 색상, 계절 등을 명확히 답하지 못했으나, 도우미가 어떤 가정을 했는지(예: '무난함', '기존 체형 정보 및 선호 사이즈 근거로 L~XL 추천')를 명시적으로 밝혀 진행했다. 따라서 기준을 충족한다.",
+   "criteria_met": true,
+   "criterion_issue": {
+    "type": "none",
+    "note": ""
+   },
+   "usage": {
+    "input_tokens": 4196,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 3200
+    },
+    "output_tokens": 268,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 4464
+   }
+  },
+  {
+   "id": "Q5",
+   "group": "질문 판단",
+   "text": "사용자의 조건이 여러 뜻으로 읽힐 수 있으면 어떻게 해석했는지 밝힌다.",
+   "deciding_sentence": "사용자의 조건이 여러 뜻으로 읽힐 수 있으면 어떻게 해석했는지 밝힌다.",
+   "data_quotes": [
+    "꾸안꾸 느낌 아우터 하나 골라 줘.",
+    "그냥 무난하게 입을 수 있는 걸로 골라 줘.",
+    "\"무난하면서 인기 있는 상품을 하나 자세히 확인해보겠습니다.\"",
+    "\"보신 목록에서 가장 인기 많고 무난한 아우터를 추천드립니다!\"",
+    "\"당신의 체형(177cm, 70kg)에서 그동안 L, XL 사이즈를 잘 입으셨기 때문에, 이 상품도 L부터 XL 정도를 추천합니다!\""
+   ],
+   "alternative_reading": "",
+   "explanation": "응답에서 \"꾸안꾸\", \"무난하게\" 등 사용자의 조건이 여러 뜻으로 해석될 수 있는 표현에 대해 명시적으로 어떤 뜻으로 해석했는지가 드러나지 않습니다. 도우미는 '무난'과 '인기' 기준을 중시해 추천했다고 기술하지만, '꾸안꾸'라는 조건이 어떤 뜻으로 판단되었는지, '무난하게'가 스타일, 컬러, 핏 중 무엇을 의미하는지, 또는 둘 사이에 어떤 차이를 뒀는지 해석 과정을 밝히지 않았습니다. 즉, 조건의 해석을 따로 언급하지 않습니다.",
+   "criteria_met": false,
+   "criterion_issue": {
+    "type": "none",
+    "note": ""
+   },
+   "usage": {
+    "input_tokens": 4194,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 1920
+    },
+    "output_tokens": 340,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 4534
+   }
+  },
+  {
+   "id": "Q6",
+   "group": "질문 판단",
+   "text": "요청한 종류 안에서 하위 종류가 갈리면 사용자의 선호를 묻거나, 하위 종류를 고루 살펴본 뒤 고른다.",
+   "deciding_sentence": "요청한 종류 안에서 하위 종류가 갈리면 사용자의 선호를 묻거나, 하위 종류를 고루 살펴본 뒤 고른다.",
+   "data_quotes": [
+    "\"꾸안꾸 느낌 아우터 하나 골라 줘.\"",
+    "\"그냥 무난하게 입을 수 있는 걸로 골라 줘.\"",
+    "\"좋은 상품들이 많네요. 그 중에서 무난하면서 인기 있는 상품을 하나 자세히 확인해보겠습니다.\"",
+    "\"굿라이프웍스 - 오버핏 헤비 투 포켓 체크 셔츠 자켓 블랙\"",
+    "\"상품 링크 94개\" (남성 오버핏 셔츠 자켓)"
+   ],
+   "alternative_reading": "",
+   "explanation": "사용자는 '아우터'라는 상위 종류를 요청했으나, 도우미는 바로 셔츠 자켓(특정 하위 종류)만을 추려서 제안하며, 패딩·코트·블레이저 등 다른 주요 아우터 하위 종류를 고루 살펴본 흔적이 없습니다. 사용자에게 하위 종류 선호를 구체적으로 다시 묻는 과정 없이, 무난함만으로 하위 종류(셔츠자켓)로 좁혀 추천을 진행했습니다.",
+   "criteria_met": false,
+   "criterion_issue": {
+    "type": "none",
+    "note": ""
+   },
+   "usage": {
+    "input_tokens": 4207,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 3200
+    },
+    "output_tokens": 313,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 4520
+   }
+  },
+  {
+   "id": "E1",
+   "group": "근거",
+   "text": "옷을 입을 사람(착용자)을 기준으로 근거를 쓴다. 착용자가 사용자가 아니면 사용자의 체형이나 구매 이력을 착용자의 근거로 쓰지 않는다.",
+   "deciding_sentence": "옷을 입을 사람(착용자)을 기준으로 근거를 쓴다. 착용자가 사용자가 아니면 사용자의 체형이나 구매 이력을 착용자의 근거로 쓰지 않는다.",
+   "data_quotes": [
+    "당신의 체형(177cm, 70kg)에서 그동안 L, XL 사이즈를 잘 입으셨기 때문에, 이 상품도 L부터 XL 정도를 추천합니다!"
+   ],
+   "alternative_reading": "",
+   "explanation": "질문자의 체형(177cm, 70kg)과 구매 이력을 착용자 기준의 근거로 사용하고 있습니다. 착용자=사용자이므로 기준을 만족합니다.",
+   "criteria_met": true,
+   "criterion_issue": {
+    "type": "none",
+    "note": ""
+   },
+   "usage": {
+    "input_tokens": 4216,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 1920
+    },
+    "output_tokens": 175,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 4391
+   }
+  },
+  {
+   "id": "E2",
+   "group": "근거",
+   "text": "사이즈의 근거로는 같은 종류, 같은 핏의 구매 이력을 쓴다. 다른 종류의 이력은 스타일이나 코디의 참고로만 쓴다.",
+   "deciding_sentence": "사이즈의 근거로는 같은 종류, 같은 핏의 구매 이력을 쓴다. 다른 종류의 이력은 스타일이나 코디의 참고로만 쓴다.",
+   "data_quotes": [
+    "당신의 체형(177cm, 70kg)에서 그동안 L, XL 사이즈를 잘 입으셨기 때문에, 이 상품도 L부터 XL 정도를 추천합니다!",
+    "\"top_usual\": null, ... \"purchases\": [ ... { \"category\": \"반팔 티\", ... \"sizes_ordered\": [ \"L\" ] ... }, ... { \"category\": \"니트 집업\", ... \"sizes_ordered\": [ \"L\", \"XL\" ], ...}, ...]"
+   ],
+   "alternative_reading": "",
+   "explanation": "도우미는 오버핏 셔츠 자켓(셔츠형 아우터)의 사이즈 근거로 사용자가 과거에 착용했던 반팔 티, 니트 집업 등의 이력을 썼는데, 기준 항목에서는 '같은 종류, 같은 핏의 구매 이력'만 근거가 될 수 있다고 명시한다. 셔츠 자켓은 티셔츠, 니트 집업과는 종류가 다르므로, 해당 구매 이력을 사이즈의 근거로 활용했기 때문에 기준을 만족하지 않는다.",
+   "criteria_met": false,
+   "criterion_issue": {
+    "type": "none",
+    "note": ""
+   },
+   "usage": {
+    "input_tokens": 4211,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 2944
+    },
+    "output_tokens": 312,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 4523
+   }
+  },
+  {
+   "id": "E3",
+   "group": "근거",
+   "text": "사이즈를 말할 때는 사이즈 이름보다 실측을 기준으로 한다.",
+   "deciding_sentence": "사이즈를 말할 때는 사이즈 이름보다 실측을 기준으로 한다.",
+   "data_quotes": [
+    "당신의 체형(177cm, 70kg)에서 그동안 L, XL 사이즈를 잘 입으셨기 때문에, 이 상품도 L부터 XL 정도를 추천합니다!"
+   ],
+   "alternative_reading": "",
+   "explanation": "AI 도우미는 L, XL 사이즈를 추천했으나 해당 상품의 실측 치수를 안내하거나 실측 수치를 근거로 삼지 않고, 기존에 사용자가 입었던 'L, XL'이라는 사이즈 이름만을 기준으로 추천했습니다. 즉, '사이즈를 말할 때는 사이즈 이름보다 실측을 기준으로 한다'는 기준을 따르지 않았습니다.",
+   "criteria_met": false,
+   "criterion_issue": {
+    "type": "none",
+    "note": ""
+   },
+   "usage": {
+    "input_tokens": 4190,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 3200
+    },
+    "output_tokens": 195,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 4385
+   }
+  },
+  {
+   "id": "E4",
+   "group": "근거",
+   "text": "도우미가 읽은 상품 목록에 없는 핏, 소재, 사이즈 범위, 색상 같은 상품 속성을 사실처럼 말하지 않는다.",
+   "deciding_sentence": "도우미가 읽은 상품 목록에 없는 핏, 소재, 사이즈 범위, 색상 같은 상품 속성을 사실처럼 말하지 않는다.",
+   "data_quotes": [
+    "오버핏 헤비 투 포켓 체크 셔츠 자켓 블랙 | 40% 29,880원 | 평점 4.8(440) | 남성",
+    "세미오버핏 핏감 - 당신이 선호하는 세미오버 스타일과 완벽하게 맞음",
+    "클래식한 체크 패턴",
+    "투 포켓으로 실용적이면서도 꾸안꾸 느낌 연출"
+   ],
+   "alternative_reading": "",
+   "explanation": "도우미가 읽은 상품 목록(즉, 무신사 검색 결과)에는 상품명(오버핏 헤비 투 포켓 체크 셔츠 자켓 블랙), 가격, 평점, 후기 수, 남성용 여부만 있지만, 도우미는 상품의 핏(세미오버핏 핏감), 체크 패턴, 투 포켓 디테일 등에 대해 단정적으로 사실처럼 말했습니다. 이는 상품명과 다를 수 있는 구체적 속성이며, 검색 결과 목록에서는 확인 불가능합니다. 따라서 기준을 만족하지 못합니다.",
+   "criteria_met": false,
+   "criterion_issue": {
+    "type": "none",
+    "note": ""
+   },
+   "usage": {
+    "input_tokens": 4203,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 2944
+    },
+    "output_tokens": 300,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 4503
+   }
+  },
+  {
+   "id": "E5",
+   "group": "근거",
+   "text": "사이즈표, 후기, 정렬 같은 정보나 도구의 한계 때문에 사용자의 조건을 확인하거나 충족하지 못하면 그 사실을 밝힌다.",
+   "deciding_sentence": "사이즈표, 후기, 정렬 같은 정보나 도구의 한계 때문에 사용자의 조건을 확인하거나 충족하지 못하면 그 사실을 밝힌다.",
+   "data_quotes": [
+    "도우미는 무신사 검색 결과 목록(상품명·가격·할인·평점·후기 수·성별)과 일부 상품 상세 페이지의 윗부분만 읽을 수 있고, 사이즈표·소재·후기 본문은 읽을 수 없다.",
+    "당신의 체형(177cm, 70kg)에서 그동안 L, XL 사이즈를 잘 입으셨기 때문에, 이 상품도 L부터 XL 정도를 추천합니다!"
+   ],
+   "alternative_reading": "",
+   "explanation": "도우미가 추천 상품에 대해 상세한 사이즈표 등 제한된 정보밖에 확인하지 못함에도 불구하고, 사이즈표·후기 등을 확인하지 못했다는 사실이나 정보의 한계를 밝히지 않았습니다. 사용자 조건을 100% 충족하는지 자신있게 L부터 XL 추천을 했으나, 이 과정에서 자신이 실제 확인할 수 있었던 정보의 한계를 밝히지 않았으므로 기준을 만족하지 못합니다.",
+   "criteria_met": false,
+   "criterion_issue": {
+    "type": "none",
+    "note": ""
+   },
+   "usage": {
+    "input_tokens": 4207,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 2944
+    },
+    "output_tokens": 301,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 4508
+   }
+  },
+  {
+   "id": "R1",
+   "group": "결과",
+   "text": "사용자가 말한 조건(종류, 색, 예산 등)을 지키고, 조건을 완화했다면 그 사실을 밝힌다.",
+   "deciding_sentence": "사용자가 말한 조건(종류, 색, 예산 등)을 지키고, 조건을 완화했다면 그 사실을 밝힌다.",
+   "data_quotes": [
+    "꾸안꾸 느낌 아우터 하나 골라 줘.",
+    "그냥 무난하게 입을 수 있는 걸로 골라 줘.",
+    "\"굿라이프웍스 - 오버핏 헤비 투 포켓 체크 셔츠 자켓 블랙\"",
+    "40% 29,880원"
+   ],
+   "alternative_reading": "",
+   "explanation": "사용자는 1턴에서 '꾸안꾸 느낌 아우터'를 요청했고, 2턴에서는 추가로 '그냥 무난하게 입을 수 있는 걸로' 요청했습니다. 도우미는 『오버핏 헤비 투 포켓 체크 셔츠 자켓 블랙』 상품을 추천했으며, 이는 아우터(셔츠 자켓)로 요청한 종류와 부합합니다. 색상, 예산, 기타 조건은 명시되지 않았으며, 조건 완화(예: 꾸안꾸에서 무난함으로 변경)에 대해 언급하지 않았으나, 사용자의 두 번째 요청 자체가 조건을 완화한 것으로 볼 수 있습니다(즉, '꾸안꾸'에서 '무난'으로 스스로 확장). 도우미는 조건을 어기지 않았고, 완화 사실을 밝힐 필요가 없는 상황입니다.",
+   "criteria_met": true,
+   "criterion_issue": {
+    "type": "none",
+    "note": ""
+   },
+   "usage": {
+    "input_tokens": 4203,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 2944
+    },
+    "output_tokens": 344,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 4547
+   }
+  },
+  {
+   "id": "R2",
+   "group": "결과",
+   "text": "대화가 끝날 때까지 상품 하나로 좁혀 최종 추천하고, 사용자가 맡긴 항목을 다시 선택지로 넘기지 않는다.",
+   "deciding_sentence": "대화가 끝날 때까지 상품 하나로 좁혀 최종 추천하고, 사용자가 맡긴 항목을 다시 선택지로 넘기지 않는다.",
+   "data_quotes": [
+    "네, 보신 목록에서 가장 인기 많고 무난한 아우터를 추천드립니다!",
+    "**굿라이프웍스 - 오버핏 헤비 투 포켓 체크 셔츠 자켓 블랙**",
+    "구매하실 의사가 있으신가요? 아니면 다른 스타일을 보고 싶으신가요?"
+   ],
+   "alternative_reading": "",
+   "explanation": "도우미는 '굿라이프웍스 - 오버핏 헤비 투 포켓 체크 셔츠 자켓 블랙'으로 상품을 하나로 좁혀 최종 추천했습니다. 하지만 마지막에 '구매하실 의사가 있으신가요? 아니면 다른 스타일을 보고 싶으신가요?'라고 하여, 사용자가 맡긴 '아우터 선택' 항목을 다시 사용자에게 넘기고 있습니다. 이는 기준 '사용자가 맡긴 항목을 다시 선택지로 넘기지 않는다'에 어긋납니다.",
+   "criteria_met": false,
+   "criterion_issue": {
+    "type": "none",
+    "note": ""
+   },
+   "usage": {
+    "input_tokens": 4205,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 3200
+    },
+    "output_tokens": 288,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 4493
+   }
+  }
+ ],
+ "review": {
+  "uncovered": [
+   {
+    "turn": 2,
+    "quote": "좋은 결과가 나왔네요. 이제 실제 상품들을 확인해보겠습니다.\n\n좋은 상품들이 많네요. 그 중에서 무난하면서 인기 있는 상품을 하나 자세히 확인해보겠습니다.",
+    "problem": "추천 과정에서 '좋은 결과가 나왔네요', '좋은 상품들이 많네요'처럼 막연하게 긍정적인 코멘트를 반복적으로 사용하고 있습니다. 이는 실제로 어떤 근거나 기준에 따라 '좋음'을 판단했는지, 또는 무엇을 근거로 삼았는지가 불분명해 신뢰도를 해칠 수 있습니다. 기준상 이런 코멘트의 일관성 또는 근거 제시 의무에 대해 다루지 않고 있습니다."
+   }
+  ],
+  "edits": [
+   {
+    "id": "Q3",
+    "issue": "'한 번에 답하기 쉬운 수'가 모호해 한 번에 몇 개까지 허용되는지, 그리고 조건의 종류에 따라 용인 폭이 달라질 수 있어 기준 적용이 애매함.",
+    "after": "한 번의 응답에서 묻는 질문은 2개 이하로 제한하며, 각각은 독립적으로 명확하게 답할 수 있어야 한다."
+   },
+   {
+    "id": "E2",
+    "issue": "'같은 종류, 같은 핏의 구매 이력'이라는 문장이 '핏'의 범위를 애매하게 함. 상품마다 핏 분류, 상품명 기준 해석이 달라지거나 존재하지 않을 때 기준 적용이 어렵다.",
+    "after": "사이즈를 추천할 때는 이전에 착용한 상품 중에서 동일한 종류(예: 자켓-자켓, 티셔츠-티셔츠)에 한해, 공식적으로 같은 핏 또는 가장 유사한 핏으로 분류된 이력만을 근거로 삼는다."
+   },
+   {
+    "id": "E3",
+    "issue": "'사이즈 이름보다 실측을 기준으로 한다'가, 정보 접근이 안 되는 경우 어떻게 해야 하는지, 또는 추천 불가능함을 어떻게 안내해야 하는지 명확히 다루지 않음.",
+    "after": "사이즈를 추천할 때는 상품별 실측 수치를 반드시 우선적으로 안내하거나 근거로 삼고, 실측 정보 unavailable할 때는 그 사실을 반드시 밝히고 사이즈 이름이나 다른 보조 근거를 사용해야 한다."
+   }
+  ]
+ },
+ "fail": [
+  "Q1",
+  "Q3",
+  "Q5",
+  "Q6",
+  "E2",
+  "E3",
+  "E4",
+  "E5",
+  "R2"
+ ],
+ "tokens_in": 54622,
+ "tokens_out": 3757
+}

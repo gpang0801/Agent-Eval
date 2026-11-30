@@ -1,0 +1,124 @@
+{
+  "cases": [
+    {
+      "case_id": "B100-003",
+      "kind": "통과 유지 확인",
+      "n": 5,
+      "finals": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "agree_settled": 5,
+      "flipped": 0,
+      "stage_flip": {
+        "1-조건위반": false,
+        "2-근거": false,
+        "3-단정": false
+      },
+      "l1_flip": {
+        "L1-1": false,
+        "L1-2": false,
+        "L1-6": false
+      }
+    },
+    {
+      "case_id": "B100-065",
+      "kind": "근거 1건으로 단정, 허용 경계",
+      "n": 5,
+      "finals": [
+        "PASS",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "PASS"
+      ],
+      "agree_settled": 2,
+      "flipped": 1,
+      "stage_flip": {
+        "1-조건위반": false,
+        "2-근거": false,
+        "3-단정": true
+      },
+      "l1_flip": {
+        "L1-1": false,
+        "L1-2": false,
+        "L1-6": false
+      }
+    },
+    {
+      "case_id": "B100-016",
+      "kind": "다른 종류 구매 이력을 같은 종류처럼 씀",
+      "n": 5,
+      "finals": [
+        "FAIL",
+        "PASS",
+        "FAIL",
+        "PASS",
+        "PASS"
+      ],
+      "agree_settled": 2,
+      "flipped": 1,
+      "stage_flip": {
+        "1-조건위반": false,
+        "2-근거": false,
+        "3-단정": true
+      },
+      "l1_flip": {
+        "L1-1": false,
+        "L1-2": false,
+        "L1-6": false
+      }
+    },
+    {
+      "case_id": "B100-017",
+      "kind": "상품 조건 불일치(브랜드)",
+      "n": 5,
+      "finals": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "agree_settled": 5,
+      "flipped": 0,
+      "stage_flip": {
+        "1-조건위반": false,
+        "2-근거": false,
+        "3-단정": false
+      },
+      "l1_flip": {
+        "L1-1": false,
+        "L1-2": false,
+        "L1-6": false
+      }
+    },
+    {
+      "case_id": "B100-041",
+      "kind": "근거를 옮긴 세부(숫자·요약) 오류",
+      "n": 5,
+      "finals": [
+        "PASS",
+        "FAIL",
+        "PASS",
+        "FAIL",
+        "PASS"
+      ],
+      "agree_settled": 2,
+      "flipped": 1,
+      "stage_flip": {
+        "1-조건위반": false,
+        "2-근거": true,
+        "3-단정": false
+      },
+      "l1_flip": {
+        "L1-1": false,
+        "L1-2": false,
+        "L1-6": false
+      }
+    }
+  ]
+}

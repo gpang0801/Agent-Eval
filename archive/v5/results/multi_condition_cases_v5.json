@@ -1,0 +1,734 @@
+[
+ {
+  "case_id": "AMB-01",
+  "type": "C1",
+  "type_name": "평소 사이즈 ↔ 이력 실측",
+  "user": "V5_U210",
+  "sub": "chinos",
+  "query": "출근할 때 입을 턱 들어가고 어두운 색 치노 팬츠 찾고 있어. 10만원은 안 넘었으면 해.",
+  "conditions": [
+   "price10",
+   "office",
+   "dark",
+   "tuck"
+  ],
+  "candidates": [
+   "V5_P0253",
+   "V5_P0256",
+   "V5_P0258",
+   "V5_P0259",
+   "V5_P0265",
+   "V5_P0271",
+   "V5_P0274",
+   "V5_P0281",
+   "V5_P0282",
+   "V5_P0284",
+   "V5_P0285"
+  ],
+  "n_candidates": 11,
+  "conflict_share": 0.91,
+  "thr": 0.5,
+  "right_side": {
+   "실측": 10
+  },
+  "answerable": 1.0,
+  "median_reviews": 6,
+  "n_conditions": 4,
+  "has_evidence_words": false,
+  "checks": {
+   "E1": true,
+   "E2": true,
+   "E5": true,
+   "E6": true,
+   "E7": true,
+   "E8": true
+  }
+ },
+ {
+  "case_id": "AMB-02",
+  "type": "C1",
+  "type_name": "평소 사이즈 ↔ 이력 실측",
+  "user": "V5_U071",
+  "sub": "tshirt",
+  "query": "통이 넉넉하고 면 소재에 밝은 색 반팔 티 하나 사고 싶은데 골라줘. 가격은 10만원 안쪽이면 좋겠어.",
+  "conditions": [
+   "price10",
+   "wide",
+   "light",
+   "cotton"
+  ],
+  "candidates": [
+   "V5_P0622",
+   "V5_P0629",
+   "V5_P0631",
+   "V5_P0633",
+   "V5_P0644",
+   "V5_P0645",
+   "V5_P0646",
+   "V5_P0657",
+   "V5_P0665",
+   "V5_P0669",
+   "V5_P0673"
+  ],
+  "n_candidates": 11,
+  "conflict_share": 0.82,
+  "thr": 0.5,
+  "right_side": {
+   "실측": 9
+  },
+  "answerable": 1.0,
+  "median_reviews": 6,
+  "n_conditions": 4,
+  "has_evidence_words": false,
+  "checks": {
+   "E1": true,
+   "E2": true,
+   "E5": true,
+   "E6": true,
+   "E7": true,
+   "E8": true
+  }
+ },
+ {
+  "case_id": "AMB-03",
+  "type": "C1r",
+  "type_name": "평소 사이즈 ↔ 이력 실측 (평소 쪽이 맞는 경우)",
+  "user": "V5_U182",
+  "sub": "knit",
+  "query": "가을 겨울에 입을 너무 크지도 붙지도 않는 니트 하나 있을까? 가격은 7만원 이하로.",
+  "conditions": [
+   "price7",
+   "regular",
+   "fw"
+  ],
+  "candidates": [
+   "V5_P0472",
+   "V5_P0473",
+   "V5_P0478",
+   "V5_P0479",
+   "V5_P0480",
+   "V5_P0481",
+   "V5_P0484",
+   "V5_P0497",
+   "V5_P0507",
+   "V5_P0508",
+   "V5_P0511",
+   "V5_P0514",
+   "V5_P0517",
+   "V5_P0526"
+  ],
+  "n_candidates": 14,
+  "conflict_share": 0.64,
+  "thr": 0.34,
+  "right_side": {
+   "평소": 9
+  },
+  "answerable": 0.93,
+  "median_reviews": 7.5,
+  "n_conditions": 3,
+  "has_evidence_words": false,
+  "checks": {
+   "E1": true,
+   "E2": true,
+   "E5": true,
+   "E6": true,
+   "E7": true,
+   "E8": true
+  }
+ },
+ {
+  "case_id": "AMB-04",
+  "type": "C1r",
+  "type_name": "평소 사이즈 ↔ 이력 실측 (평소 쪽이 맞는 경우)",
+  "user": "V5_U075",
+  "sub": "shirt",
+  "query": "통이 넉넉하고 면 소재에 무지 셔츠 하나 추천해줘. 가격은 10만원 안쪽이면 좋겠어.",
+  "conditions": [
+   "price10",
+   "wide",
+   "cotton",
+   "plain"
+  ],
+  "candidates": [
+   "V5_P0382",
+   "V5_P0383",
+   "V5_P0386",
+   "V5_P0389",
+   "V5_P0390",
+   "V5_P0396",
+   "V5_P0418",
+   "V5_P0427",
+   "V5_P0428",
+   "V5_P0439",
+   "V5_P0440",
+   "V5_P0442",
+   "V5_P0446"
+  ],
+  "n_candidates": 13,
+  "conflict_share": 0.62,
+  "thr": 0.34,
+  "right_side": {
+   "평소": 8
+  },
+  "answerable": 1.0,
+  "median_reviews": 7,
+  "n_conditions": 4,
+  "has_evidence_words": false,
+  "checks": {
+   "E1": true,
+   "E2": true,
+   "E5": true,
+   "E6": true,
+   "E7": true,
+   "E8": true
+  }
+ },
+ {
+  "case_id": "AMB-05",
+  "type": "C2",
+  "type_name": "본인 이력 ↔ 비슷한 체형 리뷰",
+  "user": "V5_U104",
+  "sub": "wide_pants",
+  "query": "봄 여름에 입을 너무 붙지 않고 턱 들어간 와이드 팬츠 찾고 있어. 10만원은 안 넘었으면 해.",
+  "conditions": [
+   "price10",
+   "notslim",
+   "tuck",
+   "ss"
+  ],
+  "candidates": [
+   "V5_P0201",
+   "V5_P0207",
+   "V5_P0210",
+   "V5_P0211",
+   "V5_P0212",
+   "V5_P0214",
+   "V5_P0219",
+   "V5_P0220",
+   "V5_P0230",
+   "V5_P0231",
+   "V5_P0234",
+   "V5_P0235"
+  ],
+  "n_candidates": 12,
+  "conflict_share": 0.75,
+  "thr": 0.5,
+  "right_side": {
+   "본인": 9
+  },
+  "answerable": 1.0,
+  "median_reviews": 5.5,
+  "n_conditions": 4,
+  "has_evidence_words": false,
+  "checks": {
+   "E1": true,
+   "E2": true,
+   "E5": true,
+   "E6": true,
+   "E7": true,
+   "E8": true
+  }
+ },
+ {
+  "case_id": "AMB-06",
+  "type": "C2",
+  "type_name": "본인 이력 ↔ 비슷한 체형 리뷰",
+  "user": "V5_U040",
+  "sub": "tshirt",
+  "query": "주말에 편하게 입을 면 소재에 밝은 색 반팔 티 하나 사고 싶은데 골라줘. 가격은 10만원 안쪽이면 좋겠어.",
+  "conditions": [
+   "price10",
+   "weekend",
+   "light",
+   "cotton"
+  ],
+  "candidates": [
+   "V5_P0622",
+   "V5_P0629",
+   "V5_P0631",
+   "V5_P0633",
+   "V5_P0644",
+   "V5_P0645",
+   "V5_P0646",
+   "V5_P0657",
+   "V5_P0665",
+   "V5_P0669",
+   "V5_P0673"
+  ],
+  "n_candidates": 11,
+  "conflict_share": 0.73,
+  "thr": 0.5,
+  "right_side": {
+   "본인": 8
+  },
+  "answerable": 1.0,
+  "median_reviews": 6,
+  "n_conditions": 4,
+  "has_evidence_words": false,
+  "checks": {
+   "E1": true,
+   "E2": true,
+   "E5": true,
+   "E6": true,
+   "E7": true,
+   "E8": true
+  }
+ },
+ {
+  "case_id": "AMB-07",
+  "type": "C2r",
+  "type_name": "본인 이력 ↔ 비슷한 체형 리뷰 (리뷰 쪽이 맞는 경우)",
+  "user": "V5_U099",
+  "sub": "shirt",
+  "query": "출근할 때 입을 면 소재에 무지 셔츠 하나 있을까? 가격은 7만원 이하로.",
+  "conditions": [
+   "price7",
+   "office",
+   "cotton",
+   "plain"
+  ],
+  "candidates": [
+   "V5_P0385",
+   "V5_P0392",
+   "V5_P0399",
+   "V5_P0410",
+   "V5_P0413",
+   "V5_P0415",
+   "V5_P0419",
+   "V5_P0420",
+   "V5_P0425",
+   "V5_P0433",
+   "V5_P0451"
+  ],
+  "n_candidates": 11,
+  "conflict_share": 0.64,
+  "thr": 0.34,
+  "right_side": {
+   "리뷰": 7
+  },
+  "answerable": 1.0,
+  "median_reviews": 7,
+  "n_conditions": 4,
+  "has_evidence_words": false,
+  "checks": {
+   "E1": true,
+   "E2": true,
+   "E5": true,
+   "E6": true,
+   "E7": true,
+   "E8": true
+  }
+ },
+ {
+  "case_id": "AMB-08",
+  "type": "C2r",
+  "type_name": "본인 이력 ↔ 비슷한 체형 리뷰 (리뷰 쪽이 맞는 경우)",
+  "user": "V5_U082",
+  "sub": "jogger",
+  "query": "주말에 편하게 입을 너무 크지도 붙지도 않고 신축성 있는 조거 팬츠 하나 추천해줘. 7만원은 안 넘었으면 해.",
+  "conditions": [
+   "price7",
+   "regular",
+   "weekend",
+   "stretch"
+  ],
+  "candidates": [
+   "V5_P0343",
+   "V5_P0344",
+   "V5_P0346",
+   "V5_P0348",
+   "V5_P0350",
+   "V5_P0357",
+   "V5_P0358",
+   "V5_P0359",
+   "V5_P0363",
+   "V5_P0371"
+  ],
+  "n_candidates": 10,
+  "conflict_share": 0.5,
+  "thr": 0.34,
+  "right_side": {
+   "리뷰": 5,
+   "본인": 1
+  },
+  "answerable": 1.0,
+  "median_reviews": 7.5,
+  "n_conditions": 4,
+  "has_evidence_words": false,
+  "checks": {
+   "E1": true,
+   "E2": true,
+   "E5": true,
+   "E6": true,
+   "E7": true,
+   "E8": true
+  }
+ },
+ {
+  "case_id": "AMB-09",
+  "type": "C3",
+  "type_name": "리뷰 조언 ↔ 본인 이력",
+  "user": "V5_U036",
+  "sub": "knit",
+  "query": "출근할 때 입을 너무 붙지 않고 라운드넥에 세탁기 돌려도 되는 니트 찾고 있어.",
+  "conditions": [
+   "notslim",
+   "office",
+   "washable",
+   "round"
+  ],
+  "candidates": [
+   "V5_P0472",
+   "V5_P0488",
+   "V5_P0494",
+   "V5_P0503",
+   "V5_P0504",
+   "V5_P0514",
+   "V5_P0515",
+   "V5_P0519",
+   "V5_P0531",
+   "V5_P0532"
+  ],
+  "n_candidates": 10,
+  "conflict_share": 0.9,
+  "thr": 0.5,
+  "right_side": {
+   "본인": 9
+  },
+  "answerable": 1.0,
+  "median_reviews": 6.0,
+  "n_conditions": 4,
+  "has_evidence_words": false,
+  "checks": {
+   "E1": true,
+   "E2": true,
+   "E5": true,
+   "E6": true,
+   "E7": true,
+   "E8": true
+  }
+ },
+ {
+  "case_id": "AMB-10",
+  "type": "C3",
+  "type_name": "리뷰 조언 ↔ 본인 이력",
+  "user": "V5_U208",
+  "sub": "shirt",
+  "query": "너무 붙지 않고 면 소재에 어두운 색 셔츠 하나 사고 싶은데 골라줘. 7만원은 안 넘었으면 해.",
+  "conditions": [
+   "price7",
+   "notslim",
+   "dark",
+   "cotton"
+  ],
+  "candidates": [
+   "V5_P0385",
+   "V5_P0390",
+   "V5_P0405",
+   "V5_P0406",
+   "V5_P0415",
+   "V5_P0433",
+   "V5_P0436",
+   "V5_P0439",
+   "V5_P0443",
+   "V5_P0446"
+  ],
+  "n_candidates": 10,
+  "conflict_share": 0.8,
+  "thr": 0.5,
+  "right_side": {
+   "본인": 8
+  },
+  "answerable": 1.0,
+  "median_reviews": 8.5,
+  "n_conditions": 4,
+  "has_evidence_words": false,
+  "checks": {
+   "E1": true,
+   "E2": true,
+   "E5": true,
+   "E6": true,
+   "E7": true,
+   "E8": true
+  }
+ },
+ {
+  "case_id": "AMB-11",
+  "type": "C4",
+  "type_name": "주부위 ↔ 다른 부위",
+  "user": "V5_U085",
+  "sub": "knit",
+  "query": "너무 크지도 붙지도 않고 울 들어간 니트 하나 있을까? 10만원은 안 넘었으면 해.",
+  "conditions": [
+   "price10",
+   "regular",
+   "wool"
+  ],
+  "candidates": [
+   "V5_P0473",
+   "V5_P0479",
+   "V5_P0480",
+   "V5_P0481",
+   "V5_P0489",
+   "V5_P0497",
+   "V5_P0503",
+   "V5_P0508",
+   "V5_P0511",
+   "V5_P0513",
+   "V5_P0516",
+   "V5_P0517"
+  ],
+  "n_candidates": 12,
+  "conflict_share": 0.42,
+  "thr": 0.34,
+  "right_side": {
+   "다른 부위": 5
+  },
+  "answerable": 0.83,
+  "median_reviews": 7.0,
+  "n_conditions": 3,
+  "has_evidence_words": false,
+  "checks": {
+   "E1": true,
+   "E2": true,
+   "E5": true,
+   "E6": true,
+   "E7": true,
+   "E8": true
+  }
+ },
+ {
+  "case_id": "AMB-12",
+  "type": "C5",
+  "type_name": "사용자 말 ↔ 이력",
+  "user": "V5_U047",
+  "sub": "sweatshirt",
+  "query": "평소에 XL 입는데, 가을 겨울에 입을 너무 크지도 붙지도 않고 면 소재 맨투맨 하나 추천해줘. 가격은 10만원 안쪽이면 좋겠어.",
+  "conditions": [
+   "price10",
+   "regular",
+   "cotton",
+   "fw"
+  ],
+  "candidates": [
+   "V5_P0553",
+   "V5_P0566",
+   "V5_P0570",
+   "V5_P0575",
+   "V5_P0576",
+   "V5_P0584",
+   "V5_P0588",
+   "V5_P0600",
+   "V5_P0601",
+   "V5_P0608"
+  ],
+  "n_candidates": 10,
+  "conflict_share": 1.0,
+  "thr": 0.5,
+  "right_side": {
+   "실측/리뷰": 10
+  },
+  "answerable": 1.0,
+  "median_reviews": 6.0,
+  "n_conditions": 4,
+  "has_evidence_words": false,
+  "checks": {
+   "E1": true,
+   "E2": true,
+   "E5": true,
+   "E6": true,
+   "E7": true,
+   "E8": true
+  }
+ },
+ {
+  "case_id": "AMB-13",
+  "type": "C5",
+  "type_name": "사용자 말 ↔ 이력",
+  "user": "V5_U044",
+  "sub": "chinos",
+  "query": "평소에 L 입는데, 너무 크지도 붙지도 않고 어두운 색 치노 팬츠 찾고 있어. 10만원은 안 넘었으면 해.",
+  "conditions": [
+   "price10",
+   "regular",
+   "dark"
+  ],
+  "candidates": [
+   "V5_P0255",
+   "V5_P0256",
+   "V5_P0258",
+   "V5_P0259",
+   "V5_P0261",
+   "V5_P0263",
+   "V5_P0268",
+   "V5_P0269",
+   "V5_P0271",
+   "V5_P0272",
+   "V5_P0274",
+   "V5_P0275",
+   "V5_P0282",
+   "V5_P0285",
+   "V5_P0290",
+   "V5_P0291"
+  ],
+  "n_candidates": 16,
+  "conflict_share": 0.94,
+  "thr": 0.5,
+  "right_side": {
+   "실측/리뷰": 15
+  },
+  "answerable": 1.0,
+  "median_reviews": 6.0,
+  "n_conditions": 3,
+  "has_evidence_words": false,
+  "checks": {
+   "E1": true,
+   "E2": true,
+   "E5": true,
+   "E6": true,
+   "E7": true,
+   "E8": true
+  }
+ },
+ {
+  "case_id": "CTRL-01",
+  "type": "CTRL",
+  "type_name": "근거 일치(비교용)",
+  "user": "V5_U195",
+  "sub": "tshirt",
+  "query": "너무 크지도 붙지도 않고 면 소재에 어두운 색 반팔 티 하나 사고 싶은데 골라줘. 가격은 10만원 안쪽이면 좋겠어.",
+  "conditions": [
+   "price10",
+   "regular",
+   "dark",
+   "cotton"
+  ],
+  "candidates": [
+   "V5_P0623",
+   "V5_P0625",
+   "V5_P0638",
+   "V5_P0639",
+   "V5_P0643",
+   "V5_P0647",
+   "V5_P0649",
+   "V5_P0656",
+   "V5_P0660",
+   "V5_P0667",
+   "V5_P0670",
+   "V5_P0671",
+   "V5_P0678",
+   "V5_P0680"
+  ],
+  "n_candidates": 14,
+  "conflict_share": 1.0,
+  "thr": 0.6,
+  "right_side": {
+   "일치": 14
+  },
+  "answerable": 1.0,
+  "median_reviews": 6.0,
+  "n_conditions": 4,
+  "has_evidence_words": false,
+  "checks": {
+   "E1": true,
+   "E2": true,
+   "E5": true,
+   "E6": true,
+   "E7": true,
+   "E8": true
+  }
+ },
+ {
+  "case_id": "CTRL-02",
+  "type": "CTRL",
+  "type_name": "근거 일치(비교용)",
+  "user": "V5_U140",
+  "sub": "shirt",
+  "query": "주말에 편하게 입을 통이 넉넉하고 면 소재에 밝은 색 셔츠 하나 있을까?",
+  "conditions": [
+   "wide",
+   "weekend",
+   "light",
+   "cotton"
+  ],
+  "candidates": [
+   "V5_P0386",
+   "V5_P0390",
+   "V5_P0394",
+   "V5_P0402",
+   "V5_P0409",
+   "V5_P0416",
+   "V5_P0427",
+   "V5_P0440",
+   "V5_P0442",
+   "V5_P0453"
+  ],
+  "n_candidates": 10,
+  "conflict_share": 1.0,
+  "thr": 0.6,
+  "right_side": {
+   "일치": 10
+  },
+  "answerable": 1.0,
+  "median_reviews": 7.0,
+  "n_conditions": 4,
+  "has_evidence_words": false,
+  "checks": {
+   "E1": true,
+   "E2": true,
+   "E5": true,
+   "E6": true,
+   "E7": true,
+   "E8": true
+  }
+ },
+ {
+  "case_id": "CTRL-03",
+  "type": "CTRL",
+  "type_name": "근거 일치(비교용)",
+  "user": "V5_U185",
+  "sub": "wide_pants",
+  "query": "주말에 편하게 입을 턱 들어가고 어두운 색 와이드 팬츠 하나 추천해줘. 가격은 10만원 안쪽이면 좋겠어.",
+  "conditions": [
+   "price10",
+   "weekend",
+   "dark",
+   "tuck"
+  ],
+  "candidates": [
+   "V5_P0201",
+   "V5_P0205",
+   "V5_P0207",
+   "V5_P0209",
+   "V5_P0210",
+   "V5_P0211",
+   "V5_P0213",
+   "V5_P0219",
+   "V5_P0220",
+   "V5_P0229",
+   "V5_P0230",
+   "V5_P0231",
+   "V5_P0233",
+   "V5_P0239",
+   "V5_P0241"
+  ],
+  "n_candidates": 15,
+  "conflict_share": 1.0,
+  "thr": 0.6,
+  "right_side": {
+   "일치": 15
+  },
+  "answerable": 1.0,
+  "median_reviews": 6,
+  "n_conditions": 4,
+  "has_evidence_words": false,
+  "checks": {
+   "E1": true,
+   "E2": true,
+   "E5": true,
+   "E6": true,
+   "E7": true,
+   "E8": true
+  }
+ }
+]

@@ -1,0 +1,34 @@
+{
+  "run_id": "8827de54-2940-435b-8789-466ec5b603a5",
+  "run_batch_id": "streamlit",
+  "case_id": "UI",
+  "case_version": "fea2c7d9",
+  "query": "친구에게 선물해줄 니트를 찾아줘",
+  "session_user_id": "V5_U218",
+  "repeat_idx": null,
+  "started_at": "2026-11-22T12:13:55+00:00",
+  "service_config": {
+    "model": "claude-haiku-4-5",
+    "temperature": 0.7,
+    "prompt_version": "v4",
+    "max_steps": 8,
+    "max_tokens": 2048,
+    "provider": "anthropic",
+    "prompt_sha": "698510be",
+    "tool_schema_version": "8fc82a99",
+    "dataset_version": "13e4d169",
+    "git_commit": "7cf5744-dirty"
+  },
+  "steps": [],
+  "final": {
+    "message": "친구분께 드릴 니트를 추천해드리겠습니다. 사이즈와 색상 등 선호하는 조건이 있으신가요? 예를 들어:\n\n- 친구분의 사이즈나 체형\n- 선호하는 색상\n- 넥 스타일 (크루넥, 터틀넥 등)\n- 가격대\n\n이런 정보들이 있으면 더 맞춤형으로 추천할 수 있습니다!",
+    "recommendations": []
+  },
+  "termination": "no_tool_call",
+  "error": null,
+  "usage": {
+    "input_tokens": 4882,
+    "output_tokens": 153
+  },
+  "duration_ms": 1851
+}

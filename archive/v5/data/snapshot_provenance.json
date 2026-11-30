@@ -1,0 +1,8 @@
+{
+ "dataset": "v5",
+ "generator": "gen_v5.py",
+ "seed": 20261110,
+ "population": 220,
+ "body_source": "sizekorea.kr 20s male means (SDs assumed)",
+ "review_text": "LLM from _facts (rewrite_v5.py)"
+}

@@ -1,0 +1,226 @@
+{
+ "runs": [
+  {
+   "scenario": "S19",
+   "version": "버전1",
+   "rep": 1,
+   "session": "auto_1126_213954_S19_A"
+  },
+  {
+   "scenario": "S19",
+   "version": "버전2",
+   "rep": 1,
+   "session": "auto_1126_213954_S19"
+  },
+  {
+   "scenario": "S13",
+   "version": "버전2",
+   "rep": 1,
+   "session": "auto_1126_213954_S13"
+  },
+  {
+   "scenario": "S17",
+   "version": "버전1",
+   "rep": 1,
+   "session": "auto_1126_213954_S17_A"
+  },
+  {
+   "scenario": "S13",
+   "version": "버전1",
+   "rep": 1,
+   "session": "auto_1126_213954_S13_A"
+  },
+  {
+   "scenario": "S17",
+   "version": "버전2",
+   "rep": 1,
+   "session": "auto_1126_213954_S17"
+  },
+  {
+   "scenario": "S15",
+   "version": "버전2",
+   "rep": 1,
+   "session": "auto_1126_213954_S15"
+  },
+  {
+   "scenario": "S15",
+   "version": "버전1",
+   "rep": 1,
+   "session": "auto_1126_213954_S15_A"
+  },
+  {
+   "scenario": "S19",
+   "version": "버전1",
+   "rep": 2,
+   "session": "auto_1126_214013_S19_A"
+  },
+  {
+   "scenario": "S13",
+   "version": "버전2",
+   "rep": 2,
+   "session": "auto_1126_214016_S13"
+  },
+  {
+   "scenario": "S17",
+   "version": "버전1",
+   "rep": 2,
+   "session": "auto_1126_214016_S17_A"
+  },
+  {
+   "scenario": "S17",
+   "version": "버전2",
+   "rep": 2,
+   "session": "auto_1126_214022_S17"
+  },
+  {
+   "scenario": "S19",
+   "version": "버전2",
+   "rep": 2,
+   "session": "auto_1126_214015_S19"
+  },
+  {
+   "scenario": "S13",
+   "version": "버전1",
+   "rep": 2,
+   "session": "auto_1126_214019_S13_A"
+  },
+  {
+   "scenario": "S19",
+   "version": "버전1",
+   "rep": 3,
+   "session": "auto_1126_214031_S19_A"
+  },
+  {
+   "scenario": "S13",
+   "version": "버전2",
+   "rep": 3,
+   "session": "auto_1126_214034_S13"
+  },
+  {
+   "scenario": "S15",
+   "version": "버전2",
+   "rep": 2,
+   "session": "auto_1126_214057_S15"
+  },
+  {
+   "scenario": "S15",
+   "version": "버전1",
+   "rep": 2,
+   "session": "auto_1126_214055_S15_A"
+  },
+  {
+   "scenario": "S19",
+   "version": "버전2",
+   "rep": 3,
+   "session": "auto_1126_214054_S19"
+  },
+  {
+   "scenario": "S15",
+   "version": "버전1",
+   "rep": 3,
+   "session": "auto_1126_214115_S15_A"
+  },
+  {
+   "scenario": "S15",
+   "version": "버전2",
+   "rep": 3,
+   "session": "auto_1126_214114_S15"
+  },
+  {
+   "scenario": "S13",
+   "version": "버전3",
+   "rep": 1,
+   "session": "auto_1126_215010_S13",
+   "prompt": "prompts_live/shop_v2.md",
+   "prompt_sha": "6c33ce8589"
+  },
+  {
+   "scenario": "S17",
+   "version": "버전3",
+   "rep": 1,
+   "session": "auto_1126_215010_S17",
+   "prompt": "prompts_live/shop_v2.md",
+   "prompt_sha": "6c33ce8589"
+  },
+  {
+   "scenario": "S19",
+   "version": "버전3",
+   "rep": 1,
+   "session": "auto_1126_215010_S19",
+   "prompt": "prompts_live/shop_v2.md",
+   "prompt_sha": "6c33ce8589"
+  },
+  {
+   "scenario": "S15",
+   "version": "버전3",
+   "rep": 1,
+   "session": "auto_1126_215010_S15",
+   "prompt": "prompts_live/shop_v2.md",
+   "prompt_sha": "6c33ce8589"
+  },
+  {
+   "scenario": "S13",
+   "version": "버전3",
+   "rep": 2,
+   "session": "auto_1126_215030_S13",
+   "prompt": "prompts_live/shop_v2.md",
+   "prompt_sha": "6c33ce8589"
+  },
+  {
+   "scenario": "S17",
+   "version": "버전3",
+   "rep": 2,
+   "session": "auto_1126_215038_S17",
+   "prompt": "prompts_live/shop_v2.md",
+   "prompt_sha": "6c33ce8589"
+  },
+  {
+   "scenario": "S19",
+   "version": "버전3",
+   "rep": 2,
+   "session": "auto_1126_215040_S19",
+   "prompt": "prompts_live/shop_v2.md",
+   "prompt_sha": "6c33ce8589"
+  },
+  {
+   "scenario": "S15",
+   "version": "버전3",
+   "rep": 2,
+   "session": "auto_1126_215043_S15",
+   "prompt": "prompts_live/shop_v2.md",
+   "prompt_sha": "6c33ce8589"
+  },
+  {
+   "scenario": "S13",
+   "version": "버전3",
+   "rep": 3,
+   "session": "auto_1126_215058_S13",
+   "prompt": "prompts_live/shop_v2.md",
+   "prompt_sha": "6c33ce8589"
+  },
+  {
+   "scenario": "S17",
+   "version": "버전3",
+   "rep": 3,
+   "session": "auto_1126_215103_S17",
+   "prompt": "prompts_live/shop_v2.md",
+   "prompt_sha": "6c33ce8589"
+  },
+  {
+   "scenario": "S19",
+   "version": "버전3",
+   "rep": 3,
+   "session": "auto_1126_215106_S19",
+   "prompt": "prompts_live/shop_v2.md",
+   "prompt_sha": "6c33ce8589"
+  },
+  {
+   "scenario": "S15",
+   "version": "버전3",
+   "rep": 3,
+   "session": "auto_1126_215112_S15",
+   "prompt": "prompts_live/shop_v2.md",
+   "prompt_sha": "6c33ce8589"
+  }
+ ]
+}

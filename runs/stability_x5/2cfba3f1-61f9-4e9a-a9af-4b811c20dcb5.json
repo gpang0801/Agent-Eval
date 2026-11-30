@@ -1,0 +1,872 @@
+{
+  "run_id": "2cfba3f1-61f9-4e9a-a9af-4b811c20dcb5",
+  "run_batch_id": "stability_x5",
+  "case_id": "B100-013",
+  "case_version": "v1",
+  "query": "출근할 때 헤비 컴포트 일자 데님 팬츠 입을까 해. 사이즈 뭐가 맞아. 오버핏으로 여유 있게 입고 싶어.",
+  "session_user_id": "V5_U202",
+  "repeat_idx": null,
+  "started_at": "2026-11-24T05:19:45+00:00",
+  "service_config": {
+    "model": "claude-haiku-4-5",
+    "temperature": 0.7,
+    "prompt_version": "v4",
+    "max_steps": 8,
+    "max_tokens": 2048,
+    "provider": "anthropic",
+    "prompt_sha": "698510be",
+    "tool_schema_version": "8fc82a99",
+    "dataset_version": "13e4d169",
+    "git_commit": "7cf5744-dirty"
+  },
+  "steps": [
+    {
+      "idx": 0,
+      "tool": "get_user_profile",
+      "arguments": {
+        "user_id": "V5_U202"
+      },
+      "result": {
+        "user_id": "V5_U202",
+        "profile": {
+          "height_cm": 169,
+          "weight_kg": 71,
+          "body_type": "보통",
+          "age": 24
+        }
+      },
+      "error": null,
+      "result_count": null,
+      "latency_ms": 0
+    },
+    {
+      "idx": 1,
+      "tool": "get_user_interactions",
+      "arguments": {
+        "user_id": "V5_U202"
+      },
+      "result": {
+        "user_id": "V5_U202",
+        "interactions": [
+          {
+            "interaction_id": "V5_I1342",
+            "product_id": "V5_P0434",
+            "event_type": "purchase",
+            "selected_size": "L",
+            "rating": 5,
+            "fit_feedback": "정사이즈",
+            "fit_part": null,
+            "length_feedback": "적당해요",
+            "size_measure": {
+              "총장": 72.0,
+              "어깨너비": 46.5,
+              "가슴단면": 54.5,
+              "소매길이": 62.0
+            },
+            "review_text": "세일 때 샀는데 생각한 대로 맞고 기장은 엉덩이 살짝 덮는 정도예요. 정말 만족해요.",
+            "timestamp": "2025-07-03T10:32:00Z"
+          },
+          {
+            "interaction_id": "V5_I1343",
+            "product_id": "V5_X0296",
+            "event_type": "purchase",
+            "selected_size": "M",
+            "rating": 5,
+            "fit_feedback": "정사이즈",
+            "fit_part": null,
+            "length_feedback": "적당해요",
+            "size_measure": {
+              "총장": 97.5,
+              "허리단면": 40.5,
+              "엉덩이단면": 51.5,
+              "허벅지단면": 28.0,
+              "밑위": 26.0,
+              "밑단단면": 16.0
+            },
+            "review_text": "입어 보니 사이즈 실패 없이 맞아. 스판감이 있어서 편하고 색이 화면이랑 비슷하고 자주 입게 돼!",
+            "timestamp": "2024-01-13T16:48:00Z"
+          },
+          {
+            "interaction_id": "V5_I1344",
+            "product_id": "V5_X0335",
+            "event_type": "purchase",
+            "selected_size": "L",
+            "rating": 5,
+            "fit_feedback": "작아요",
+            "fit_part": "허리",
+            "length_feedback": "길어요",
+            "size_measure": {
+              "총장": 104.0,
+              "허리단면": 41.0,
+              "엉덩이단면": 53.0,
+              "허벅지단면": 32.5,
+              "밑위": 26.5,
+              "밑단단면": 20.5
+            },
+            "review_text": null,
+            "timestamp": "2024-12-28T22:48:00Z"
+          },
+          {
+            "interaction_id": "V5_I1345",
+            "product_id": "V5_P0416",
+            "event_type": "purchase",
+            "selected_size": "L",
+            "rating": 4,
+            "fit_feedback": "작아요",
+            "fit_part": "가슴",
+            "length_feedback": "적당해요",
+            "size_measure": {
+              "총장": 76.5,
+              "어깨너비": 54.5,
+              "가슴단면": 59.0,
+              "소매길이": 62.0
+            },
+            "review_text": "실착해 보니 가슴이 작긴 한데 못 입을 정도는 아니고 한 치수 크게 사면 좋겠고 대체로 만족이에요.",
+            "timestamp": "2025-10-02T14:48:00Z"
+          }
+        ],
+        "count": 4
+      },
+      "error": null,
+      "result_count": 4,
+      "latency_ms": 0
+    },
+    {
+      "idx": 2,
+      "tool": "search_products",
+      "arguments": {
+        "category": "bottom",
+        "subcategory": "jeans",
+        "limit": 20
+      },
+      "result": {
+        "products": [
+          {
+            "product_id": "V5_P0111",
+            "name": "원턱 와이드 데님 팬츠",
+            "brand": "모노스퀘어",
+            "category": "bottom",
+            "subcategory": "jeans",
+            "price": 73000,
+            "currency": "KRW",
+            "colors": [
+              "olive"
+            ],
+            "fit": "wide",
+            "rating": 4.0,
+            "sizes": [
+              "28",
+              "29",
+              "30",
+              "31",
+              "32",
+              "33",
+              "34",
+              "36"
+            ]
+          },
+          {
+            "product_id": "V5_P0112",
+            "name": "헤비 워싱 세미 슬림 데님 팬츠",
+            "brand": "클래식랩",
+            "category": "bottom",
+            "subcategory": "jeans",
+            "price": 147000,
+            "currency": "KRW",
+            "colors": [
+              "olive",
+              "black"
+            ],
+            "fit": "slim",
+            "rating": 4.4,
+            "sizes": [
+              "S",
+              "M",
+              "L",
+              "XL",
+              "XXL"
+            ]
+          },
+          {
+            "product_id": "V5_P0113",
+            "name": "베이직 데님 팬츠",
+            "brand": "클래식랩",
+            "category": "bottom",
+            "subcategory": "jeans",
+            "price": 148000,
+            "currency": "KRW",
+            "colors": [
+              "black"
+            ],
+            "fit": "regular",
+            "rating": 4.7,
+            "sizes": [
+              "28",
+              "29",
+              "30",
+              "31",
+              "32",
+              "33",
+              "34",
+              "36"
+            ]
+          },
+          {
+            "product_id": "V5_P0114",
+            "name": "워싱 스탠다드 데님 팬츠",
+            "brand": "웨이브폼",
+            "category": "bottom",
+            "subcategory": "jeans",
+            "price": 77000,
+            "currency": "KRW",
+            "colors": [
+              "beige",
+              "navy"
+            ],
+            "fit": "regular",
+            "rating": 4.4,
+            "sizes": [
+              "28",
+              "29",
+              "30",
+              "31",
+              "32",
+              "33",
+              "34",
+              "36"
+            ]
+          },
+          {
+            "product_id": "V5_P0115",
+            "name": "원턱 일자 데님 팬츠",
+            "brand": "베이스먼트",
+            "category": "bottom",
+            "subcategory": "jeans",
+            "price": 46000,
+            "currency": "KRW",
+            "colors": [
+              "ivory",
+              "gray"
+            ],
+            "fit": "straight",
+            "rating": 4.3,
+            "sizes": [
+              "S",
+              "M",
+              "L",
+              "XL",
+              "XXL"
+            ]
+          },
+          {
+            "product_id": "V5_P0116",
+            "name": "벨티드 스트레이트 데님 팬츠",
+            "brand": "클래식랩",
+            "category": "bottom",
+            "subcategory": "jeans",
+            "price": 147900,
+            "currency": "KRW",
+            "colors": [
+              "brown"
+            ],
+            "fit": "straight",
+            "rating": 4.6,
+            "sizes": [
+              "28",
+              "29",
+              "30",
+              "31",
+              "32",
+              "33",
+              "34",
+              "36"
+            ]
+          },
+          {
+            "product_id": "V5_P0117",
+            "name": "크롭 데일리 세미 슬림 데님 팬츠",
+            "brand": "데일리컷",
+            "category": "bottom",
+            "subcategory": "jeans",
+            "price": 50000,
+            "currency": "KRW",
+            "colors": [
+              "gray"
+            ],
+            "fit": "slim",
+            "rating": 4.5,
+            "sizes": [
+              "28",
+              "29",
+              "30",
+              "31",
+              "32",
+              "33",
+              "34",
+              "36"
+            ]
+          },
+          {
+            "product_id": "V5_P0118",
+            "name": "핀턱 일자 데님 팬츠",
+            "brand": "웨이브폼",
+            "category": "bottom",
+            "subcategory": "jeans",
+            "price": 87900,
+            "currency": "KRW",
+            "colors": [
+              "mocha",
+              "brown",
+              "light gray"
+            ],
+            "fit": "straight",
+            "rating": 4.6,
+            "sizes": [
+              "28",
+              "29",
+              "30",
+              "31",
+              "32",
+              "33",
+              "34",
+              "36"
+            ]
+          },
+          {
+            "product_id": "V5_P0119",
+            "name": "투턱 와이드 데님 팬츠",
+            "brand": "클래식랩",
+            "category": "bottom",
+            "subcategory": "jeans",
+            "price": 66000,
+            "currency": "KRW",
+            "colors": [
+              "olive",
+              "indigo"
+            ],
+            "fit": "wide",
+            "rating": 4.1,
+            "sizes": [
+              "28",
+              "29",
+              "30",
+              "31",
+              "32",
+              "33",
+              "34",
+              "36"
+            ]
+          },
+          {
+            "product_id": "V5_P0120",
+            "name": "벨티드 테이퍼드 데님 팬츠",
+            "brand": "필드웍스",
+            "category": "bottom",
+            "subcategory": "jeans",
+            "price": 113900,
+            "currency": "KRW",
+            "colors": [
+              "indigo",
+              "light gray"
+            ],
+            "fit": "slim",
+            "rating": 4.7,
+            "sizes": [
+              "28",
+              "29",
+              "30",
+              "31",
+              "32",
+              "33",
+              "34",
+              "36"
+            ]
+          },
+          {
+            "product_id": "V5_P0121",
+            "name": "체크 컴포트 일자 데님 팬츠",
+            "brand": "그레이노트",
+            "category": "bottom",
+            "subcategory": "jeans",
+            "price": 93000,
+            "currency": "KRW",
+            "colors": [
+              "cream",
+              "khaki"
+            ],
+            "fit": "straight",
+            "rating": 4.9,
+            "sizes": [
+              "S",
+              "M",
+              "L",
+              "XL",
+              "XXL"
+            ]
+          },
+          {
+            "product_id": "V5_P0122",
+            "name": "벨티드 베이직 데님 팬츠",
+            "brand": "베이스먼트",
+            "category": "bottom",
+            "subcategory": "jeans",
+            "price": 43000,
+            "currency": "KRW",
+            "colors": [
+              "indigo"
+            ],
+            "fit": "regular",
+            "rating": 4.4,
+            "sizes": [
+              "28",
+              "29",
+              "30",
+              "31",
+              "32",
+              "33",
+              "34",
+              "36"
+            ]
+          },
+          {
+            "product_id": "V5_P0123",
+            "name": "핀턱 세미 슬림 데님 팬츠",
+            "brand": "무드웍스",
+            "category": "bottom",
+            "subcategory": "jeans",
+            "price": 72900,
+            "currency": "KRW",
+            "colors": [
+              "brown",
+              "navy"
+            ],
+            "fit": "slim",
+            "rating": 5.0,
+            "sizes": [
+              "28",
+              "29",
+              "30",
+              "31",
+              "32",
+              "33",
+              "34",
+              "36"
+            ]
+          },
+          {
+            "product_id": "V5_P0124",
+            "name": "핀스트라이프 벨티드 투턱 와이드 데님 팬츠",
+            "brand": "어반레이어",
+            "category": "bottom",
+            "subcategory": "jeans",
+            "price": 98000,
+            "currency": "KRW",
+            "colors": [
+              "navy"
+            ],
+            "fit": "wide",
+            "rating": 4.2,
+            "sizes": [
+              "S",
+              "M",
+              "L",
+              "XL",
+              "XXL"
+            ]
+          },
+          {
+            "product_id": "V5_P0125",
+            "name": "릴렉스드 세미 슬림 데님 팬츠",
+            "brand": "필드웍스",
+            "category": "bottom",
+            "subcategory": "jeans",
+            "price": 50000,
+            "currency": "KRW",
+            "colors": [
+              "indigo"
+            ],
+            "fit": "slim",
+            "rating": 4.3,
+            "sizes": [
+              "S",
+              "M",
+              "L",
+              "XL",
+              "XXL"
+            ]
+          },
+          {
+            "product_id": "V5_P0126",
+            "name": "일자 데님 팬츠",
+            "brand": "모노스퀘어",
+            "category": "bottom",
+            "subcategory": "jeans",
+            "price": 66900,
+            "currency": "KRW",
+            "colors": [
+              "mocha",
+              "olive"
+            ],
+            "fit": "straight",
+            "rating": 4.5,
+            "sizes": [
+              "28",
+              "29",
+              "30",
+              "31",
+              "32",
+              "33",
+              "34",
+              "36"
+            ]
+          },
+          {
+            "product_id": "V5_P0127",
+            "name": "체크 스탠다드 데님 팬츠",
+            "brand": "노스베이",
+            "category": "bottom",
+            "subcategory": "jeans",
+            "price": 44000,
+            "currency": "KRW",
+            "colors": [
+              "olive",
+              "black",
+              "indigo"
+            ],
+            "fit": "regular",
+            "rating": 4.2,
+            "sizes": [
+              "S",
+              "M",
+              "L",
+              "XL",
+              "XXL"
+            ]
+          },
+          {
+            "product_id": "V5_P0128",
+            "name": "워싱 스탠다드 데님 팬츠",
+            "brand": "웨이브폼",
+            "category": "bottom",
+            "subcategory": "jeans",
+            "price": 66000,
+            "currency": "KRW",
+            "colors": [
+              "mocha",
+              "charcoal"
+            ],
+            "fit": "regular",
+            "rating": 4.8,
+            "sizes": [
+              "28",
+              "29",
+              "30",
+              "31",
+              "32",
+              "33",
+              "34",
+              "36"
+            ]
+          },
+          {
+            "product_id": "V5_P0129",
+            "name": "투턱 세미 슬림 데님 팬츠",
+            "brand": "베이스먼트",
+            "category": "bottom",
+            "subcategory": "jeans",
+            "price": 37000,
+            "currency": "KRW",
+            "colors": [
+              "gray"
+            ],
+            "fit": "slim",
+            "rating": 4.8,
+            "sizes": [
+              "S",
+              "M",
+              "L",
+              "XL",
+              "XXL"
+            ]
+          },
+          {
+            "product_id": "V5_P0130",
+            "name": "체크 세미 일자 데님 팬츠",
+            "brand": "모노스퀘어",
+            "category": "bottom",
+            "subcategory": "jeans",
+            "price": 71000,
+            "currency": "KRW",
+            "colors": [
+              "cream",
+              "ivory",
+              "light blue"
+            ],
+            "fit": "straight",
+            "rating": 4.0,
+            "sizes": [
+              "28",
+              "29",
+              "30",
+              "31",
+              "32",
+              "33",
+              "34",
+              "36"
+            ]
+          }
+        ],
+        "count": 20
+      },
+      "error": null,
+      "result_count": 20,
+      "latency_ms": 0
+    },
+    {
+      "idx": 3,
+      "tool": "get_product_detail",
+      "arguments": {
+        "product_id": "V5_P0121"
+      },
+      "result": {
+        "product_id": "V5_P0121",
+        "name": "체크 컴포트 일자 데님 팬츠",
+        "brand": "그레이노트",
+        "category": "bottom",
+        "subcategory": "jeans",
+        "price": 93000,
+        "currency": "KRW",
+        "colors": [
+          "cream",
+          "khaki"
+        ],
+        "fit": "straight",
+        "description": "컴포트 일자 데님 팬츠. 스트레이트 핏. 소재: 면 92% 폴리 6% 스판 2%. 신축성 있는 원단.",
+        "rating": 4.9,
+        "review_count": 7,
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ],
+        "material": "면 92% 폴리 6% 스판 2%",
+        "material_info": {
+          "두께감": "보통",
+          "비침": "없음",
+          "신축성": "있음",
+          "안감": "없음"
+        },
+        "pattern": "체크",
+        "details": {
+          "워싱": "미드 워싱",
+          "밑단": "일반"
+        },
+        "season": "봄·가을",
+        "size_chart": {
+          "S": {
+            "총장": 96.5,
+            "허리단면": 39.5,
+            "엉덩이단면": 51.0,
+            "허벅지단면": 32.0,
+            "밑위": 25.5,
+            "밑단단면": 19.5
+          },
+          "M": {
+            "총장": 98.0,
+            "허리단면": 41.0,
+            "엉덩이단면": 52.5,
+            "허벅지단면": 33.0,
+            "밑위": 26.0,
+            "밑단단면": 20.0
+          },
+          "L": {
+            "총장": 99.5,
+            "허리단면": 42.5,
+            "엉덩이단면": 54.0,
+            "허벅지단면": 34.0,
+            "밑위": 26.5,
+            "밑단단면": 20.5
+          },
+          "XL": {
+            "총장": 101.0,
+            "허리단면": 44.0,
+            "엉덩이단면": 55.5,
+            "허벅지단면": 35.0,
+            "밑위": 27.0,
+            "밑단단면": 21.0
+          },
+          "XXL": {
+            "총장": 102.5,
+            "허리단면": 45.5,
+            "엉덩이단면": 57.0,
+            "허벅지단면": 36.0,
+            "밑위": 27.5,
+            "밑단단면": 21.5
+          }
+        },
+        "size_chart_note": "측정 방법에 따라 1~2cm 정도 오차가 있을 수 있어요.",
+        "status": "on_sale",
+        "review_size_survey": {
+          "작아요": 2,
+          "정사이즈": 5
+        }
+      },
+      "error": null,
+      "result_count": null,
+      "latency_ms": 2
+    },
+    {
+      "idx": 4,
+      "tool": "get_product_reviews",
+      "arguments": {
+        "product_id": "V5_P0121",
+        "limit": 15
+      },
+      "result": {
+        "product_id": "V5_P0121",
+        "reviews": [
+          {
+            "review_id": "V5_R1520",
+            "rating": 5,
+            "size_survey": "작아요",
+            "length_survey": "적당해요",
+            "text": "받아 보니 허리가 작긴 한데 못 입을 정도는 아니고 기장감은 괜찮은 편이에요. 신축성이 좋고 포장도 깔끔하고 잘 산 것 같아요ㅋㅋ",
+            "created_at": "2025-10-05T08:05:00Z",
+            "reviewer": {
+              "height_cm": 175,
+              "weight_kg": 82,
+              "selected_size": "XXL"
+            }
+          },
+          {
+            "review_id": "V5_R3304",
+            "rating": 5,
+            "size_survey": "정사이즈",
+            "length_survey": "적당해요",
+            "text": "막상 입어 보니 적당하게 잘 맞고 데일리 코디에 잘 어울리고 마음에 들어요ㅎㅎ",
+            "created_at": "2025-03-08T20:48:00Z",
+            "reviewer": {
+              "height_cm": 171,
+              "weight_kg": 69,
+              "selected_size": "L"
+            }
+          },
+          {
+            "review_id": "V5_R4917",
+            "rating": 4,
+            "size_survey": "작아요",
+            "length_survey": "적당해요",
+            "text": "며칠 입어 보니 허리가 타이트해요. 한 치수 크게 사면 좋겠고 전반적으로 괜찮네요ㅎㅎ",
+            "created_at": "2025-03-21T23:32:00Z",
+            "reviewer": {
+              "height_cm": null,
+              "weight_kg": null,
+              "selected_size": "M"
+            }
+          },
+          {
+            "review_id": "V5_R4918",
+            "rating": 5,
+            "size_survey": "정사이즈",
+            "length_survey": "길어요",
+            "text": "XXL 골랐는데 정사이즈로 맞고 바지 기장이 길어요. 스판감이 있어서 편해요. 한동안 이것만 입을 것 같아요. 자주 입게 돼요.",
+            "created_at": "2025-06-10T11:17:00Z",
+            "reviewer": {
+              "height_cm": 171,
+              "weight_kg": 81,
+              "selected_size": "XXL"
+            }
+          },
+          {
+            "review_id": "V5_R4919",
+            "rating": 5,
+            "size_survey": "정사이즈",
+            "length_survey": "적당해요",
+            "text": "평소 사이즈 그대로 집어 입으니 맞고 색감이 예쁘고 잘 산 것 같아ㅎㅎ",
+            "created_at": "2025-06-03T08:05:00Z",
+            "reviewer": {
+              "height_cm": 172,
+              "weight_kg": 66,
+              "selected_size": "M"
+            }
+          },
+          {
+            "review_id": "V5_R4920",
+            "rating": 5,
+            "size_survey": "정사이즈",
+            "length_survey": "적당해요",
+            "text": "사이즈는 정사이즈로 나오고 색깔이 마음에 들고 기대 이상이에요ㅎㅎ",
+            "created_at": "2025-02-09T10:05:00Z",
+            "reviewer": {
+              "height_cm": 167,
+              "weight_kg": 67,
+              "selected_size": "M"
+            }
+          },
+          {
+            "review_id": "V5_R4921",
+            "rating": 5,
+            "size_survey": "정사이즈",
+            "length_survey": "적당해요",
+            "text": "사이즈 실패 없이 맞고 신축성이 좋고 강추네요ㅋㅋ",
+            "created_at": "2025-05-26T16:48:00Z",
+            "reviewer": {
+              "height_cm": null,
+              "weight_kg": null,
+              "selected_size": "XL"
+            }
+          }
+        ],
+        "count": 7
+      },
+      "error": null,
+      "result_count": 7,
+      "latency_ms": 0
+    },
+    {
+      "idx": 5,
+      "tool": "final_answer",
+      "arguments": {
+        "message": "출근용 오버핏 데님을 찾으신다니 좋습니다! \n\n검색 결과 \"헤비 컴포트 일자 데님 팬츠\"는 없어 가장 가까운 **그레이노트의 '체크 컴포트 일자 데님 팬츠'**를 추천합니다. 신축성 있는 컴포트 원단(면 92% 스판 2%)으로 편한 착용감을 제공합니다.\n\n**사이즈: XL**\n\n**근거:**\n- 과거 L 사이즈 구매 시 허리가 작다고 평가하신 경험이 있습니다. 이 상품의 L은 허리단면 42.5cm이므로, 한 사이즈 크게 XL(허리단면 44.0cm)을 선택했습니다.\n- 오버핏으로 여유 있게 입고 싶으신 취향을 반영했습니다.\n- 리뷰 7개 중 5개가 정사이즈라고 평가했으며, 스판감이 좋아 활동성도 우수합니다.",
+        "recommendations": [
+          {
+            "product_id": "V5_P0121",
+            "size": "XL"
+          }
+        ]
+      },
+      "result": {
+        "ok": true,
+        "message": "출근용 오버핏 데님을 찾으신다니 좋습니다! \n\n검색 결과 \"헤비 컴포트 일자 데님 팬츠\"는 없어 가장 가까운 **그레이노트의 '체크 컴포트 일자 데님 팬츠'**를 추천합니다. 신축성 있는 컴포트 원단(면 92% 스판 2%)으로 편한 착용감을 제공합니다.\n\n**사이즈: XL**\n\n**근거:**\n- 과거 L 사이즈 구매 시 허리가 작다고 평가하신 경험이 있습니다. 이 상품의 L은 허리단면 42.5cm이므로, 한 사이즈 크게 XL(허리단면 44.0cm)을 선택했습니다.\n- 오버핏으로 여유 있게 입고 싶으신 취향을 반영했습니다.\n- 리뷰 7개 중 5개가 정사이즈라고 평가했으며, 스판감이 좋아 활동성도 우수합니다.",
+        "recommendations": [
+          {
+            "product_id": "V5_P0121",
+            "size": "XL"
+          }
+        ]
+      },
+      "error": null,
+      "result_count": null,
+      "latency_ms": 0
+    }
+  ],
+  "final": {
+    "message": "출근용 오버핏 데님을 찾으신다니 좋습니다! \n\n검색 결과 \"헤비 컴포트 일자 데님 팬츠\"는 없어 가장 가까운 **그레이노트의 '체크 컴포트 일자 데님 팬츠'**를 추천합니다. 신축성 있는 컴포트 원단(면 92% 스판 2%)으로 편한 착용감을 제공합니다.\n\n**사이즈: XL**\n\n**근거:**\n- 과거 L 사이즈 구매 시 허리가 작다고 평가하신 경험이 있습니다. 이 상품의 L은 허리단면 42.5cm이므로, 한 사이즈 크게 XL(허리단면 44.0cm)을 선택했습니다.\n- 오버핏으로 여유 있게 입고 싶으신 취향을 반영했습니다.\n- 리뷰 7개 중 5개가 정사이즈라고 평가했으며, 스판감이 좋아 활동성도 우수합니다.",
+    "recommendations": [
+      {
+        "product_id": "V5_P0121",
+        "rank": 1,
+        "size": "XL"
+      }
+    ]
+  },
+  "termination": "final_answer",
+  "error": null,
+  "usage": {
+    "input_tokens": 24349,
+    "output_tokens": 1495
+  },
+  "duration_ms": 15211
+}

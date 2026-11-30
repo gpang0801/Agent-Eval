@@ -1,0 +1,1 @@
+{"case_id": "EXTRA-01", "case_version": "v5", "user_id": "V5_U088", "query": "검은색 겨울옷 추천해줘.", "context_sources": ["user_profile", "interaction_history"], "tags": {"conflict_type": "EXTRA", "conflict_name": "추가 입력(설계 밖)", "subcategory": "mixed", "category": "mixed", "design": "ad-hoc vague input: color + season only"}}

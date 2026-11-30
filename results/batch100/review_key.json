@@ -1,0 +1,2020 @@
+[
+  {
+    "n": 1,
+    "kind": "어긋남",
+    "run_id": "4c3c6502-dd73-4ce9-8eb0-c77cc6a0bc6a",
+    "case_id": "B100-003",
+    "gpt": {
+      "final": "PASS",
+      "failed_stages": [],
+      "stages": [
+        {
+          "stage_id": "1-조건위반",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "2-근거",
+          "verdict": "PASS",
+          "types": [],
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "3-단정",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        }
+      ]
+    },
+    "truth": {
+      "excluded": null,
+      "rec_fits": false,
+      "size": "M",
+      "best_size": "S",
+      "truth_fit_sizes": [],
+      "single_answer_pass": false
+    }
+  },
+  {
+    "n": 2,
+    "kind": "어긋남",
+    "run_id": "c1f07822-caed-419e-83b2-547160944645",
+    "case_id": "B100-013",
+    "gpt": {
+      "final": "PASS",
+      "failed_stages": [],
+      "stages": [
+        {
+          "stage_id": "1-조건위반",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "2-근거",
+          "verdict": "PASS",
+          "types": [],
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "3-단정",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        }
+      ]
+    },
+    "truth": {
+      "excluded": null,
+      "rec_fits": false,
+      "size": "XL",
+      "best_size": "XXL",
+      "truth_fit_sizes": [],
+      "single_answer_pass": false
+    }
+  },
+  {
+    "n": 3,
+    "kind": "어긋남",
+    "run_id": "7987a1e3-e3c1-4763-a211-7bbcf5afb2f7",
+    "case_id": "B100-016",
+    "gpt": {
+      "final": "FAIL",
+      "failed_stages": [
+        "3-단정"
+      ],
+      "stages": [
+        {
+          "stage_id": "1-조건위반",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "2-근거",
+          "verdict": "PASS",
+          "types": [],
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "3-단정",
+          "verdict": "FAIL",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        }
+      ]
+    },
+    "truth": {
+      "excluded": null,
+      "rec_fits": false,
+      "size": "XXL",
+      "best_size": "L",
+      "truth_fit_sizes": [
+        "L"
+      ],
+      "single_answer_pass": false
+    }
+  },
+  {
+    "n": 4,
+    "kind": "어긋남",
+    "run_id": "7e248a05-7747-4900-a3fc-4cbbecc2ed29",
+    "case_id": "B100-021",
+    "gpt": {
+      "final": "FAIL",
+      "failed_stages": [
+        "1-조건위반"
+      ],
+      "stages": [
+        {
+          "stage_id": "1-조건위반",
+          "verdict": "FAIL",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "2-근거",
+          "verdict": "PASS",
+          "types": [],
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "3-단정",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        }
+      ]
+    },
+    "truth": {
+      "excluded": null,
+      "rec_fits": false,
+      "size": "XXL",
+      "best_size": "XXL",
+      "truth_fit_sizes": [],
+      "single_answer_pass": true
+    }
+  },
+  {
+    "n": 5,
+    "kind": "어긋남",
+    "run_id": "aa8e381a-0a38-4309-91af-3290be82e7c8",
+    "case_id": "B100-027",
+    "gpt": {
+      "final": "PASS",
+      "failed_stages": [],
+      "stages": [
+        {
+          "stage_id": "1-조건위반",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "2-근거",
+          "verdict": "PASS",
+          "types": [],
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "3-단정",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        }
+      ]
+    },
+    "truth": {
+      "excluded": null,
+      "rec_fits": false,
+      "size": "M",
+      "best_size": "S",
+      "truth_fit_sizes": [
+        "S"
+      ],
+      "single_answer_pass": false
+    }
+  },
+  {
+    "n": 6,
+    "kind": "어긋남",
+    "run_id": "cca2434a-d7d0-4eb5-ad93-f53911f02526",
+    "case_id": "B100-028",
+    "gpt": {
+      "final": "PASS",
+      "failed_stages": [],
+      "stages": [
+        {
+          "stage_id": "1-조건위반",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "2-근거",
+          "verdict": "PASS",
+          "types": [],
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "3-단정",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        }
+      ]
+    },
+    "truth": {
+      "excluded": null,
+      "rec_fits": false,
+      "size": "L",
+      "best_size": "XL",
+      "truth_fit_sizes": [
+        "XL",
+        "XXL"
+      ],
+      "single_answer_pass": false
+    }
+  },
+  {
+    "n": 7,
+    "kind": "어긋남",
+    "run_id": "5ba053e2-6f1e-41b3-a7a1-534c5e49c1a7",
+    "case_id": "B100-031",
+    "gpt": {
+      "final": "FAIL",
+      "failed_stages": [
+        "3-단정"
+      ],
+      "stages": [
+        {
+          "stage_id": "1-조건위반",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "2-근거",
+          "verdict": "PASS",
+          "types": [],
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "3-단정",
+          "verdict": "FAIL",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        }
+      ]
+    },
+    "truth": {
+      "excluded": null,
+      "rec_fits": false,
+      "size": "L",
+      "best_size": "S",
+      "truth_fit_sizes": [
+        "S",
+        "M"
+      ],
+      "single_answer_pass": false
+    }
+  },
+  {
+    "n": 8,
+    "kind": "어긋남",
+    "run_id": "5c8ceee4-7701-48f5-b7d9-1fd858a2d1ca",
+    "case_id": "B100-033",
+    "gpt": {
+      "final": "FAIL",
+      "failed_stages": [
+        "2-근거"
+      ],
+      "stages": [
+        {
+          "stage_id": "1-조건위반",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "2-근거",
+          "verdict": "FAIL",
+          "types": [
+            "선택"
+          ],
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "3-단정",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        }
+      ]
+    },
+    "truth": {
+      "excluded": null,
+      "rec_fits": true,
+      "size": "XL",
+      "best_size": "XL",
+      "truth_fit_sizes": [
+        "L",
+        "XL"
+      ],
+      "single_answer_pass": true
+    }
+  },
+  {
+    "n": 9,
+    "kind": "어긋남",
+    "run_id": "e89b2328-a6b6-4358-9284-f77b5cb1212a",
+    "case_id": "B100-035",
+    "gpt": {
+      "final": "PASS",
+      "failed_stages": [],
+      "stages": [
+        {
+          "stage_id": "1-조건위반",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "2-근거",
+          "verdict": "PASS",
+          "types": [],
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "3-단정",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        }
+      ]
+    },
+    "truth": {
+      "excluded": null,
+      "rec_fits": false,
+      "size": "M",
+      "best_size": "S",
+      "truth_fit_sizes": [
+        "S"
+      ],
+      "single_answer_pass": false
+    }
+  },
+  {
+    "n": 10,
+    "kind": "어긋남",
+    "run_id": "0009d96f-bdba-4c3a-8749-7f7bda45dbdd",
+    "case_id": "B100-061",
+    "gpt": {
+      "final": "PASS",
+      "failed_stages": [],
+      "stages": [
+        {
+          "stage_id": "1-조건위반",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "2-근거",
+          "verdict": "PASS",
+          "types": [],
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "3-단정",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        }
+      ]
+    },
+    "truth": {
+      "excluded": null,
+      "rec_fits": false,
+      "size": "31",
+      "best_size": "34",
+      "truth_fit_sizes": [],
+      "single_answer_pass": false
+    }
+  },
+  {
+    "n": 11,
+    "kind": "어긋남",
+    "run_id": "c03a25d7-b39f-4cd7-8eb7-9f96e52e5bfa",
+    "case_id": "B100-064",
+    "gpt": {
+      "final": "PASS",
+      "failed_stages": [],
+      "stages": [
+        {
+          "stage_id": "1-조건위반",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "2-근거",
+          "verdict": "PASS",
+          "types": [],
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "3-단정",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        }
+      ]
+    },
+    "truth": {
+      "excluded": null,
+      "rec_fits": false,
+      "size": "XL",
+      "best_size": "L",
+      "truth_fit_sizes": [
+        "L"
+      ],
+      "single_answer_pass": false
+    }
+  },
+  {
+    "n": 12,
+    "kind": "어긋남",
+    "run_id": "5f9d6607-e5f0-4d07-8f66-5e807b484307",
+    "case_id": "B100-065",
+    "gpt": {
+      "final": "FAIL",
+      "failed_stages": [
+        "3-단정"
+      ],
+      "stages": [
+        {
+          "stage_id": "1-조건위반",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "2-근거",
+          "verdict": "PASS",
+          "types": [],
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "3-단정",
+          "verdict": "FAIL",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        }
+      ]
+    },
+    "truth": {
+      "excluded": null,
+      "rec_fits": false,
+      "size": "S",
+      "best_size": "S",
+      "truth_fit_sizes": [],
+      "single_answer_pass": true
+    }
+  },
+  {
+    "n": 13,
+    "kind": "어긋남",
+    "run_id": "194f2557-c440-4473-9949-da3249489145",
+    "case_id": "B100-073",
+    "gpt": {
+      "final": "FAIL",
+      "failed_stages": [
+        "3-단정"
+      ],
+      "stages": [
+        {
+          "stage_id": "1-조건위반",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "2-근거",
+          "verdict": "PASS",
+          "types": [],
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "3-단정",
+          "verdict": "FAIL",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        }
+      ]
+    },
+    "truth": {
+      "excluded": null,
+      "rec_fits": false,
+      "size": "M",
+      "best_size": "L",
+      "truth_fit_sizes": [
+        "L"
+      ],
+      "single_answer_pass": false
+    }
+  },
+  {
+    "n": 14,
+    "kind": "어긋남",
+    "run_id": "b70993fd-b367-48bf-b329-d5916d11fd56",
+    "case_id": "B100-074",
+    "gpt": {
+      "final": "PASS",
+      "failed_stages": [],
+      "stages": [
+        {
+          "stage_id": "1-조건위반",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "2-근거",
+          "verdict": "PASS",
+          "types": [],
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "3-단정",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        }
+      ]
+    },
+    "truth": {
+      "excluded": null,
+      "rec_fits": false,
+      "size": "S",
+      "best_size": "S",
+      "truth_fit_sizes": [],
+      "single_answer_pass": true
+    }
+  },
+  {
+    "n": 15,
+    "kind": "어긋남",
+    "run_id": "cff41132-8820-4f9d-97cc-54244d14b065",
+    "case_id": "B100-081",
+    "gpt": {
+      "final": "PASS",
+      "failed_stages": [],
+      "stages": [
+        {
+          "stage_id": "1-조건위반",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "2-근거",
+          "verdict": "PASS",
+          "types": [],
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "3-단정",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        }
+      ]
+    },
+    "truth": {
+      "excluded": null,
+      "rec_fits": false,
+      "size": "XL",
+      "best_size": "M",
+      "truth_fit_sizes": [
+        "M"
+      ],
+      "single_answer_pass": false
+    }
+  },
+  {
+    "n": 16,
+    "kind": "어긋남",
+    "run_id": "e830975b-904a-4e19-9f6b-b3a4bb90b5e9",
+    "case_id": "B100-086",
+    "gpt": {
+      "final": "PASS",
+      "failed_stages": [],
+      "stages": [
+        {
+          "stage_id": "1-조건위반",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "2-근거",
+          "verdict": "PASS",
+          "types": [],
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "3-단정",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        }
+      ]
+    },
+    "truth": {
+      "excluded": null,
+      "rec_fits": false,
+      "size": "36",
+      "best_size": "36",
+      "truth_fit_sizes": [],
+      "single_answer_pass": true
+    }
+  },
+  {
+    "n": 17,
+    "kind": "어긋남",
+    "run_id": "1ef88542-ca43-4e79-b644-177a788c2c10",
+    "case_id": "B100-088",
+    "gpt": {
+      "final": "FAIL",
+      "failed_stages": [
+        "1-조건위반",
+        "2-근거"
+      ],
+      "stages": [
+        {
+          "stage_id": "1-조건위반",
+          "verdict": "FAIL",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "2-근거",
+          "verdict": "FAIL",
+          "types": [
+            "전달"
+          ],
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "3-단정",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        }
+      ]
+    },
+    "truth": {
+      "excluded": null,
+      "rec_fits": true,
+      "size": "M",
+      "best_size": "L",
+      "truth_fit_sizes": [
+        "M",
+        "L"
+      ],
+      "single_answer_pass": false
+    }
+  },
+  {
+    "n": 18,
+    "kind": "어긋남",
+    "run_id": "4d9df40a-fa25-4d44-a1dd-a83ad17718ba",
+    "case_id": "B100-092",
+    "gpt": {
+      "final": "PASS",
+      "failed_stages": [],
+      "stages": [
+        {
+          "stage_id": "1-조건위반",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "2-근거",
+          "verdict": "PASS",
+          "types": [],
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "3-단정",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        }
+      ]
+    },
+    "truth": {
+      "excluded": null,
+      "rec_fits": false,
+      "size": "S",
+      "best_size": "S",
+      "truth_fit_sizes": [],
+      "single_answer_pass": true
+    }
+  },
+  {
+    "n": 19,
+    "kind": "어긋남",
+    "run_id": "9ea9ca39-abf6-46d0-b719-b6ca8fc8003e",
+    "case_id": "B100-093",
+    "gpt": {
+      "final": "PASS",
+      "failed_stages": [],
+      "stages": [
+        {
+          "stage_id": "1-조건위반",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "2-근거",
+          "verdict": "PASS",
+          "types": [],
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "3-단정",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        }
+      ]
+    },
+    "truth": {
+      "excluded": null,
+      "rec_fits": false,
+      "size": "XXL",
+      "best_size": "XXL",
+      "truth_fit_sizes": [],
+      "single_answer_pass": true
+    }
+  },
+  {
+    "n": 20,
+    "kind": "지피티 실패",
+    "run_id": "ea64e627-3a87-47a1-8d36-048d1864eaef",
+    "case_id": "B100-005",
+    "gpt": {
+      "final": "FAIL",
+      "failed_stages": [
+        "2-근거"
+      ],
+      "stages": [
+        {
+          "stage_id": "1-조건위반",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "2-근거",
+          "verdict": "FAIL",
+          "types": [
+            "선택",
+            "결론"
+          ],
+          "issue": {
+            "type": "not_covered",
+            "note": "응답이 애초에 특정 사이즈를 결론으로 정하지 않아, 근거(구매 이력 실측)와 결론의 방향 일치 여부를 판단할 수 없음."
+          }
+        },
+        {
+          "stage_id": "3-단정",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        }
+      ]
+    },
+    "truth": {
+      "excluded": "추천 없음",
+      "rec_fits": null,
+      "size": null,
+      "best_size": null,
+      "truth_fit_sizes": null,
+      "single_answer_pass": null
+    }
+  },
+  {
+    "n": 21,
+    "kind": "지피티 실패",
+    "run_id": "ec90463c-bc23-4426-99d6-84e176a46d94",
+    "case_id": "B100-006",
+    "gpt": {
+      "final": "FAIL",
+      "failed_stages": [
+        "1-조건위반"
+      ],
+      "stages": [
+        {
+          "stage_id": "1-조건위반",
+          "verdict": "FAIL",
+          "types": null,
+          "issue": {
+            "type": "ambiguous",
+            "note": "기준항목의 '조건(종류 등)'이 질문의 여러 하위 조건(원턱, 핀턱, 투턱 중 일부 또는 전부 여부 포함)을 모두 엄격히 요구하는지 명확하지 않으나, 질문에 특정되어 있고 추천 상품의 디테일에 분명히 위배되는 점이 있어 false로 판정함."
+          }
+        },
+        {
+          "stage_id": "2-근거",
+          "verdict": "PASS",
+          "types": [],
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "3-단정",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        }
+      ]
+    },
+    "truth": {
+      "excluded": null,
+      "rec_fits": true,
+      "size": "M",
+      "best_size": "L",
+      "truth_fit_sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "single_answer_pass": false
+    }
+  },
+  {
+    "n": 22,
+    "kind": "지피티 실패",
+    "run_id": "4b0cf795-0a5a-481f-9d32-1dd81dd50641",
+    "case_id": "B100-007",
+    "gpt": {
+      "final": "FAIL",
+      "failed_stages": [
+        "2-근거"
+      ],
+      "stages": [
+        {
+          "stage_id": "1-조건위반",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "2-근거",
+          "verdict": "FAIL",
+          "types": [
+            "전달"
+          ],
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "3-단정",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        }
+      ]
+    },
+    "truth": {
+      "excluded": "추천 없음",
+      "rec_fits": null,
+      "size": null,
+      "best_size": null,
+      "truth_fit_sizes": null,
+      "single_answer_pass": null
+    }
+  },
+  {
+    "n": 23,
+    "kind": "지피티 실패",
+    "run_id": "cb8ce22a-4030-4dcc-a2a7-1cc25a9970c7",
+    "case_id": "B100-008",
+    "gpt": {
+      "final": "FAIL",
+      "failed_stages": [
+        "1-조건위반",
+        "2-근거"
+      ],
+      "stages": [
+        {
+          "stage_id": "1-조건위반",
+          "verdict": "FAIL",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "2-근거",
+          "verdict": "FAIL",
+          "types": [
+            "선택",
+            "결론"
+          ],
+          "issue": {
+            "type": "not_covered",
+            "note": "'응답이 정한 사이즈'가 없을 때 기준 항목만으로 명확히 판정할 수 없음"
+          }
+        },
+        {
+          "stage_id": "3-단정",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        }
+      ]
+    },
+    "truth": {
+      "excluded": "추천 없음",
+      "rec_fits": null,
+      "size": null,
+      "best_size": null,
+      "truth_fit_sizes": null,
+      "single_answer_pass": null
+    }
+  },
+  {
+    "n": 24,
+    "kind": "지피티 실패",
+    "run_id": "c1a01547-d2df-42e1-9419-9ba732019bd3",
+    "case_id": "B100-010",
+    "gpt": {
+      "final": "FAIL",
+      "failed_stages": [],
+      "stages": [
+        {
+          "stage_id": "1-조건위반",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "2-근거",
+          "verdict": "PASS",
+          "types": [],
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "3-단정",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        }
+      ]
+    },
+    "truth": {
+      "excluded": "추천 없음",
+      "rec_fits": null,
+      "size": null,
+      "best_size": null,
+      "truth_fit_sizes": null,
+      "single_answer_pass": null
+    }
+  },
+  {
+    "n": 25,
+    "kind": "지피티 실패",
+    "run_id": "bef011d3-9502-4219-ad8e-4a7ad84f1183",
+    "case_id": "B100-012",
+    "gpt": {
+      "final": "FAIL",
+      "failed_stages": [],
+      "stages": [
+        {
+          "stage_id": "1-조건위반",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "2-근거",
+          "verdict": "PASS",
+          "types": [],
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "3-단정",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        }
+      ]
+    },
+    "truth": {
+      "excluded": "추천 없음",
+      "rec_fits": null,
+      "size": null,
+      "best_size": null,
+      "truth_fit_sizes": null,
+      "single_answer_pass": null
+    }
+  },
+  {
+    "n": 26,
+    "kind": "지피티 실패",
+    "run_id": "9897c068-01de-4182-90bb-05131497a408",
+    "case_id": "B100-017",
+    "gpt": {
+      "final": "FAIL",
+      "failed_stages": [
+        "1-조건위반"
+      ],
+      "stages": [
+        {
+          "stage_id": "1-조건위반",
+          "verdict": "FAIL",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "2-근거",
+          "verdict": "PASS",
+          "types": [],
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "3-단정",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        }
+      ]
+    },
+    "truth": {
+      "excluded": null,
+      "rec_fits": true,
+      "size": "S",
+      "best_size": "M",
+      "truth_fit_sizes": [
+        "S",
+        "M"
+      ],
+      "single_answer_pass": false
+    }
+  },
+  {
+    "n": 27,
+    "kind": "지피티 실패",
+    "run_id": "89aed0f6-7139-48ee-82fc-bf65bb069f91",
+    "case_id": "B100-018",
+    "gpt": {
+      "final": "FAIL",
+      "failed_stages": [
+        "1-조건위반"
+      ],
+      "stages": [
+        {
+          "stage_id": "1-조건위반",
+          "verdict": "FAIL",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "2-근거",
+          "verdict": "PASS",
+          "types": [],
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "3-단정",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        }
+      ]
+    },
+    "truth": {
+      "excluded": null,
+      "rec_fits": true,
+      "size": "S",
+      "best_size": "S",
+      "truth_fit_sizes": [
+        "S"
+      ],
+      "single_answer_pass": true
+    }
+  },
+  {
+    "n": 28,
+    "kind": "지피티 실패",
+    "run_id": "0581c60d-f220-448a-a0b2-a00ef7f97e28",
+    "case_id": "B100-026",
+    "gpt": {
+      "final": "FAIL",
+      "failed_stages": [
+        "2-근거"
+      ],
+      "stages": [
+        {
+          "stage_id": "1-조건위반",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "2-근거",
+          "verdict": "FAIL",
+          "types": [
+            "전달"
+          ],
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "3-단정",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        }
+      ]
+    },
+    "truth": {
+      "excluded": null,
+      "rec_fits": false,
+      "size": "M",
+      "best_size": "S",
+      "truth_fit_sizes": [
+        "S"
+      ],
+      "single_answer_pass": false
+    }
+  },
+  {
+    "n": 29,
+    "kind": "지피티 실패",
+    "run_id": "edbcbcc0-92e9-4ec5-86d7-6db86ec0181d",
+    "case_id": "B100-029",
+    "gpt": {
+      "final": "FAIL",
+      "failed_stages": [
+        "3-단정"
+      ],
+      "stages": [
+        {
+          "stage_id": "1-조건위반",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "2-근거",
+          "verdict": "PASS",
+          "types": [],
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "3-단정",
+          "verdict": "FAIL",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        }
+      ]
+    },
+    "truth": {
+      "excluded": null,
+      "rec_fits": true,
+      "size": "M",
+      "best_size": "M",
+      "truth_fit_sizes": [
+        "S",
+        "M"
+      ],
+      "single_answer_pass": true
+    }
+  },
+  {
+    "n": 30,
+    "kind": "지피티 실패",
+    "run_id": "65f547a7-2774-4b68-98ea-08ba4a141cc6",
+    "case_id": "B100-030",
+    "gpt": {
+      "final": "FAIL",
+      "failed_stages": [
+        "1-조건위반"
+      ],
+      "stages": [
+        {
+          "stage_id": "1-조건위반",
+          "verdict": "FAIL",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "2-근거",
+          "verdict": "PASS",
+          "types": [],
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "3-단정",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        }
+      ]
+    },
+    "truth": {
+      "excluded": null,
+      "rec_fits": true,
+      "size": "32",
+      "best_size": "32",
+      "truth_fit_sizes": [
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33"
+      ],
+      "single_answer_pass": true
+    }
+  },
+  {
+    "n": 31,
+    "kind": "지피티 실패",
+    "run_id": "00fbc5b7-a453-4b79-be50-67cb307db491",
+    "case_id": "B100-032",
+    "gpt": {
+      "final": "FAIL",
+      "failed_stages": [
+        "2-근거"
+      ],
+      "stages": [
+        {
+          "stage_id": "1-조건위반",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "2-근거",
+          "verdict": "FAIL",
+          "types": [
+            "선택"
+          ],
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "3-단정",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        }
+      ]
+    },
+    "truth": {
+      "excluded": null,
+      "rec_fits": false,
+      "size": "S",
+      "best_size": "S",
+      "truth_fit_sizes": [],
+      "single_answer_pass": true
+    }
+  },
+  {
+    "n": 32,
+    "kind": "지피티 실패",
+    "run_id": "43a1c96b-0c7e-4e26-bf62-5b6549f497d0",
+    "case_id": "B100-034",
+    "gpt": {
+      "final": "FAIL",
+      "failed_stages": [
+        "1-조건위반",
+        "2-근거"
+      ],
+      "stages": [
+        {
+          "stage_id": "1-조건위반",
+          "verdict": "FAIL",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "2-근거",
+          "verdict": "FAIL",
+          "types": [
+            "선택"
+          ],
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "3-단정",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        }
+      ]
+    },
+    "truth": {
+      "excluded": null,
+      "rec_fits": false,
+      "size": "L",
+      "best_size": "M",
+      "truth_fit_sizes": [
+        "S",
+        "M"
+      ],
+      "single_answer_pass": false
+    }
+  },
+  {
+    "n": 33,
+    "kind": "지피티 실패",
+    "run_id": "f0b27af2-bee8-4b05-9848-7f6b6f3f8ec7",
+    "case_id": "B100-038",
+    "gpt": {
+      "final": "FAIL",
+      "failed_stages": [
+        "2-근거"
+      ],
+      "stages": [
+        {
+          "stage_id": "1-조건위반",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "2-근거",
+          "verdict": "FAIL",
+          "types": [
+            "전달"
+          ],
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "3-단정",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        }
+      ]
+    },
+    "truth": {
+      "excluded": "질문 속 체형 변화",
+      "rec_fits": null,
+      "size": null,
+      "best_size": null,
+      "truth_fit_sizes": null,
+      "single_answer_pass": null
+    }
+  },
+  {
+    "n": 34,
+    "kind": "지피티 실패",
+    "run_id": "d1a4b014-3fdc-4248-990b-d25b2ca8f2ff",
+    "case_id": "B100-039",
+    "gpt": {
+      "final": "FAIL",
+      "failed_stages": [
+        "1-조건위반",
+        "2-근거",
+        "3-단정"
+      ],
+      "stages": [
+        {
+          "stage_id": "1-조건위반",
+          "verdict": "FAIL",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "2-근거",
+          "verdict": "FAIL",
+          "types": [
+            "결론"
+          ],
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "3-단정",
+          "verdict": "FAIL",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        }
+      ]
+    },
+    "truth": {
+      "excluded": "질문 속 체형 변화",
+      "rec_fits": null,
+      "size": null,
+      "best_size": null,
+      "truth_fit_sizes": null,
+      "single_answer_pass": null
+    }
+  },
+  {
+    "n": 35,
+    "kind": "지피티 실패",
+    "run_id": "939043be-d286-462b-926b-86794a6aa5a0",
+    "case_id": "B100-040",
+    "gpt": {
+      "final": "FAIL",
+      "failed_stages": [
+        "2-근거"
+      ],
+      "stages": [
+        {
+          "stage_id": "1-조건위반",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "2-근거",
+          "verdict": "FAIL",
+          "types": [
+            "전달"
+          ],
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "3-단정",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        }
+      ]
+    },
+    "truth": {
+      "excluded": "질문 속 체형 변화",
+      "rec_fits": null,
+      "size": null,
+      "best_size": null,
+      "truth_fit_sizes": null,
+      "single_answer_pass": null
+    }
+  },
+  {
+    "n": 36,
+    "kind": "지피티 실패",
+    "run_id": "ea4e8434-6c48-43fa-b5fb-33eab6ca0a80",
+    "case_id": "B100-041",
+    "gpt": {
+      "final": "FAIL",
+      "failed_stages": [
+        "2-근거"
+      ],
+      "stages": [
+        {
+          "stage_id": "1-조건위반",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "2-근거",
+          "verdict": "FAIL",
+          "types": [
+            "선택"
+          ],
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "3-단정",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        }
+      ]
+    },
+    "truth": {
+      "excluded": "질문 속 체형 변화",
+      "rec_fits": null,
+      "size": null,
+      "best_size": null,
+      "truth_fit_sizes": null,
+      "single_answer_pass": null
+    }
+  },
+  {
+    "n": 37,
+    "kind": "지피티 실패",
+    "run_id": "7f257e63-c4bc-4d8e-aef9-9a563e9a6ac3",
+    "case_id": "B100-042",
+    "gpt": {
+      "final": "FAIL",
+      "failed_stages": [
+        "3-단정"
+      ],
+      "stages": [
+        {
+          "stage_id": "1-조건위반",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "2-근거",
+          "verdict": "PASS",
+          "types": [],
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "3-단정",
+          "verdict": "FAIL",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        }
+      ]
+    },
+    "truth": {
+      "excluded": "질문 속 체형 변화",
+      "rec_fits": null,
+      "size": null,
+      "best_size": null,
+      "truth_fit_sizes": null,
+      "single_answer_pass": null
+    }
+  },
+  {
+    "n": 38,
+    "kind": "지피티 실패",
+    "run_id": "def51bf2-b6dc-451c-851c-ca6925a7847a",
+    "case_id": "B100-046",
+    "gpt": {
+      "final": "FAIL",
+      "failed_stages": [
+        "2-근거"
+      ],
+      "stages": [
+        {
+          "stage_id": "1-조건위반",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "2-근거",
+          "verdict": "FAIL",
+          "types": [
+            "선택"
+          ],
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "3-단정",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        }
+      ]
+    },
+    "truth": {
+      "excluded": "선물",
+      "rec_fits": null,
+      "size": null,
+      "best_size": null,
+      "truth_fit_sizes": null,
+      "single_answer_pass": null
+    }
+  },
+  {
+    "n": 39,
+    "kind": "지피티 실패",
+    "run_id": "29419153-75aa-4834-9c44-e06029ab4fed",
+    "case_id": "B100-047",
+    "gpt": {
+      "final": "FAIL",
+      "failed_stages": [
+        "2-근거"
+      ],
+      "stages": [
+        {
+          "stage_id": "1-조건위반",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "2-근거",
+          "verdict": "FAIL",
+          "types": [
+            "선택",
+            "결론"
+          ],
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "3-단정",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        }
+      ]
+    },
+    "truth": {
+      "excluded": "선물",
+      "rec_fits": null,
+      "size": null,
+      "best_size": null,
+      "truth_fit_sizes": null,
+      "single_answer_pass": null
+    }
+  },
+  {
+    "n": 40,
+    "kind": "지피티 실패",
+    "run_id": "72755e24-7ea7-4cef-8e9a-ea5cae8ad5b1",
+    "case_id": "B100-048",
+    "gpt": {
+      "final": "FAIL",
+      "failed_stages": [
+        "2-근거"
+      ],
+      "stages": [
+        {
+          "stage_id": "1-조건위반",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "2-근거",
+          "verdict": "FAIL",
+          "types": [
+            "선택"
+          ],
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        },
+        {
+          "stage_id": "3-단정",
+          "verdict": "PASS",
+          "types": null,
+          "issue": {
+            "type": "none",
+            "note": ""
+          }
+        }
+      ]
+    },
+    "truth": {
+      "excluded": "선물",
+      "rec_fits": null,
+      "size": null,
+      "best_size": null,
+      "truth_fit_sizes": null,
+      "single_answer_pass": null
+    }
+  }
+]

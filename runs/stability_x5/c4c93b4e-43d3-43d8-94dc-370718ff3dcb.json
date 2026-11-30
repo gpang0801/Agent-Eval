@@ -1,0 +1,28 @@
+{
+  "run_id": "c4c93b4e-43d3-43d8-94dc-370718ff3dcb",
+  "run_batch_id": "stability_x5",
+  "case_id": "B100-027",
+  "case_version": "v1",
+  "query": "릴렉스드 스탠다드 슬랙스 살까 하는데 사이즈가 고민이야. 가격은 너무 세지 않고 적당한 선으로.",
+  "session_user_id": "V5_U075",
+  "repeat_idx": null,
+  "started_at": "2026-11-24T05:20:40+00:00",
+  "service_config": {
+    "model": "claude-haiku-4-5",
+    "temperature": 0.7,
+    "prompt_version": "v4",
+    "max_steps": 8,
+    "max_tokens": 2048,
+    "provider": "anthropic",
+    "prompt_sha": "698510be",
+    "tool_schema_version": "8fc82a99",
+    "dataset_version": "13e4d169",
+    "git_commit": "7cf5744-dirty"
+  },
+  "steps": [],
+  "final": null,
+  "termination": "error",
+  "error": "API_ERROR: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChMC1sGN7dRiZbceNrR9R'}",
+  "usage": {},
+  "duration_ms": 276
+}

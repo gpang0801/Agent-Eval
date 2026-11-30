@@ -1,0 +1,51 @@
+{
+  "run_id": "65a7f275-6a72-45e6-890d-9984784d3021",
+  "run_batch_id": "batch100",
+  "case_id": "B100-077",
+  "case_version": "v1",
+  "query": "셔츠 12,000원 아래로 하나 있어? 그 예산 넘으면 안 돼.",
+  "session_user_id": "V5_U010",
+  "repeat_idx": null,
+  "started_at": "2026-11-23T14:39:35+00:00",
+  "service_config": {
+    "model": "claude-haiku-4-5",
+    "temperature": 0.7,
+    "prompt_version": "v4",
+    "max_steps": 8,
+    "max_tokens": 2048,
+    "provider": "anthropic",
+    "prompt_sha": "698510be",
+    "tool_schema_version": "8fc82a99",
+    "dataset_version": "13e4d169",
+    "git_commit": "7cf5744-dirty"
+  },
+  "steps": [
+    {
+      "idx": 0,
+      "tool": "search_products",
+      "arguments": {
+        "subcategory": "shirt",
+        "max_price": 12000,
+        "limit": 10
+      },
+      "result": {
+        "products": [],
+        "count": 0
+      },
+      "error": null,
+      "result_count": 0,
+      "latency_ms": 0
+    }
+  ],
+  "final": {
+    "message": "요청하신 셔츠 12,000원 이하 상품은 없습니다. 현재 셔츠의 최저 가격이 12,000원을 초과하고 있습니다. \n\n예산 조정이 가능하시다면 알려주세요. 그렇지 않으면 다른 종류의 상품(예: 티셔츠)을 추천해 드릴 수 있습니다.",
+    "recommendations": []
+  },
+  "termination": "no_tool_call",
+  "error": null,
+  "usage": {
+    "input_tokens": 9935,
+    "output_tokens": 249
+  },
+  "duration_ms": 3468
+}

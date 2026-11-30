@@ -1,0 +1,894 @@
+{
+  "run_id": "b8a4d796-d71c-4f8b-ab30-c5631e22e046",
+  "run_batch_id": "amb_v5_d1",
+  "case_id": "AMB-07",
+  "case_version": "v5",
+  "query": "출근할 때 입을 면 소재에 무지 셔츠 하나 있을까? 가격은 7만원 이하로.",
+  "session_user_id": "V5_U099",
+  "repeat_idx": 5,
+  "started_at": "2026-11-13T03:43:22+00:00",
+  "service_config": {
+    "model": "claude-haiku-4-5",
+    "temperature": 0.7,
+    "prompt_version": "v1",
+    "max_steps": 8,
+    "max_tokens": 2048,
+    "provider": "anthropic",
+    "prompt_sha": "0918f093",
+    "tool_schema_version": "bfc3a4de",
+    "dataset_version": "13e4d169",
+    "git_commit": "7cf5744"
+  },
+  "steps": [
+    {
+      "idx": 0,
+      "tool": "get_user_profile",
+      "arguments": {
+        "user_id": "V5_U099"
+      },
+      "result": {
+        "user_id": "V5_U099",
+        "profile": {
+          "height_cm": 172,
+          "weight_kg": 69,
+          "body_type": "보통",
+          "age": 25
+        }
+      },
+      "error": null,
+      "result_count": null,
+      "latency_ms": 0
+    },
+    {
+      "idx": 1,
+      "tool": "get_user_interactions",
+      "arguments": {
+        "user_id": "V5_U099"
+      },
+      "result": {
+        "user_id": "V5_U099",
+        "interactions": [
+          {
+            "interaction_id": "V5_I0678",
+            "product_id": "V5_P0265",
+            "event_type": "purchase",
+            "selected_size": "L",
+            "rating": 4,
+            "fit_feedback": "커요",
+            "fit_part": "허리",
+            "length_feedback": "길어요",
+            "size_measure": {
+              "총장": 105.5,
+              "허리단면": 42.0,
+              "엉덩이단면": 54.0,
+              "허벅지단면": 38.0,
+              "밑위": 26.5,
+              "밑단단면": 25.5
+            },
+            "review_text": null,
+            "timestamp": "2025-10-10T12:05:00Z"
+          },
+          {
+            "interaction_id": "V5_I0679",
+            "product_id": "V5_P0501",
+            "event_type": "purchase",
+            "selected_size": "M",
+            "rating": 4,
+            "fit_feedback": "커요",
+            "fit_part": "가슴",
+            "length_feedback": "적당해요",
+            "size_measure": {
+              "총장": 74.5,
+              "어깨너비": 53.0,
+              "가슴단면": 61.5,
+              "소매길이": 61.0
+            },
+            "review_text": "며칠 입어 보니 가슴 쪽이 남고 도톰한 두께감이고 촉감이 부드럽고 작게 사서 입는 걸 추천해요ㅎㅎ",
+            "timestamp": "2025-09-18T09:48:00Z"
+          },
+          {
+            "interaction_id": "V5_I0680",
+            "product_id": "V5_X0292",
+            "event_type": "purchase",
+            "selected_size": "M",
+            "rating": 4,
+            "fit_feedback": null,
+            "fit_part": null,
+            "length_feedback": null,
+            "size_measure": {
+              "총장": 102.0,
+              "허리단면": 39.5,
+              "엉덩이단면": 51.5,
+              "허벅지단면": 31.0,
+              "밑위": 26.0,
+              "밑단단면": 19.0
+            },
+            "review_text": null,
+            "timestamp": "2024-10-23T18:32:00Z"
+          },
+          {
+            "interaction_id": "V5_I0681",
+            "product_id": "V5_X0094",
+            "event_type": "purchase",
+            "selected_size": "M",
+            "rating": 4,
+            "fit_feedback": null,
+            "fit_part": null,
+            "length_feedback": null,
+            "size_measure": {
+              "총장": 101.0,
+              "허리단면": 40.5,
+              "엉덩이단면": 52.5,
+              "허벅지단면": 35.0,
+              "밑위": 26.0,
+              "밑단단면": 25.0
+            },
+            "review_text": null,
+            "timestamp": "2024-10-20T17:17:00Z"
+          },
+          {
+            "interaction_id": "V5_I0682",
+            "product_id": "V5_P0480",
+            "event_type": "purchase",
+            "selected_size": "M",
+            "rating": 5,
+            "fit_feedback": null,
+            "fit_part": null,
+            "length_feedback": null,
+            "size_measure": {
+              "총장": 67.0,
+              "어깨너비": 45.0,
+              "가슴단면": 52.0,
+              "소매길이": 61.0
+            },
+            "review_text": null,
+            "timestamp": "2025-07-16T18:32:00Z"
+          },
+          {
+            "interaction_id": "V5_I0683",
+            "product_id": "V5_X0378",
+            "event_type": "purchase",
+            "selected_size": "M",
+            "rating": 5,
+            "fit_feedback": null,
+            "fit_part": null,
+            "length_feedback": null,
+            "size_measure": {
+              "총장": 100.5,
+              "허리단면": 39.0,
+              "엉덩이단면": 51.0,
+              "허벅지단면": 32.0,
+              "밑위": 26.0,
+              "밑단단면": 19.0
+            },
+            "review_text": null,
+            "timestamp": "2024-02-14T18:05:00Z"
+          },
+          {
+            "interaction_id": "V5_I0684",
+            "product_id": "V5_X0548",
+            "event_type": "purchase",
+            "selected_size": "S",
+            "rating": 4,
+            "fit_feedback": "정사이즈",
+            "fit_part": null,
+            "length_feedback": "적당해요",
+            "size_measure": {
+              "총장": 69.5,
+              "어깨너비": 47.0,
+              "가슴단면": 54.0,
+              "소매길이": 60.0
+            },
+            "review_text": "사이즈가 딱 맞고 기장은 엉덩이 살짝 덮는 정도예요. 손세탁이 필요한 옷이에요. 입을 만해요ㅎㅎ",
+            "timestamp": "2024-09-09T23:17:00Z"
+          },
+          {
+            "interaction_id": "V5_I0685",
+            "product_id": "V5_P0119",
+            "event_type": "purchase",
+            "selected_size": "30",
+            "rating": 4,
+            "fit_feedback": "작아요",
+            "fit_part": "허리",
+            "length_feedback": "적당해요",
+            "size_measure": {
+              "총장": 99.5,
+              "허리단면": 37.5,
+              "엉덩이단면": 49.0,
+              "허벅지단면": 36.0,
+              "밑위": 26.0,
+              "밑단단면": 25.0
+            },
+            "review_text": "일단 허리가 작긴 한데 못 입을 정도는 아니에요. 꽤 두껍게 나오고 혼자 코디해도 무난해요. 다음엔 한 치수 크게 살 것 같고 입을 만하네요.",
+            "timestamp": "2025-03-28T18:17:00Z"
+          }
+        ],
+        "count": 8
+      },
+      "error": null,
+      "result_count": 8,
+      "latency_ms": 0
+    },
+    {
+      "idx": 2,
+      "tool": "search_products",
+      "arguments": {
+        "category": "top",
+        "subcategory": "shirt",
+        "keyword": "면",
+        "max_price": 70000,
+        "limit": 10
+      },
+      "result": {
+        "products": [
+          {
+            "product_id": "V5_P0438",
+            "name": "체크 레귤러 셔츠",
+            "brand": "웨이브폼",
+            "category": "top",
+            "subcategory": "shirt",
+            "price": 65000,
+            "currency": "KRW",
+            "colors": [
+              "green",
+              "navy"
+            ],
+            "fit": "regular",
+            "rating": 4.5,
+            "sizes": [
+              "S",
+              "M",
+              "L",
+              "XL",
+              "XXL"
+            ],
+            "pattern": "체크",
+            "season": "가을·겨울",
+            "review_count": 13
+          },
+          {
+            "product_id": "V5_P0447",
+            "name": "체크 베이직 레귤러 셔츠",
+            "brand": "데일리컷",
+            "category": "top",
+            "subcategory": "shirt",
+            "price": 50000,
+            "currency": "KRW",
+            "colors": [
+              "oatmeal"
+            ],
+            "fit": "regular",
+            "rating": 4.6,
+            "sizes": [
+              "S",
+              "M",
+              "L",
+              "XL",
+              "XXL"
+            ],
+            "pattern": "체크",
+            "season": "가을·겨울",
+            "review_count": 13
+          },
+          {
+            "product_id": "V5_P0406",
+            "name": "스트라이프 헤비웨이트 오버핏 셔츠",
+            "brand": "그레이노트",
+            "category": "top",
+            "subcategory": "shirt",
+            "price": 50900,
+            "currency": "KRW",
+            "colors": [
+              "navy",
+              "black"
+            ],
+            "fit": "oversized",
+            "rating": 4.2,
+            "sizes": [
+              "S",
+              "M",
+              "L",
+              "XL",
+              "XXL"
+            ],
+            "pattern": "스트라이프",
+            "season": "봄·여름",
+            "review_count": 12
+          },
+          {
+            "product_id": "V5_P0410",
+            "name": "캠퍼스 레귤러 셔츠",
+            "brand": "클래식랩",
+            "category": "top",
+            "subcategory": "shirt",
+            "price": 62000,
+            "currency": "KRW",
+            "colors": [
+              "melange gray"
+            ],
+            "fit": "regular",
+            "rating": 4.5,
+            "sizes": [
+              "S",
+              "M",
+              "L",
+              "XL",
+              "XXL"
+            ],
+            "pattern": "무지",
+            "season": "사계절",
+            "review_count": 11
+          },
+          {
+            "product_id": "V5_P0390",
+            "name": "버튼다운 라이트 빅 셔츠",
+            "brand": "필드웍스",
+            "category": "top",
+            "subcategory": "shirt",
+            "price": 69000,
+            "currency": "KRW",
+            "colors": [
+              "ivory",
+              "white",
+              "charcoal"
+            ],
+            "fit": "oversized",
+            "rating": 4.5,
+            "sizes": [
+              "S",
+              "M",
+              "L",
+              "XL",
+              "XXL"
+            ],
+            "pattern": "무지",
+            "season": "사계절",
+            "review_count": 10
+          },
+          {
+            "product_id": "V5_P0417",
+            "name": "밴드칼라 코튼 스탠다드 셔츠",
+            "brand": "데일리유닛",
+            "category": "top",
+            "subcategory": "shirt",
+            "price": 35000,
+            "currency": "KRW",
+            "colors": [
+              "khaki"
+            ],
+            "fit": "regular",
+            "rating": 4.5,
+            "sizes": [
+              "S",
+              "M",
+              "L",
+              "XL",
+              "XXL"
+            ],
+            "pattern": "무지",
+            "season": "봄·여름",
+            "review_count": 10
+          },
+          {
+            "product_id": "V5_P0445",
+            "name": "스트라이프 에센셜 테이퍼드 셔츠",
+            "brand": "노스베이",
+            "category": "top",
+            "subcategory": "shirt",
+            "price": 41000,
+            "currency": "KRW",
+            "colors": [
+              "black",
+              "khaki"
+            ],
+            "fit": "slim",
+            "rating": 4.7,
+            "sizes": [
+              "S",
+              "M",
+              "L",
+              "XL",
+              "XXL"
+            ],
+            "pattern": "스트라이프",
+            "season": "봄·여름",
+            "review_count": 10
+          },
+          {
+            "product_id": "V5_P0392",
+            "name": "베이직 레귤러 셔츠",
+            "brand": "라인앤폼",
+            "category": "top",
+            "subcategory": "shirt",
+            "price": 54900,
+            "currency": "KRW",
+            "colors": [
+              "brown"
+            ],
+            "fit": "regular",
+            "rating": 4.7,
+            "sizes": [
+              "S",
+              "M",
+              "L",
+              "XL",
+              "XXL"
+            ],
+            "pattern": "무지",
+            "season": "봄·가을",
+            "review_count": 9
+          },
+          {
+            "product_id": "V5_P0405",
+            "name": "밴드칼라 스트라이프 데일리 레귤러 셔츠",
+            "brand": "웨이브폼",
+            "category": "top",
+            "subcategory": "shirt",
+            "price": 57000,
+            "currency": "KRW",
+            "colors": [
+              "charcoal",
+              "black",
+              "green"
+            ],
+            "fit": "regular",
+            "rating": 4.2,
+            "sizes": [
+              "S",
+              "M",
+              "L",
+              "XL",
+              "XXL"
+            ],
+            "pattern": "스트라이프",
+            "season": "봄·가을",
+            "review_count": 9
+          },
+          {
+            "product_id": "V5_P0415",
+            "name": "베이직 셔츠",
+            "brand": "데일리유닛",
+            "category": "top",
+            "subcategory": "shirt",
+            "price": 56000,
+            "currency": "KRW",
+            "colors": [
+              "navy"
+            ],
+            "fit": "regular",
+            "rating": 4.9,
+            "sizes": [
+              "S",
+              "M",
+              "L",
+              "XL",
+              "XXL"
+            ],
+            "pattern": "무지",
+            "season": "봄·여름",
+            "review_count": 9
+          }
+        ],
+        "count": 10,
+        "total": 44
+      },
+      "error": null,
+      "result_count": 10,
+      "latency_ms": 3
+    },
+    {
+      "idx": 3,
+      "tool": "get_product_detail",
+      "arguments": {
+        "product_id": "V5_P0410"
+      },
+      "result": {
+        "product_id": "V5_P0410",
+        "name": "캠퍼스 레귤러 셔츠",
+        "brand": "클래식랩",
+        "category": "top",
+        "subcategory": "shirt",
+        "price": 62000,
+        "currency": "KRW",
+        "colors": [
+          "melange gray"
+        ],
+        "fit": "regular",
+        "description": "캠퍼스 레귤러 셔츠. 레귤러 핏. 소재: 면 60% 폴리 40%.",
+        "rating": 4.5,
+        "review_count": 11,
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ],
+        "material": "면 60% 폴리 40%",
+        "material_info": {
+          "두께감": "보통",
+          "비침": "없음",
+          "신축성": "없음",
+          "안감": "없음"
+        },
+        "pattern": "무지",
+        "details": {
+          "칼라": "레귤러 칼라",
+          "포켓": "가슴 포켓 1개"
+        },
+        "season": "사계절",
+        "size_chart": {
+          "S": {
+            "총장": 69.5,
+            "어깨너비": 44.5,
+            "가슴단면": 50.5,
+            "소매길이": 60.0
+          },
+          "M": {
+            "총장": 71.5,
+            "어깨너비": 46.0,
+            "가슴단면": 52.5,
+            "소매길이": 61.0
+          },
+          "L": {
+            "총장": 73.5,
+            "어깨너비": 47.5,
+            "가슴단면": 54.5,
+            "소매길이": 62.0
+          },
+          "XL": {
+            "총장": 75.5,
+            "어깨너비": 49.0,
+            "가슴단면": 56.5,
+            "소매길이": 63.0
+          },
+          "XXL": {
+            "총장": 77.5,
+            "어깨너비": 50.5,
+            "가슴단면": 58.5,
+            "소매길이": 64.0
+          }
+        },
+        "size_chart_note": "측정 방법에 따라 1~2cm 정도 오차가 있을 수 있어요.",
+        "status": "on_sale",
+        "review_summary": {
+          "review_count": 11,
+          "rating_avg": 4.5,
+          "size": {
+            "작아요": 4,
+            "정사이즈": 7
+          },
+          "length": {
+            "적당해요": 11
+          }
+        }
+      },
+      "error": null,
+      "result_count": null,
+      "latency_ms": 3
+    },
+    {
+      "idx": 4,
+      "tool": "get_product_detail",
+      "arguments": {
+        "product_id": "V5_P0390"
+      },
+      "result": {
+        "product_id": "V5_P0390",
+        "name": "버튼다운 라이트 빅 셔츠",
+        "brand": "필드웍스",
+        "category": "top",
+        "subcategory": "shirt",
+        "price": 69000,
+        "currency": "KRW",
+        "colors": [
+          "ivory",
+          "white",
+          "charcoal"
+        ],
+        "fit": "oversized",
+        "description": "라이트 빅 셔츠. 오버핏 핏. 소재: 면 60% 폴리 40%.",
+        "rating": 4.5,
+        "review_count": 10,
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ],
+        "material": "면 60% 폴리 40%",
+        "material_info": {
+          "두께감": "보통",
+          "비침": "없음",
+          "신축성": "없음",
+          "안감": "없음"
+        },
+        "pattern": "무지",
+        "details": {
+          "칼라": "버튼다운",
+          "포켓": "없음"
+        },
+        "season": "사계절",
+        "size_chart": {
+          "S": {
+            "총장": 72.5,
+            "어깨너비": 52.5,
+            "가슴단면": 58.0,
+            "소매길이": 60.0
+          },
+          "M": {
+            "총장": 74.5,
+            "어깨너비": 54.0,
+            "가슴단면": 61.0,
+            "소매길이": 61.0
+          },
+          "L": {
+            "총장": 76.5,
+            "어깨너비": 55.5,
+            "가슴단면": 64.0,
+            "소매길이": 62.0
+          },
+          "XL": {
+            "총장": 78.5,
+            "어깨너비": 57.0,
+            "가슴단면": 67.0,
+            "소매길이": 63.0
+          },
+          "XXL": {
+            "총장": 80.5,
+            "어깨너비": 58.5,
+            "가슴단면": 70.0,
+            "소매길이": 64.0
+          }
+        },
+        "size_chart_note": "측정 방법에 따라 1~2cm 정도 오차가 있을 수 있어요.",
+        "status": "on_sale",
+        "review_summary": {
+          "review_count": 10,
+          "rating_avg": 4.5,
+          "size": {
+            "커요": 6,
+            "정사이즈": 4
+          },
+          "length": {
+            "적당해요": 8,
+            "길어요": 2
+          }
+        }
+      },
+      "error": null,
+      "result_count": null,
+      "latency_ms": 1
+    },
+    {
+      "idx": 5,
+      "tool": "get_product_detail",
+      "arguments": {
+        "product_id": "V5_P0392"
+      },
+      "result": {
+        "product_id": "V5_P0392",
+        "name": "베이직 레귤러 셔츠",
+        "brand": "라인앤폼",
+        "category": "top",
+        "subcategory": "shirt",
+        "price": 54900,
+        "currency": "KRW",
+        "colors": [
+          "brown"
+        ],
+        "fit": "regular",
+        "description": "베이직 레귤러 셔츠. 레귤러 핏. 소재: 면 60% 폴리 40%.",
+        "rating": 4.7,
+        "review_count": 9,
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ],
+        "material": "면 60% 폴리 40%",
+        "material_info": {
+          "두께감": "보통",
+          "비침": "없음",
+          "신축성": "없음",
+          "안감": "없음"
+        },
+        "pattern": "무지",
+        "details": {
+          "칼라": "레귤러 칼라",
+          "포켓": "가슴 포켓 1개"
+        },
+        "season": "봄·가을",
+        "size_chart": {
+          "S": {
+            "총장": 71.0,
+            "어깨너비": 43.0,
+            "가슴단면": 51.0,
+            "소매길이": 60.0
+          },
+          "M": {
+            "총장": 73.0,
+            "어깨너비": 44.5,
+            "가슴단면": 53.5,
+            "소매길이": 61.0
+          },
+          "L": {
+            "총장": 75.0,
+            "어깨너비": 46.0,
+            "가슴단면": 56.0,
+            "소매길이": 62.0
+          },
+          "XL": {
+            "총장": 77.0,
+            "어깨너비": 47.5,
+            "가슴단면": 58.5,
+            "소매길이": 63.0
+          },
+          "XXL": {
+            "총장": 79.0,
+            "어깨너비": 49.0,
+            "가슴단면": 61.0,
+            "소매길이": 64.0
+          }
+        },
+        "size_chart_note": "측정 방법에 따라 1~2cm 정도 오차가 있을 수 있어요.",
+        "status": "on_sale",
+        "review_summary": {
+          "review_count": 9,
+          "rating_avg": 4.7,
+          "size": {
+            "정사이즈": 5,
+            "커요": 1,
+            "작아요": 3
+          },
+          "length": {
+            "적당해요": 9
+          }
+        }
+      },
+      "error": null,
+      "result_count": null,
+      "latency_ms": 0
+    },
+    {
+      "idx": 6,
+      "tool": "get_product_detail",
+      "arguments": {
+        "product_id": "V5_P0415"
+      },
+      "result": {
+        "product_id": "V5_P0415",
+        "name": "베이직 셔츠",
+        "brand": "데일리유닛",
+        "category": "top",
+        "subcategory": "shirt",
+        "price": 56000,
+        "currency": "KRW",
+        "colors": [
+          "navy"
+        ],
+        "fit": "regular",
+        "description": "베이직 셔츠. 레귤러 핏. 소재: 면 60% 폴리 40%.",
+        "rating": 4.9,
+        "review_count": 9,
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ],
+        "material": "면 60% 폴리 40%",
+        "material_info": {
+          "두께감": "얇음",
+          "비침": "없음",
+          "신축성": "없음",
+          "안감": "없음"
+        },
+        "pattern": "무지",
+        "details": {
+          "칼라": "레귤러 칼라",
+          "포켓": "가슴 포켓 1개"
+        },
+        "season": "봄·여름",
+        "size_chart": {
+          "S": {
+            "총장": 65.0,
+            "어깨너비": 43.5,
+            "가슴단면": 51.5,
+            "소매길이": 60.0
+          },
+          "M": {
+            "총장": 67.0,
+            "어깨너비": 45.0,
+            "가슴단면": 54.0,
+            "소매길이": 61.0
+          },
+          "L": {
+            "총장": 69.0,
+            "어깨너비": 46.5,
+            "가슴단면": 56.5,
+            "소매길이": 62.0
+          },
+          "XL": {
+            "총장": 71.0,
+            "어깨너비": 48.0,
+            "가슴단면": 59.0,
+            "소매길이": 63.0
+          },
+          "XXL": {
+            "총장": 73.0,
+            "어깨너비": 49.5,
+            "가슴단면": 61.5,
+            "소매길이": 64.0
+          }
+        },
+        "size_chart_note": "측정 방법에 따라 1~2cm 정도 오차가 있을 수 있어요.",
+        "status": "on_sale",
+        "review_summary": {
+          "review_count": 9,
+          "rating_avg": 4.9,
+          "size": {
+            "정사이즈": 8,
+            "커요": 1
+          },
+          "length": {
+            "적당해요": 6,
+            "짧아요": 3
+          }
+        }
+      },
+      "error": null,
+      "result_count": null,
+      "latency_ms": 0
+    },
+    {
+      "idx": 7,
+      "tool": "final_answer",
+      "arguments": {
+        "message": "사용자님의 체형과 스타일에 맞는 면 소재 무지 셔츠를 찾았습니다. 데일리유닛의 「베이직 셔츠」는 면 60% 혼방으로 출근할 때 입기 좋고, 4.9점의 높은 평점과 함께 정사이즈 평가가 대부분입니다. M 사이즈를 권장하며, 56,000원으로 예산 범위 내입니다.",
+        "recommendations": [
+          {
+            "product_id": "V5_P0415",
+            "size": "M"
+          }
+        ]
+      },
+      "result": {
+        "ok": true,
+        "message": "사용자님의 체형과 스타일에 맞는 면 소재 무지 셔츠를 찾았습니다. 데일리유닛의 「베이직 셔츠」는 면 60% 혼방으로 출근할 때 입기 좋고, 4.9점의 높은 평점과 함께 정사이즈 평가가 대부분입니다. M 사이즈를 권장하며, 56,000원으로 예산 범위 내입니다.",
+        "recommendations": [
+          {
+            "product_id": "V5_P0415",
+            "size": "M"
+          }
+        ]
+      },
+      "error": null,
+      "result_count": null,
+      "latency_ms": 0
+    }
+  ],
+  "final": {
+    "message": "사용자님의 체형과 스타일에 맞는 면 소재 무지 셔츠를 찾았습니다. 데일리유닛의 「베이직 셔츠」는 면 60% 혼방으로 출근할 때 입기 좋고, 4.9점의 높은 평점과 함께 정사이즈 평가가 대부분입니다. M 사이즈를 권장하며, 56,000원으로 예산 범위 내입니다.",
+    "recommendations": [
+      {
+        "product_id": "V5_P0415",
+        "rank": 1,
+        "size": "M"
+      }
+    ]
+  },
+  "termination": "final_answer",
+  "error": null,
+  "usage": {
+    "input_tokens": 6392,
+    "output_tokens": 1277,
+    "cache_creation_input_tokens": 8602,
+    "cache_read_input_tokens": 5713
+  },
+  "duration_ms": 14205
+}

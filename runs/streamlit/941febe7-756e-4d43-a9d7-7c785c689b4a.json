@@ -1,0 +1,28 @@
+{
+  "run_id": "941febe7-756e-4d43-a9d7-7c785c689b4a",
+  "run_batch_id": "streamlit",
+  "case_id": "UI",
+  "case_version": "a69a0ac8",
+  "query": "회색 슬랙스 바지를 사고 싶어",
+  "session_user_id": "V5_U003",
+  "repeat_idx": null,
+  "started_at": "2026-11-22T06:18:28+00:00",
+  "service_config": {
+    "model": "claude-sonnet-4-5",
+    "temperature": 0.7,
+    "prompt_version": "v3",
+    "max_steps": 8,
+    "max_tokens": 2048,
+    "provider": "anthropic",
+    "prompt_sha": "cfb40ede",
+    "tool_schema_version": "8fc82a99",
+    "dataset_version": "13e4d169",
+    "git_commit": "7cf5744-dirty"
+  },
+  "steps": [],
+  "final": null,
+  "termination": "error",
+  "error": "API_ERROR: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChHUojM13AFBFRMd72o1K'}",
+  "usage": {},
+  "duration_ms": 338
+}
